@@ -14,11 +14,17 @@ jobs:
           test -d remaining
           echo "REMAINING_FILE_COUNT=$(find remaining -type f | wc -l)"
           find remaining -type f | sort
+          mkdir -p pending-workflows
+          for f in remaining/.github/workflows/*; do
+            if [ -f "$f" ]; then mv "$f" "pending-workflows/$(basename "$f").txt"; fi
+          done
+          ls -la pending-workflows
           cp -a remaining/. .
-          rm -rf remaining Frankl-Seven-Remaining.zip .github/workflows/unpack-remaining.yml
+          rm -rf remaining Frankl-Seven-Remaining.zip
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add -A
           git status --short
+          echo "TOTAL_TRACKED_AFTER=$(git ls-files | wc -l)"
           git commit -m "Add remaining release files"
           git push
