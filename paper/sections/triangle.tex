@@ -1,0 +1,306 @@
+\section{The rank-four triangle obstruction}\label{sec:triangle}
+
+Here all singletons are rows and every pair has rank at most three.
+We continue to use Lemma~\ref{lem:layers}. In particular, degrees
+count switches, not retained letters. All rank lower bounds below
+apply to every actual row containing the displayed letters, so they
+remain valid for unsupported sets.
+
+\begin{theorem}\label{thm:triangle}
+There is no row $M=C(abc)$ of rank four with $a,b,c$ distinct and
+$\rk(ab)=\rk(bc)=\rk(ca)=3$.
+\end{theorem}
+
+We will use twice the following consequence of the switch increments.
+If $V\subseteq W\in\Hh_J$ and $K\subseteq J$, then
+\begin{equation}\label{eq:triangle-rise}
+ \rk(VK)\geq \rk(V)+|K|.
+\end{equation}
+Indeed, turn on $K$ one letter at a time; the branch with the next
+letter off witnesses strictness. The bound holds as well for any set
+forcing $VK$. If $\rk(V)+|J|=6$, at most one trace of this layer
+contains $V$: every all-on row of such a trace must equal $C(VJ)$
+by maximality. Also, in a single at $h$ the least active trace
+$m_x=C(xh)\cap B$ containing $x$ has rank at most two. Thus $m_x$
+cannot contain any set of rank at least three. These facts use only
+actual supporting rows.
+
+\subsection{A four-letter comparison}
+
+\begin{lemma}\label{lem:switch-square}
+Retain four distinct letters. Suppose each triple has rank at least
+four and the whole four-set has rank at least five. Score a trace
+$W$ by $|W|-2$. Suppose that in every single containing the full trace
+all four singleton traces occur, and that some single has strictly
+negative score. Then there is a double $ij$ with minimum a singleton
+$x$, with $\rk(ij)=3$ and $x\in C(ij)$, and with more triples than
+singleton traces.
+\end{lemma}
+\begin{proof}
+Write $t,s$ for the counts of triples and singleton traces in a layer.
+Then $t\leq 2+s$: any three triples intersect in a singleton, and all
+four give all four singletons. The zero-switch layer contains the
+empty trace and four singletons, covering all possible gains.
+A single contains the empty trace. Without the full trace it is
+nonpositive by $t\leq 2+s$; with the full trace it is nonpositive
+by hypothesis. At degree at least two the full trace is impossible,
+and at degree at least three no triple can occur. The strictly losing
+single and the nonnegative aggregate therefore require a positive
+double. It cannot contain the empty trace by $t\leq2+s$.
+Its minimum is a singleton $x$ by the double minimum property.
+Hence $x\in C(ij)$, and the two switches over $x$ force
+$\rk(ij)=3$. Positivity gives $t>s$.
+\end{proof}
+
+\subsection{An incompatible pattern on four letters}
+
+\begin{lemma}\label{lem:ridge}
+There are no four distinct letters $a,b,c,d$ satisfying
+\begin{equation}\label{eq:ridge}
+\begin{gathered}
+ \rk(ab),\rk(cd)\geq3,\qquad \rk(abc),\rk(abd)\geq4,\\
+ \rk(acd),\rk(bcd)\geq5,\qquad \rk(abcd)\geq6 .
+\end{gathered}
+\end{equation}
+\end{lemma}
+\begin{proof}
+Retain $abcd$. No single contains the full trace. Since $C(cd)$
+has rank three, it has a letter $w$ besides $c,d$; this letter is
+neither $a$ nor $b$ by \eqref{eq:ridge}. In the single at $w$ no
+active trace contains $cd$, by the off branch. Thus only $abc,abd$
+can gain. If both occur, so does $ab$, and $m_a=a$ since
+$\rk(ab)=3$. Together with the empty trace this gives strict loss;
+if fewer occur the empty trace alone gives strict loss.
+
+Apply Lemma~\ref{lem:switch-square}. In its positive double $ij$
+only $abc,abd$ can gain by rank, and both must occur. The singleton
+minimum is in $ab$; exchanging $a,b$ if needed, we have
+\begin{equation}\label{eq:ridge-switch}
+ C(ij)\cap abcd=a,\qquad
+ \rk(ij)=3,\qquad abc,abd\in\Hh_{ij}.
+\end{equation}
+In particular $i,j$ are distinct from all four retained letters.
+
+\medskip\noindent
+\textit{Six-letter comparison.}
+Now retain $B=abcdij$ and score $|W|-3$. For $t\in\{c,d\}$,
+$u\in\{i,j\}$ and $x\in\{a,b\}$, \eqref{eq:triangle-rise}
+applied to \eqref{eq:ridge-switch} gives
+\begin{equation}\label{eq:ridge-extra}
+\begin{gathered}
+ \rk(abtu)\geq5,\quad \rk(abtij)\geq6,\quad \rk(abij)\geq5,\\
+ \rk(atij)\geq4,\qquad \rk(xtu)\geq3 .
+\end{gathered}
+\end{equation}
+For example the last two estimates use rank at least two for $at$
+and $xt$, respectively, and two or one switches over those pairs.
+
+Use bits $1,2,4,8,16,32$ for $a,b,c,d,i,j$, respectively, and
+write $[v]$ for the indicator that the trace coded by $v$ occurs
+in the layer under consideration. The complete list of possible
+positive traces is
+\[
+\begin{array}{c|l}
+ +1&15,\ 23,\ 27,\ 29,\ 30,\ 39,\ 43,\ 45,\ 46,\ 51,\ 53,\ 57\\
+ +2&31,\ 47,\ 55,\ 59,\ 61\\
+ +3&63 .
+\end{array}
+\]
+Indeed the positive traces have size at least four and $ij$ forces
+$a$. This deletes just the three four-sets containing $ij$ but not
+$a$ and the five-set missing $a$. Write $G_+$ for the sum of the
+displayed gains actually present and $G_-$ for the total costs:
+three for the empty trace, two for each singleton and one per pair.
+
+\medskip\noindent
+\textit{Degree zero.}
+At most one of $15,31,47,63$ occurs by saturation over $abcd$.
+Thus $G_+\leq 11+3\cdot2+3=20$. Besides the empty trace and the
+six singletons we have the seven exact pairs
+\[
+ ab,\ ac,\ ad,\ bc,\ bd,\ ai,\ aj .
+\]
+For the first five take a pair inside one of the original active
+triples $abt$. Its closure excludes $i,j$ by the off branches and
+the other original letter outside $abt$ by the trace. It excludes
+the remaining letter of $abt$ by the pair cap and $\rk(abt)\geq4$.
+For $au$ use $C(au)\subseteq C(ij)$ and \eqref{eq:ridge-switch};
+the branch with $u$ on and the opposite switch off excludes that
+switch. Hence $G_-\geq3+12+7=22$.
+
+\medskip\noindent
+\textit{At least two switches.}
+Only $53,57$ can gain. Indeed, every other listed trace contains
+$abcd$, $acd$, $bcd$, $abij$ or some $abtu$ and thus has rank
+at least five. The two exceptions are $acij,adij$, of rank at
+least four. They disappear above degree two, and in a double the
+minimum costs at least two.
+
+\medskip\noindent
+\textit{One switch.}
+The masks $15,31,47,63$ are absent by the rank of $abcd$;
+$55,59$ are absent by \eqref{eq:ridge-extra}. Also $[0]=1$.
+We give an explicit sum of inequalities to avoid treating any
+negative trace as available independently for different gains.
+
+First, saturation over $acd,bcd$ gives
+\begin{equation}\label{eq:ridge-high}
+ [29]+[45]+[61]\leq 1,\qquad [30]+[46]\leq1.
+\end{equation}
+Second, for each of the following ordered triples $(v,w,z)$
+use $[v]+[w]\leq 1+[z]$, since $z$ codes the intersection:
+\begin{equation}\label{eq:ridge-meets}
+ (18,57,16),\quad (23,43,3),\quad (27,39,3),\quad (34,57,32).
+\end{equation}
+Finally each row of the table asserts that $[v]$ is bounded by
+the sum of the indicators in the third column; the last column is
+its multiplicity in our sum.
+\[
+\begin{array}{c|c|l|c}
+ v & x & \text{possible codes of }m_x & \text{multiplicity}\\ \hline
+ 30&c&4,6,20&1\\
+ 46&c&4,6,36&1\\
+ 51&b&2,18,34&2\\
+ 53&i&16,17,20&1\\
+ 53&j&32,33,36&1\\
+ 23&a&1,5,17&1\\
+ 27&b&2,10,18&1\\
+ 39&a&1,5,33&1\\
+ 43&b&2,10,34&1\\
+ 61&d&8,9,24,40&2
+\end{array}
+\]
+To check the entire table, whenever $v$ occurs, $m_x$ lies in
+that trace and contains $x$. It cannot contain the partner of $x$
+in $ab,cd,ij$, since these pairs have rank three. Among the
+remaining letters it can take at most one: any two together with
+$x$ form a triple $ytu$ from \eqref{eq:ridge-extra}
+($y\in\{a,b\}$) or contain $ij$. This gives exactly the displayed
+menus of candidates. For example $61$ is $acdij$; with $x=d$,
+delete $c$ and allow at most one of $a,i,j$.
+
+Add the first inequality of \eqref{eq:ridge-high} twice and the
+second once, all four inequalities of \eqref{eq:ridge-meets} once,
+and the table with its stated multiplicities. The constants sum
+to seven. On cancelling and using $[0]=1$ this reads
+\[
+ 2G_+ +2\bigl([1]+[4]+[8]+[12]+[16]+[32]+[48]\bigr)
+ \ \leq\ 2G_-+1 .
+\]
+Since the gains and costs are integers, $G_+\leq G_-$. Thus all
+layers are nonpositive with strict loss at degree zero. This
+contradicts the aggregate inequality and proves the lemma.
+\end{proof}
+
+\subsection{Applying the four-letter obstruction}
+
+Call four distinct letters $a,b,c,d$ a \emph{crown} with base $abc$
+if $ab,bc,ca$ have rank three, every triple has rank at least four
+and the four-set has rank at least five. If $M$ is as in
+Theorem~\ref{thm:triangle}, then every $d\notin M$ gives a crown:
+adjoining $d$ strictly increases rank over each base pair and over
+$abc$, whenever supported.
+
+\begin{lemma}\label{lem:crown}
+If a crown is an active trace in a single, all four of its
+singleton traces are active in that single. The retained alphabet
+may be larger than the crown.
+\end{lemma}
+\begin{proof}
+Let the switch be $h$. For a crown letter $x$, $m_x$ is contained
+in the crown and has rank at most two. If it is not a singleton
+it must contain a base letter and the fourth letter, since two base
+letters already have rank three. After permuting the base, this
+means $x\in ad$ and $C(xh)$ contains $ad$. We claim that the
+four letters $b,c,x,h$ contradict Lemma~\ref{lem:ridge}.
+The pair $bc$ has rank three, and $xh$ has rank at least three
+by the switch over $ad$. The triple $bcx$ is a crown triple;
+$bch$ has rank at least four by the switch over $bc$. The sets
+$bxh,cxh$ force $abdh,acdh$, respectively, and thus have rank
+at least five by the switch over the corresponding crown triples.
+Finally $bcxh$ forces $abcdh$, giving rank at least six. This is
+the forbidden pattern. Hence $m_x=x$ for all four letters.
+\end{proof}
+
+\begin{proof}[Proof of Theorem~\ref{thm:triangle}]
+Suppose $M=C(abc)$ is such a row. Choose $d\notin M$, possible
+since every omission row is proper, and retain the crown $abcd$.
+Choose $w\in M\setminus abc$, which exists because $r(M)=4$.
+In the single at $w$ no trace can contain $abc$, by the off branch.
+The only possible gains are $abd,acd,bcd$. Any two intersect in
+$xd$ for some base letter $x$, giving $m_x=x$ since
+$C(xw)\subseteq M$. If all three occur we obtain all three
+base singletons. Thus the empty trace, costing two, and those
+singletons give strict loss, even when all three gains occur.
+
+Lemmas~\ref{lem:crown} and \ref{lem:switch-square} give a positive
+double $ij$ whose minimum is a singleton from $abcd$. At least
+two triples occur, all containing that singleton. We first note
+that $i,j$ lie outside $M$. Indeed, if $abc$ is active, use its
+off branches. Otherwise some exterior triple, say $abd$, is
+active. For $u\in ij$, $\rk(abu)\geq4$ by the switch over $ab$.
+Its closure misses $c$ by the trace $abd$ with $u$ on. Thus
+$u\in M$ would give a proper subrow of $M$ already of rank at
+least four. In particular both $abci$ and $abcj$ are crowns.
+
+\medskip\noindent
+\textit{The minimum cannot be a base letter.}
+Suppose it is $a$ after relabeling. Either $abc$ occurs or both
+$abd,acd$ occur. Thus some active triple contains $ab$, and some
+contains $ac$. As $ij$ forces $a$, two switches over these pairs
+give
+\[
+ \rk(bij),\rk(cij)\geq5 .
+\]
+If $abc$ occurs then $\rk(bcij)\geq6$ by two switches over $abc$.
+Otherwise the all-on row for $abd$ contains $bij$ but misses $c$,
+so adjoining $c$ again gives $\rk(bcij)\geq6$.
+Now $bc$ and $ij$ have rank three, and $bci,bcj$ are crown triples.
+This violates Lemma~\ref{lem:ridge} on $b,c,i,j$.
+
+\medskip\noindent
+\textit{The minimum is $d$.}
+After permuting the base, $abd,acd$ are active. We have
+$C(ij)\cap abcd=d$ and $\rk(ij)=3$. Thus each $xij$ with $x\in abc$
+has rank at least four. Two switches over $abd,acd$, using
+$ij\Rightarrow d$, give
+\[
+ \rk(abij),\rk(acij)\geq6 .
+\]
+The all-on row for $abd$ contains $abij$ and misses $c$.
+It follows that $\rk(bcij)\geq5$ by adjoining $c$ to $bij$, and
+that $abcij$ is unsupported by adjoining $c$ to $abij$.
+In summary, on the five letters $abcij$ every triple has rank
+at least four, every four-set at least five, two four-sets at
+least six, and the five-set is unsupported.
+
+\medskip\noindent
+\textit{The final five-letter comparison.}
+Retain $abcij$ and score $2|W|-5$. In a layer write $k,p,s,q$
+for its numbers of triples, pairs, singletons, and four-sets;
+let $e$ indicate the empty trace. We claim
+\begin{equation}\label{eq:triangle-five}
+ k-p\leq 3,\qquad k-p\leq 2+s .
+\end{equation}
+Each pair lies in at most three triples, and if at least two of
+those triples occur their intersection makes the pair active.
+Counting incidences gives $3k\leq 10+2p$, proving the first
+inequality and the second for $s\geq1$ or $p\geq2$ by integrality.
+For $s=0$ and $k>0$, fix one active triple. Its intersections
+with all others are active pairs, and each such pair can arise
+from at most two others. Thus $k\leq1+2p$, which suffices for
+$p\leq1$. The case $k=0$ is immediate.
+
+The layer score $k-p+3q-3s-5e$ is therefore bounded by each of
+\[
+ 3+3q-3s-5e,\qquad 2+3q-2s-5e .
+\]
+At degree zero, $e=1$, $s=5$, $q\leq5$, giving strict loss.
+In a single $e=1$ and $q\leq3$, since $abij,acij$ cannot occur.
+If either crown $abci,abcj$ occurs then $s\geq4$ by
+Lemma~\ref{lem:crown}; otherwise $q\leq1$ and the second bound
+suffices. In a double $q=0$, and either $e=1$ or $s\geq1$ by the
+minimum property. Above degree two no triple or larger trace can
+occur. All layers are nonpositive, with a strictly negative total.
+This contradiction proves the theorem.
+\end{proof}
