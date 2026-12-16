@@ -1,0 +1,1269 @@
+{
+  "endpoint": "FranklHeightSeven",
+  "lean_commit": "611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9",
+  "modules": {
+    "AcceptanceGenerators": {
+      "bytes": 14080,
+      "file": "src/AcceptanceGenerators.lean",
+      "imports": [
+        "Std"
+      ],
+      "origin": "H7-R20/formal/source/inherited/AcceptanceGenerators.lean",
+      "sha256": "1efc4021abe94247fdd0b9953a172edad8db914b1ee6df309b42ba902ce73046"
+    },
+    "FranklHeightSeven": {
+      "bytes": 2977,
+      "file": "FranklHeightSeven.lean",
+      "imports": [
+        "H7SourceIsolated",
+        "H7ThreeIsolated",
+        "H7TriangleFinal",
+        "H7SixFinal"
+      ],
+      "origin": "H7-R22/formal/full/FranklHeightSeven.lean",
+      "sha256": "6542cbd1232da9f84f62334791ce996ea92742ed8b8fc81bb0230947cd661fa7"
+    },
+    "H7Branches": {
+      "bytes": 4448,
+      "file": "src/H7Branches.lean",
+      "imports": [
+        "H7RankCap"
+      ],
+      "origin": "H7-R20/formal/source/inherited/H7Branches.lean",
+      "sha256": "edb05cd7e20b7434c99b03f05dd355feb20d026b7a8cbca9201bc4a2355d1742"
+    },
+    "H7Core": {
+      "bytes": 7593,
+      "file": "src/H7Core.lean",
+      "imports": [
+        "H7Saturation"
+      ],
+      "origin": "H7-R20/formal/ledger/inherited/H7Core.lean",
+      "sha256": "c98c73cdb0bdcbe8a3b89692daa3d081c7df3e5c22816afffe5408eeeac30f36"
+    },
+    "H7CoreTickets": {
+      "bytes": 10129,
+      "file": "src/H7CoreTickets.lean",
+      "imports": [
+        "H7Core"
+      ],
+      "origin": "H7-R20/formal/ledger/inherited/H7CoreTickets.lean",
+      "sha256": "a04990f57e4611ad124f0aa76baddaa13bde680439938780e93ac4cd13fb4510"
+    },
+    "H7CubicExclusion": {
+      "bytes": 1108,
+      "file": "src/H7CubicExclusion.lean",
+      "imports": [
+        "H7MaskNormalize",
+        "H7MaskAssembly",
+        "H7ZeroLayer"
+      ],
+      "origin": "H7-R20/formal/source/inherited/H7CubicExclusion.lean",
+      "sha256": "68766de5e17d823787903879194b3c7ca565565be96c5129ef667da1e35ce3e3"
+    },
+    "H7DeepSlice": {
+      "bytes": 12853,
+      "file": "src/H7DeepSlice.lean",
+      "imports": [
+        "H7RankFourFinal"
+      ],
+      "origin": "H7-R20/formal/source/H7DeepSlice.lean",
+      "sha256": "d830e3dc4ba455a215de64d176bb1203f360743d1a7ee7e838b60356bdfb6703"
+    },
+    "H7Exchange": {
+      "bytes": 9321,
+      "file": "src/H7Exchange.lean",
+      "imports": [
+        "AcceptanceGenerators"
+      ],
+      "origin": "H7-R20/formal/source/inherited/H7Exchange.lean",
+      "sha256": "061ad0f65f6cb703bea549f12a7968a3e557478f7ef7a92eab7fe7bb243b04c2"
+    },
+    "H7FlowerKernel": {
+      "bytes": 9702,
+      "file": "src/H7FlowerKernel.lean",
+      "imports": [
+        "H7PetalKernel",
+        "H7FourBase"
+      ],
+      "origin": "H7-R20/formal/source/inherited/H7FlowerKernel.lean",
+      "sha256": "d727571c50dc3cdd9e73b107493a0d0cbd156cbd56e92cbdcec215c09e618b05"
+    },
+    "H7Forced": {
+      "bytes": 2572,
+      "file": "src/H7Forced.lean",
+      "imports": [
+        "H7DeepSlice"
+      ],
+      "origin": "H7-R20/formal/source/H7Forced.lean",
+      "sha256": "dd196511b58065608ce92f3daaaf064cb86859e9b4a508708d2ecf8b79ddb4ff"
+    },
+    "H7FourBase": {
+      "bytes": 18581,
+      "file": "src/H7FourBase.lean",
+      "imports": [
+        "H7MaskNormalize",
+        "H7MaskAssembly"
+      ],
+      "origin": "H7-R20/formal/source/inherited/H7FourBase.lean",
+      "sha256": "f1486dc40e67e4d870c9f268906616e99c0d8c3c54585e9058a58d2aefcd3b5d"
+    },
+    "H7FourProduce": {
+      "bytes": 11580,
+      "file": "src/H7FourProduce.lean",
+      "imports": [
+        "H7FourShapes"
+      ],
+      "origin": "H7-R20/formal/source/inherited/H7FourProduce.lean",
+      "sha256": "2b692ea449520b0062f359da518b0603948a4f8aa7039d282c30aad6224bd699"
+    },
+    "H7FourShapes": {
+      "bytes": 12008,
+      "file": "src/H7FourShapes.lean",
+      "imports": [
+        "H7FourBase",
+        "H7PetalKernel"
+      ],
+      "origin": "H7-R20/formal/source/inherited/H7FourShapes.lean",
+      "sha256": "92adf1214fbf19dbff4310890cf0ea76872f1c62b47541c7c0e96ae15dc85402"
+    },
+    "H7Gateway": {
+      "bytes": 3868,
+      "file": "src/H7Gateway.lean",
+      "imports": [
+        "H7ReducedRows"
+      ],
+      "origin": "H7-R20/formal/source/H7Gateway.lean",
+      "sha256": "fe438e55d8558996b82abe91422762d1f21bda7177a429dbc96fa8550f66b98c"
+    },
+    "H7LeafBase": {
+      "bytes": 9341,
+      "file": "src/H7LeafBase.lean",
+      "imports": [
+        "H7OrderedMargins"
+      ],
+      "origin": "H7-R20/formal/source/isolated/H7LeafBase.lean",
+      "sha256": "043585d2058c87d35e7d64d946b3a2109ac66c782ed206f2ac8cff78079a5cfa"
+    },
+    "H7LeafDefect": {
+      "bytes": 5705,
+      "file": "src/H7LeafDefect.lean",
+      "imports": [
+        "H7LeafFour"
+      ],
+      "origin": "H7-R20/formal/source/isolated/H7LeafDefect.lean",
+      "sha256": "bbb9e7475e22ce8d47caeee5b27e71ef01980fdc70409e173cfcdcf7f3cf9632"
+    },
+    "H7LeafFinal": {
+      "bytes": 2144,
+      "file": "src/H7LeafFinal.lean",
+      "imports": [
+        "H7LeafQuadDouble"
+      ],
+      "origin": "H7-R20/formal/source/isolated/H7LeafFinal.lean",
+      "sha256": "a0a15535e2df780008c05cd9e35f8c0dcb4b5dda785ce2cc6286a24fa9088c2b"
+    },
+    "H7LeafForced": {
+      "bytes": 7965,
+      "file": "src/H7LeafForced.lean",
+      "imports": [
+        "H7LeafBase"
+      ],
+      "origin": "H7-R20/formal/source/isolated/H7LeafForced.lean",
+      "sha256": "67ed9498bd2a27e31a0cc1a3702e30045250e80cb43beb46f60ea796071de06a"
+    },
+    "H7LeafFour": {
+      "bytes": 6744,
+      "file": "src/H7LeafFour.lean",
+      "imports": [
+        "H7LeafFourMap"
+      ],
+      "origin": "H7-R20/formal/source/isolated/H7LeafFour.lean",
+      "sha256": "23d1fc72f1d2e0f2d57ed79e2c16ef0d4f8b6c30efb500ea2cf04e654e7c342c"
+    },
+    "H7LeafFourMap": {
+      "bytes": 7535,
+      "file": "src/H7LeafFourMap.lean",
+      "imports": [
+        "H7LeafGeometry"
+      ],
+      "origin": "H7-R20/formal/source/isolated/H7LeafFourMap.lean",
+      "sha256": "cd1055f5a05bc608c4b451c41ffb6145ab305a5f357ff56e0367fd70e4c4044f"
+    },
+    "H7LeafGeometry": {
+      "bytes": 8307,
+      "file": "src/H7LeafGeometry.lean",
+      "imports": [
+        "H7LeafMask"
+      ],
+      "origin": "H7-R20/formal/source/isolated/H7LeafGeometry.lean",
+      "sha256": "443877b9e09ce7a60fbda77af908522129184a3f9f731e9349b7482ebef604c7"
+    },
+    "H7LeafMask": {
+      "bytes": 8574,
+      "file": "src/H7LeafMask.lean",
+      "imports": [
+        "H7LeafForced"
+      ],
+      "origin": "H7-R20/formal/source/isolated/H7LeafMask.lean",
+      "sha256": "08b23f4f8c1d9ad14655fface860e8d8b2643f96c4bd95b10b4f5e6e48feb0c9"
+    },
+    "H7LeafQuadDouble": {
+      "bytes": 7580,
+      "file": "src/H7LeafQuadDouble.lean",
+      "imports": [
+        "H7LeafQuadSingle"
+      ],
+      "origin": "H7-R20/formal/source/isolated/H7LeafQuadDouble.lean",
+      "sha256": "489fc4bcb1afeac71377f4a63f65730a30efe3209ecb0be9df58e815126b0114"
+    },
+    "H7LeafQuadMap": {
+      "bytes": 10422,
+      "file": "src/H7LeafQuadMap.lean",
+      "imports": [
+        "H7LeafStrip"
+      ],
+      "origin": "H7-R20/formal/source/isolated/H7LeafQuadMap.lean",
+      "sha256": "7ba11b222bcd46a963d0c36b38d78f884bc8affa70d62304436a53d6d7452de0"
+    },
+    "H7LeafQuadRanks": {
+      "bytes": 9142,
+      "file": "src/H7LeafQuadRanks.lean",
+      "imports": [
+        "H7LeafQuadMap"
+      ],
+      "origin": "H7-R20/formal/source/isolated/H7LeafQuadRanks.lean",
+      "sha256": "8791859daddff4ccec292831ece1364f4133f6cdc54a11ae1c6cebb158aa7a01"
+    },
+    "H7LeafQuadSingle": {
+      "bytes": 12478,
+      "file": "src/H7LeafQuadSingle.lean",
+      "imports": [
+        "H7LeafQuadRanks"
+      ],
+      "origin": "H7-R20/formal/source/isolated/H7LeafQuadSingle.lean",
+      "sha256": "32966cfdc78ec35bdc9ac39ca0936d3a8436f69aa8e2c51441654e09e18aa141"
+    },
+    "H7LeafRanks": {
+      "bytes": 9149,
+      "file": "src/H7LeafRanks.lean",
+      "imports": [
+        "H7LeafDefect"
+      ],
+      "origin": "H7-R20/formal/source/isolated/H7LeafRanks.lean",
+      "sha256": "8decc6e3c5d73867efc162302354b245bd2fcc220b61dfd2f3dedfffe438fc5a"
+    },
+    "H7LeafSix": {
+      "bytes": 4063,
+      "file": "src/H7LeafSix.lean",
+      "imports": [
+        "H7LeafSixSingle"
+      ],
+      "origin": "H7-R20/formal/source/isolated/H7LeafSix.lean",
+      "sha256": "a79596e53b0994a16b8456c1b322a72b36317da92b442ddb62e4aeb55e19f11d"
+    },
+    "H7LeafSixMap": {
+      "bytes": 10748,
+      "file": "src/H7LeafSixMap.lean",
+      "imports": [
+        "H7LeafRanks"
+      ],
+      "origin": "H7-R20/formal/source/isolated/H7LeafSixMap.lean",
+      "sha256": "65e79c1c100aa290cb3da77cc6940234c86e18d531b907a8ee1470754b265c34"
+    },
+    "H7LeafSixRanks": {
+      "bytes": 9838,
+      "file": "src/H7LeafSixRanks.lean",
+      "imports": [
+        "H7LeafSixMap"
+      ],
+      "origin": "H7-R20/formal/source/isolated/H7LeafSixRanks.lean",
+      "sha256": "0d87d1ffc33be23553f1970ebe4361cf9fc80017f4e67db3f66e221c67734cee"
+    },
+    "H7LeafSixSingle": {
+      "bytes": 3256,
+      "file": "src/H7LeafSixSingle.lean",
+      "imports": [
+        "H7LeafSixZero"
+      ],
+      "origin": "H7-R20/formal/source/isolated/H7LeafSixSingle.lean",
+      "sha256": "0b454c3a459c835cb3848797165f9e602081395f483e58fa0d9896918ecaf582"
+    },
+    "H7LeafSixZero": {
+      "bytes": 4335,
+      "file": "src/H7LeafSixZero.lean",
+      "imports": [
+        "H7LeafSixRanks"
+      ],
+      "origin": "H7-R20/formal/source/isolated/H7LeafSixZero.lean",
+      "sha256": "22ac5780ca6b7be8665a81ee0109c53d1c43628e0461e33a7a2771b902edce80"
+    },
+    "H7LeafStrip": {
+      "bytes": 8695,
+      "file": "src/H7LeafStrip.lean",
+      "imports": [
+        "H7LeafSix"
+      ],
+      "origin": "H7-R20/formal/source/isolated/H7LeafStrip.lean",
+      "sha256": "12497595bff1eca94c7d1172ed3451e1f3e728e9ba21015c0b0c74e0ccdfd9f3"
+    },
+    "H7LineSum": {
+      "bytes": 4785,
+      "file": "src/H7LineSum.lean",
+      "imports": [
+        "H7SaturationRank"
+      ],
+      "origin": "H7-R20/formal/ledger/inherited/H7LineSum.lean",
+      "sha256": "b9260319d09a2f70cf0645b3fc9a3170523dc19b2e8a061ad70ec40cb443fd37"
+    },
+    "H7MaskAssembly": {
+      "bytes": 2926,
+      "file": "src/H7MaskAssembly.lean",
+      "imports": [
+        "H7MaskSingle"
+      ],
+      "origin": "H7-R20/formal/source/inherited/H7MaskAssembly.lean",
+      "sha256": "135ee23f84df0b32c88fd326eb8c7a26efbf03088b7fb930fa630f4ee0b340d2"
+    },
+    "H7MaskGrowth": {
+      "bytes": 5260,
+      "file": "src/H7MaskGrowth.lean",
+      "imports": [
+        "H7MaskSingle"
+      ],
+      "origin": "H7-R20/formal/source/inherited/H7MaskGrowth.lean",
+      "sha256": "f68e0509ba638be227e5c9a51a4c77a416f6502b19b1fb69f4a0554f6e566b88"
+    },
+    "H7MaskLayer": {
+      "bytes": 10401,
+      "file": "src/H7MaskLayer.lean",
+      "imports": [
+        "H7MaskMap",
+        "H7TraceZero"
+      ],
+      "origin": "H7-R20/formal/source/inherited/H7MaskLayer.lean",
+      "sha256": "e6778031d01228a62063d57696ccb7297748ec95d8c1dd6d2bef471c29ab17a6"
+    },
+    "H7MaskMap": {
+      "bytes": 12175,
+      "file": "src/H7MaskMap.lean",
+      "imports": [
+        "H7OrderedMargins",
+        "H7TraceLocal"
+      ],
+      "origin": "H7-R20/formal/source/inherited/H7MaskMap.lean",
+      "sha256": "17f1758f236c64dca85b547fdeb32756df7dc16baef530e28d6d75a30f2576b9"
+    },
+    "H7MaskNormalize": {
+      "bytes": 7765,
+      "file": "src/H7MaskNormalize.lean",
+      "imports": [
+        "H7MaskGrowth"
+      ],
+      "origin": "H7-R20/formal/source/inherited/H7MaskNormalize.lean",
+      "sha256": "c014eb5063deeef4351f110b859b8071654ea94a4dbedc754d1c7b1d1bf61f5a"
+    },
+    "H7MaskSingle": {
+      "bytes": 11064,
+      "file": "src/H7MaskSingle.lean",
+      "imports": [
+        "H7MaskLayer"
+      ],
+      "origin": "H7-R20/formal/source/inherited/H7MaskSingle.lean",
+      "sha256": "050eb5869ca3c920d93cfacb4a7b1298c32e55bcee8e2138da814de557d5bc3e"
+    },
+    "H7MixedDouble": {
+      "bytes": 6337,
+      "file": "src/H7MixedDouble.lean",
+      "imports": [
+        "H7MixedLift"
+      ],
+      "origin": "H7-R20/formal/source/inherited/H7MixedDouble.lean",
+      "sha256": "4f10c7df41846b36c2f72e2e0298fdab46f870b452b74d6aab3411bbfe207eac"
+    },
+    "H7MixedFresh": {
+      "bytes": 4304,
+      "file": "src/H7MixedFresh.lean",
+      "imports": [
+        "H7MixedDouble"
+      ],
+      "origin": "H7-R20/formal/source/inherited/H7MixedFresh.lean",
+      "sha256": "f06a42d1243f0a22d1b37a46d9b74602670705ac1509028422d84cd2ca887cff"
+    },
+    "H7MixedLift": {
+      "bytes": 10644,
+      "file": "src/H7MixedLift.lean",
+      "imports": [
+        "H7PureDispatch"
+      ],
+      "origin": "H7-R20/formal/source/inherited/H7MixedLift.lean",
+      "sha256": "6994220fc69d4a261fa38736df1be3560521f6692b71d6de27cb24e0e7cb7cc6"
+    },
+    "H7Ordered": {
+      "bytes": 11048,
+      "file": "src/H7Ordered.lean",
+      "imports": [
+        "H7Quadrangle",
+        "H7PrefixReceipts"
+      ],
+      "origin": "H7-R20/formal/source/inherited/H7Ordered.lean",
+      "sha256": "69d7a1074e0c17c6e960de3c7a4c97e0a773f84cf692e5e0b9dcbba79655ea75"
+    },
+    "H7OrderedBasis": {
+      "bytes": 17941,
+      "file": "src/H7OrderedBasis.lean",
+      "imports": [
+        "H7Ordered"
+      ],
+      "origin": "H7-R20/formal/source/inherited/H7OrderedBasis.lean",
+      "sha256": "ebb5d4a3369db3561a2a4d5671736ab82a89bb1e752a2f6195af0f10f8a6350f"
+    },
+    "H7OrderedMargins": {
+      "bytes": 16391,
+      "file": "src/H7OrderedMargins.lean",
+      "imports": [
+        "H7OrderedBasis"
+      ],
+      "origin": "H7-R20/formal/source/inherited/H7OrderedMargins.lean",
+      "sha256": "d3cd149cd5cc47269dc0ac8b67a816fb60ad7309d05cc57377d4c276fadc6057"
+    },
+    "H7PetalFinal": {
+      "bytes": 1898,
+      "file": "src/H7PetalFinal.lean",
+      "imports": [
+        "H7PetalKernel",
+        "H7FourBase",
+        "H7CubicExclusion",
+        "H7TripleBridge"
+      ],
+      "origin": "H7-R20/formal/source/inherited/H7PetalFinal.lean",
+      "sha256": "6e66bf303ca133e2c18f4490b7d4f093122ad0626e1c0a4a3428d9a2ccaa9853"
+    },
+    "H7PetalKernel": {
+      "bytes": 8202,
+      "file": "src/H7PetalKernel.lean",
+      "imports": [
+        "H7MaskNormalize"
+      ],
+      "origin": "H7-R20/formal/source/inherited/H7PetalKernel.lean",
+      "sha256": "51aa2af200d56bb7e26940ab7aac6b57c67b10dba2589fcc6727d2714ab2aea7"
+    },
+    "H7PetalSlots": {
+      "bytes": 11537,
+      "file": "src/H7PetalSlots.lean",
+      "imports": [
+        "H7PetalFinal"
+      ],
+      "origin": "H7-R20/formal/source/inherited/H7PetalSlots.lean",
+      "sha256": "1537016ec1b800d3a9d891b54826d8cfd00bd28a04c5724b35cc998b2f4e6a8c"
+    },
+    "H7PositiveBridge": {
+      "bytes": 2639,
+      "file": "src/H7PositiveBridge.lean",
+      "imports": [
+        "H7PetalSlots",
+        "H7FourShapes"
+      ],
+      "origin": "H7-R20/formal/source/inherited/H7PositiveBridge.lean",
+      "sha256": "094a2124a23e3ba145d1b2656bf5c0eb4f3ba8e820e24beb2fd7cdd08ad774b3"
+    },
+    "H7PrefixReceipts": {
+      "bytes": 6902,
+      "file": "src/H7PrefixReceipts.lean",
+      "imports": [
+        "H7Branches"
+      ],
+      "origin": "H7-R20/formal/source/inherited/H7PrefixReceipts.lean",
+      "sha256": "9187f501b05429c54d6ec105720b4ca8d0d8012604f7925f3b6831ef60b6f974"
+    },
+    "H7PrivateBase": {
+      "bytes": 3943,
+      "file": "src/H7PrivateBase.lean",
+      "imports": [
+        "H7PrivateStrict",
+        "H7ThreeBook"
+      ],
+      "origin": "H7-R21/formal/private/H7PrivateBase.lean",
+      "sha256": "81f27d36f39ff6248e0af666fd3e0a027e4596478214ca9591143e6bf7eba799"
+    },
+    "H7PrivateCount": {
+      "bytes": 4465,
+      "file": "src/H7PrivateCount.lean",
+      "imports": [
+        "H7ThreeTight"
+      ],
+      "origin": "H7-R21/formal/private/H7PrivateCount.lean",
+      "sha256": "e5240923212b7039e5e251312b4ea4ee84caf564f3fc23de0fca7d2af4f75f5c"
+    },
+    "H7PrivateLine": {
+      "bytes": 3009,
+      "file": "src/H7PrivateLine.lean",
+      "imports": [
+        "H7PrivateBase"
+      ],
+      "origin": "H7-R21/formal/private/H7PrivateLine.lean",
+      "sha256": "be78e364fbe911d9741da8efb5431e0a860a5cfb59ab775a321ac7d69b99ae5a"
+    },
+    "H7PrivateStrict": {
+      "bytes": 2478,
+      "file": "src/H7PrivateStrict.lean",
+      "imports": [
+        "H7ThreeTight"
+      ],
+      "origin": "H7-R21/formal/private/H7PrivateStrict.lean",
+      "sha256": "baa10fa0c7bbb0f1f5adfbe695e8ac5ae3837c793c9423a837647ec8ae038614"
+    },
+    "H7Profiles": {
+      "bytes": 10053,
+      "file": "src/H7Profiles.lean",
+      "imports": [
+        "Std"
+      ],
+      "origin": "H7-R20/formal/source/H7Profiles.lean",
+      "sha256": "b475e0f83b3ca887e9a0411c0345e5313368de07f4476efe9955e12a20b7c58c"
+    },
+    "H7PureDispatch": {
+      "bytes": 1372,
+      "file": "src/H7PureDispatch.lean",
+      "imports": [
+        "H7PureGreedy",
+        "H7PositiveBridge",
+        "H7FourProduce"
+      ],
+      "origin": "H7-R20/formal/source/inherited/H7PureDispatch.lean",
+      "sha256": "9bf490c8c6c565db4cf8a1bd607409214196d5769b1e5343969ca507a8bfcf8f"
+    },
+    "H7PureGreedy": {
+      "bytes": 6007,
+      "file": "src/H7PureGreedy.lean",
+      "imports": [
+        "H7PetalSlots"
+      ],
+      "origin": "H7-R20/formal/source/inherited/H7PureGreedy.lean",
+      "sha256": "7363339182191f8fea1d68d81a18cb0edce758203b67a3efa353e64980a6e694"
+    },
+    "H7QTwo": {
+      "bytes": 15255,
+      "file": "src/H7QTwo.lean",
+      "imports": [
+        "H7CoreTickets"
+      ],
+      "origin": "H7-R20/formal/ledger/inherited/H7QTwo.lean",
+      "sha256": "04478d249106953be7a8bfbb531bb8bb1dbd7ef8dd7b9807f26d278113690d3d"
+    },
+    "H7Quadrangle": {
+      "bytes": 9691,
+      "file": "src/H7Quadrangle.lean",
+      "imports": [
+        "H7Branches"
+      ],
+      "origin": "H7-R20/formal/source/inherited/H7Quadrangle.lean",
+      "sha256": "06319016d66ee41548cde86903dfd9acbde59dd16d89efbba6d9bdb72e3cdd80"
+    },
+    "H7RankCap": {
+      "bytes": 10870,
+      "file": "src/H7RankCap.lean",
+      "imports": [
+        "H7Exchange"
+      ],
+      "origin": "H7-R20/formal/source/inherited/H7RankCap.lean",
+      "sha256": "58b66da4119bb9b94bf38b4a2a1eb51715b0416fb4455cf14ca89b95d9a7a7a5"
+    },
+    "H7RankFourAccounts": {
+      "bytes": 8541,
+      "file": "src/H7RankFourAccounts.lean",
+      "imports": [
+        "H7ResidualGreedy"
+      ],
+      "origin": "H7-R20/formal/source/inherited/H7RankFourAccounts.lean",
+      "sha256": "8b30bc453efc3f6041bc5ef681fe082f14eadc6e8ba314e9f3b22a91ddf4ff7f"
+    },
+    "H7RankFourClaims": {
+      "bytes": 5986,
+      "file": "src/H7RankFourClaims.lean",
+      "imports": [
+        "H7RankFourAccounts"
+      ],
+      "origin": "H7-R20/formal/source/inherited/H7RankFourClaims.lean",
+      "sha256": "9a52f4c19893d0c4c49de482db39eea6f4bbd6ac18d1d4894ee1b7b700eaa20d"
+    },
+    "H7RankFourFinal": {
+      "bytes": 1669,
+      "file": "src/H7RankFourFinal.lean",
+      "imports": [
+        "H7RankFourPriority"
+      ],
+      "origin": "H7-R20/formal/source/inherited/H7RankFourFinal.lean",
+      "sha256": "12d9d350c22945f23ee02fd7734b519f43c650e412330065002f43332bd70740"
+    },
+    "H7RankFourPriority": {
+      "bytes": 7570,
+      "file": "src/H7RankFourPriority.lean",
+      "imports": [
+        "H7RankFourClaims",
+        "H7ResidualDispatch"
+      ],
+      "origin": "H7-R20/formal/source/inherited/H7RankFourPriority.lean",
+      "sha256": "c7a11f3a0dc7cc3ce506c17da673d3f0492888dec319ab736d6271fd2f022e25"
+    },
+    "H7ReducedRows": {
+      "bytes": 7227,
+      "file": "src/H7ReducedRows.lean",
+      "imports": [
+        "H7WeakGround",
+        "H7Forced"
+      ],
+      "origin": "H7-R20/formal/source/H7ReducedRows.lean",
+      "sha256": "223b58de594ec2e031085241e486ee105f02194ad87d89ce62cbc2c1a449b6a2"
+    },
+    "H7ResidualDispatch": {
+      "bytes": 962,
+      "file": "src/H7ResidualDispatch.lean",
+      "imports": [
+        "H7ResidualGreedy",
+        "H7MixedFresh"
+      ],
+      "origin": "H7-R20/formal/source/inherited/H7ResidualDispatch.lean",
+      "sha256": "c0ffde5d5801f54d3fdb066a215ab0263548e2f68640a8c3a9f014f14c89651a"
+    },
+    "H7ResidualGreedy": {
+      "bytes": 5592,
+      "file": "src/H7ResidualGreedy.lean",
+      "imports": [
+        "H7ResidualSeed",
+        "H7MixedLift"
+      ],
+      "origin": "H7-R20/formal/source/inherited/H7ResidualGreedy.lean",
+      "sha256": "fb9612148677636ed4b7ba8ccb80856006803ccda48a95dcb0bca62fe5d89156"
+    },
+    "H7ResidualSeed": {
+      "bytes": 4826,
+      "file": "src/H7ResidualSeed.lean",
+      "imports": [
+        "H7FlowerKernel",
+        "H7PetalSlots"
+      ],
+      "origin": "H7-R20/formal/source/inherited/H7ResidualSeed.lean",
+      "sha256": "12f61bda58554e9bd337eb0ef1ecf646de72712ce310d6264d31a583453759e4"
+    },
+    "H7Saturation": {
+      "bytes": 8889,
+      "file": "src/H7Saturation.lean",
+      "imports": [
+        "H7RankCap"
+      ],
+      "origin": "H7-R20/formal/source/isolated/H7Saturation.lean",
+      "sha256": "c33357621bb96c42e0da969346fec92ecb95121970065898562d268e5729eb56"
+    },
+    "H7SaturationRank": {
+      "bytes": 6566,
+      "file": "src/H7SaturationRank.lean",
+      "imports": [
+        "H7Saturation"
+      ],
+      "origin": "H7-R20/formal/source/isolated/H7SaturationRank.lean",
+      "sha256": "8a25a1ede4aeef7bae7401f50766788b999ebdd13195cee6cc1249983b67e30f"
+    },
+    "H7SixBlocks": {
+      "bytes": 9921,
+      "file": "src/H7SixBlocks.lean",
+      "imports": [
+        "H7SixLayer"
+      ],
+      "origin": "H7-R20/formal/core/H7SixBlocks.lean",
+      "sha256": "9d86433fc0b0640842ebf4845c171d30ee1b9aba055fcb7400cc3fb994df12af"
+    },
+    "H7SixDouble": {
+      "bytes": 2856,
+      "file": "src/H7SixDouble.lean",
+      "imports": [
+        "H7SixPrices"
+      ],
+      "origin": "H7-R20/formal/core/H7SixDouble.lean",
+      "sha256": "5e43f5fe27b3fda7d50572fcede6de32e2c1e8a3c96f4fa82d2aaf438b8c782b"
+    },
+    "H7SixFinal": {
+      "bytes": 5030,
+      "file": "src/H7SixFinal.lean",
+      "imports": [
+        "H7SixSingle"
+      ],
+      "origin": "H7-R20/formal/core/H7SixFinal.lean",
+      "sha256": "1b64f09c80be261cacc77894dd81d50a12824d719fba1a3453d25db41cec6d7a"
+    },
+    "H7SixGeometry": {
+      "bytes": 10323,
+      "file": "src/H7SixGeometry.lean",
+      "imports": [
+        "H7ThreeTight",
+        "H7OrderedMargins"
+      ],
+      "origin": "H7-R20/formal/core/H7SixGeometry.lean",
+      "sha256": "b4179c0bc270cfacb54a274f6f151c678559c695547499cec105f60302d524e9"
+    },
+    "H7SixLayer": {
+      "bytes": 8023,
+      "file": "src/H7SixLayer.lean",
+      "imports": [
+        "H7SixGeometry"
+      ],
+      "origin": "H7-R20/formal/core/H7SixLayer.lean",
+      "sha256": "e591235729ce114c4ab62fab69da3198e18bd0631da9435a107a65464523a197"
+    },
+    "H7SixPrices": {
+      "bytes": 6986,
+      "file": "src/H7SixPrices.lean",
+      "imports": [
+        "H7SixWings"
+      ],
+      "origin": "H7-R20/formal/core/H7SixPrices.lean",
+      "sha256": "2ca126b9644534762ed01ded670faf0b587c5152f864df654bf2eca27447d0ae"
+    },
+    "H7SixSingle": {
+      "bytes": 6895,
+      "file": "src/H7SixSingle.lean",
+      "imports": [
+        "H7SixDouble"
+      ],
+      "origin": "H7-R20/formal/core/H7SixSingle.lean",
+      "sha256": "cad6dcafe3d5957300c0e5aab4aa25472c6c12987dfce173f25fc43227311f41"
+    },
+    "H7SixWings": {
+      "bytes": 9466,
+      "file": "src/H7SixWings.lean",
+      "imports": [
+        "H7SixBlocks"
+      ],
+      "origin": "H7-R20/formal/core/H7SixWings.lean",
+      "sha256": "618e7554f723190bbbeeffc48ef23e6ae90c759f3261fa87c7cfaa13931a8501"
+    },
+    "H7SourceIsolated": {
+      "bytes": 2973,
+      "file": "src/H7SourceIsolated.lean",
+      "imports": [
+        "H7Gateway",
+        "H7LeafFinal",
+        "H7SaturationRank"
+      ],
+      "origin": "H7-R20/formal/source/H7SourceIsolated.lean",
+      "sha256": "a378fca32af66b8eaf388986b7d64a7b72bff1f70b9cffc507d077c5419ba39d"
+    },
+    "H7ThreeAlternates": {
+      "bytes": 5570,
+      "file": "src/H7ThreeAlternates.lean",
+      "imports": [
+        "H7ThreeTight"
+      ],
+      "origin": "H7-R20/formal/ledger/H7ThreeAlternates.lean",
+      "sha256": "7f915a302c0eaaf9b0c26adbf56b4f2c6572caea02da9bced9b5dbca8c95a24e"
+    },
+    "H7ThreeBank": {
+      "bytes": 7421,
+      "file": "src/H7ThreeBank.lean",
+      "imports": [
+        "H7ThreeReserve"
+      ],
+      "origin": "H7-R20/formal/ledger/H7ThreeBank.lean",
+      "sha256": "cf6635a4f04af8bf9f2936b93cdac54b7c08c71b1e7c6d31de44dab2f9d8a2a8"
+    },
+    "H7ThreeBonus": {
+      "bytes": 6356,
+      "file": "src/H7ThreeBonus.lean",
+      "imports": [
+        "H7ThreeNegative"
+      ],
+      "origin": "H7-R21/formal/ledger/H7ThreeBonus.lean",
+      "sha256": "3c772a14e85708f896e996899d9d3ba49cf4514fd208270bb047b1a1e87e8fc5"
+    },
+    "H7ThreeBook": {
+      "bytes": 7417,
+      "file": "src/H7ThreeBook.lean",
+      "imports": [
+        "H7ThreePaid"
+      ],
+      "origin": "H7-R20/formal/ledger/H7ThreeBook.lean",
+      "sha256": "49b931dd9e85b6eadf2d7ca700efe5dc88af8614dff93f8fd2f2dd06e364b0af"
+    },
+    "H7ThreeBudget": {
+      "bytes": 8965,
+      "file": "src/H7ThreeBudget.lean",
+      "imports": [
+        "H7ThreeSelect"
+      ],
+      "origin": "H7-R20/formal/ledger/inherited/H7ThreeBudget.lean",
+      "sha256": "2fc71f7dfc0980abbbc3c9b6cfdf77c42d497ef585213d98ce44b65bb21cc8f0"
+    },
+    "H7ThreeCapacities": {
+      "bytes": 7237,
+      "file": "src/H7ThreeCapacities.lean",
+      "imports": [
+        "H7ThreeLow"
+      ],
+      "origin": "H7-R20/formal/ledger/inherited/H7ThreeCapacities.lean",
+      "sha256": "d3df0ab38e4caf0385acf4475f605031fba5eeaaa3f0d667830e57414b8f691e"
+    },
+    "H7ThreeClaims": {
+      "bytes": 7453,
+      "file": "src/H7ThreeClaims.lean",
+      "imports": [
+        "H7ThreeRecovery"
+      ],
+      "origin": "H7-R20/formal/ledger/inherited/H7ThreeClaims.lean",
+      "sha256": "c8bedf57c106d959414814b6fa40d8dd3b6609c5cfb5184f7b0bfa08441b492f"
+    },
+    "H7ThreeCrossing": {
+      "bytes": 5196,
+      "file": "src/H7ThreeCrossing.lean",
+      "imports": [
+        "H7ThreeAlternates"
+      ],
+      "origin": "H7-R20/formal/ledger/H7ThreeCrossing.lean",
+      "sha256": "d3f9d5b44bb3fa9fcbe1d216470e6661058897b960c9b7976623fc64a58b171b"
+    },
+    "H7ThreeFaces": {
+      "bytes": 8110,
+      "file": "src/H7ThreeFaces.lean",
+      "imports": [
+        "H7ThreeClaims"
+      ],
+      "origin": "H7-R20/formal/ledger/inherited/H7ThreeFaces.lean",
+      "sha256": "ee6a3b5c815c6ffe3c96684f6669c7cecca68882aafd2d8a1c8a0aff268efed6"
+    },
+    "H7ThreeIsolated": {
+      "bytes": 3288,
+      "file": "src/H7ThreeIsolated.lean",
+      "imports": [
+        "H7ThreePure"
+      ],
+      "origin": "H7-R21/formal/ledger/H7ThreeIsolated.lean",
+      "sha256": "0f39fb500820d13c56830c4838a93d8bd0031ed27ed6a2cf62274e5db9b8737f"
+    },
+    "H7ThreeLow": {
+      "bytes": 7395,
+      "file": "src/H7ThreeLow.lean",
+      "imports": [
+        "H7ThreeMulti"
+      ],
+      "origin": "H7-R20/formal/ledger/inherited/H7ThreeLow.lean",
+      "sha256": "1063c033883b76a63fa542175736453309f294292d2b3a5774fd431a3133f3ba"
+    },
+    "H7ThreeMulti": {
+      "bytes": 8544,
+      "file": "src/H7ThreeMulti.lean",
+      "imports": [
+        "H7ThreeFaces"
+      ],
+      "origin": "H7-R20/formal/ledger/inherited/H7ThreeMulti.lean",
+      "sha256": "30f0605129a0dbb4b72d5834c7b37f5895bac2af5a6f87f7f5c602fd3f6e990b"
+    },
+    "H7ThreeNegative": {
+      "bytes": 6371,
+      "file": "src/H7ThreeNegative.lean",
+      "imports": [
+        "H7ThreeSurplus",
+        "H7PrivateCount"
+      ],
+      "origin": "H7-R21/formal/ledger/H7ThreeNegative.lean",
+      "sha256": "b80ed3791067db4bae228cd51635892489193fbb08e2713d8d43c63a21b54738"
+    },
+    "H7ThreePaid": {
+      "bytes": 6943,
+      "file": "src/H7ThreePaid.lean",
+      "imports": [
+        "H7ThreePricing"
+      ],
+      "origin": "H7-R20/formal/ledger/H7ThreePaid.lean",
+      "sha256": "845efc3d2c92d2b19234cbefd30c5bfe2cbfe12d67805aeb52c0e4fc03ff2eaa"
+    },
+    "H7ThreePricing": {
+      "bytes": 5623,
+      "file": "src/H7ThreePricing.lean",
+      "imports": [
+        "H7ThreeWallet"
+      ],
+      "origin": "H7-R20/formal/ledger/H7ThreePricing.lean",
+      "sha256": "b87a9f441a5f00347ec0650e559b0398c6b310d449acf37c60bd4755c2e4f199"
+    },
+    "H7ThreePure": {
+      "bytes": 4808,
+      "file": "src/H7ThreePure.lean",
+      "imports": [
+        "H7ThreeZero",
+        "H7PrivateLine"
+      ],
+      "origin": "H7-R21/formal/ledger/H7ThreePure.lean",
+      "sha256": "3f93649c5dee935b450be24ebdf14f18d07e510ce40311551d51e116d7d86b3a"
+    },
+    "H7ThreeRecovery": {
+      "bytes": 7089,
+      "file": "src/H7ThreeRecovery.lean",
+      "imports": [
+        "H7ThreeBudget"
+      ],
+      "origin": "H7-R20/formal/ledger/inherited/H7ThreeRecovery.lean",
+      "sha256": "87202147e5769707b87bcf46038be022c890f9d6f8ee7c99e459d2acb7bc1e5c"
+    },
+    "H7ThreeReserve": {
+      "bytes": 6610,
+      "file": "src/H7ThreeReserve.lean",
+      "imports": [
+        "H7ThreeCrossing"
+      ],
+      "origin": "H7-R20/formal/ledger/H7ThreeReserve.lean",
+      "sha256": "7d8aef6a541fc00c62d3f4b890aba0a05db834b6e91857352eeae9e6b493ac8f"
+    },
+    "H7ThreeRoutes": {
+      "bytes": 5868,
+      "file": "src/H7ThreeRoutes.lean",
+      "imports": [
+        "H7ThreeBook"
+      ],
+      "origin": "H7-R21/formal/ledger/H7ThreeRoutes.lean",
+      "sha256": "f99147bf8a4d3379ebb15520fe6dd4da82c8059772631cb550573ed58431729f"
+    },
+    "H7ThreeSelect": {
+      "bytes": 8462,
+      "file": "src/H7ThreeSelect.lean",
+      "imports": [
+        "H7QTwo",
+        "H7LineSum"
+      ],
+      "origin": "H7-R20/formal/ledger/inherited/H7ThreeSelect.lean",
+      "sha256": "7cd2505171ffac11cb27a1393ab412b2a22b76d5f992c1e9346ca0bae72e8639"
+    },
+    "H7ThreeShares": {
+      "bytes": 5338,
+      "file": "src/H7ThreeShares.lean",
+      "imports": [
+        "H7ThreeRoutes"
+      ],
+      "origin": "H7-R21/formal/ledger/H7ThreeShares.lean",
+      "sha256": "9f7a114575a1e3955f02a830ab6dd063b667fb263fa2100fd580b841965c56d8"
+    },
+    "H7ThreeSurplus": {
+      "bytes": 5817,
+      "file": "src/H7ThreeSurplus.lean",
+      "imports": [
+        "H7ThreeShares"
+      ],
+      "origin": "H7-R21/formal/ledger/H7ThreeSurplus.lean",
+      "sha256": "11207f2d64e4e0497ec3b99712323258a46548d5ae928d597fd9fbb5b2d17242"
+    },
+    "H7ThreeTight": {
+      "bytes": 7846,
+      "file": "src/H7ThreeTight.lean",
+      "imports": [
+        "H7ThreeCapacities"
+      ],
+      "origin": "H7-R20/formal/ledger/inherited/H7ThreeTight.lean",
+      "sha256": "7815fdb941be6769b6708bb6902bd09930c6a20874fb495595495e53b9f31d18"
+    },
+    "H7ThreeWallet": {
+      "bytes": 5937,
+      "file": "src/H7ThreeWallet.lean",
+      "imports": [
+        "H7ThreeBank"
+      ],
+      "origin": "H7-R20/formal/ledger/H7ThreeWallet.lean",
+      "sha256": "f0a68a5ef37e7cf867f034e4d42d0489075b4f5e0faa358ec3005c89d4b6c446"
+    },
+    "H7ThreeZero": {
+      "bytes": 3333,
+      "file": "src/H7ThreeZero.lean",
+      "imports": [
+        "H7ThreeBonus"
+      ],
+      "origin": "H7-R21/formal/ledger/H7ThreeZero.lean",
+      "sha256": "ce356947511dd817555302bfcaa201f0f863323552abc5ceea73d8a80232b160"
+    },
+    "H7TraceCert0": {
+      "bytes": 26290,
+      "file": "src/H7TraceCert0.lean",
+      "imports": [
+        "H7TraceCore"
+      ],
+      "origin": "H7-R20/formal/source/inherited/H7TraceCert0.lean",
+      "sha256": "7ae31f675aeab6ac49e56afb97c139189fd1c08136dc04c70a5c92519a3f1ddc"
+    },
+    "H7TraceCert1": {
+      "bytes": 10896,
+      "file": "src/H7TraceCert1.lean",
+      "imports": [
+        "H7TraceCore"
+      ],
+      "origin": "H7-R20/formal/source/inherited/H7TraceCert1.lean",
+      "sha256": "c03b04cf9d926082c317b1019339a8380caef3e0deaa26d20f16c63a0d96ee02"
+    },
+    "H7TraceCert2": {
+      "bytes": 12049,
+      "file": "src/H7TraceCert2.lean",
+      "imports": [
+        "H7TraceCore"
+      ],
+      "origin": "H7-R20/formal/source/inherited/H7TraceCert2.lean",
+      "sha256": "9bff210fe9f52ce91fd992e9e3bdbae9050acb2a5a5b7361d41093a00b109d25"
+    },
+    "H7TraceCert3": {
+      "bytes": 3609,
+      "file": "src/H7TraceCert3.lean",
+      "imports": [
+        "H7TraceCore"
+      ],
+      "origin": "H7-R20/formal/source/inherited/H7TraceCert3.lean",
+      "sha256": "8920c77c56a81ee302ec37a7eb803c8fe3618524d0909a7fdc4cccee5c605c17"
+    },
+    "H7TraceCore": {
+      "bytes": 9970,
+      "file": "src/H7TraceCore.lean",
+      "imports": [
+        "Init"
+      ],
+      "origin": "H7-R20/formal/source/inherited/H7TraceCore.lean",
+      "sha256": "22df297832e7bd019faff1f59efcf8b58ab4d695cecdc636607d67d87a3c016f"
+    },
+    "H7TraceGeometry": {
+      "bytes": 4434,
+      "file": "src/H7TraceGeometry.lean",
+      "imports": [
+        "H7TraceCore"
+      ],
+      "origin": "H7-R20/formal/source/inherited/H7TraceGeometry.lean",
+      "sha256": "dd459029ff888c6d56813333f37c0023308ed7d5d97fb5996ab6039188d9bc2a"
+    },
+    "H7TraceLocal": {
+      "bytes": 7213,
+      "file": "src/H7TraceLocal.lean",
+      "imports": [
+        "H7TraceGeometry",
+        "H7TraceCert0",
+        "H7TraceCert1",
+        "H7TraceCert2",
+        "H7TraceCert3"
+      ],
+      "origin": "H7-R20/formal/source/inherited/H7TraceLocal.lean",
+      "sha256": "961589d924906e7610ad33f3b2327e82cbb5edee90b55b52e30f67eaa240cfef"
+    },
+    "H7TraceZero": {
+      "bytes": 7238,
+      "file": "src/H7TraceZero.lean",
+      "imports": [
+        "H7TraceGeometry"
+      ],
+      "origin": "H7-R20/formal/source/inherited/H7TraceZero.lean",
+      "sha256": "0d0fed0e6feb7de33debdf8853cebbfc1ef0c13119bbb29c6acc704f38616b0b"
+    },
+    "H7TriangleBase": {
+      "bytes": 7612,
+      "file": "src/H7TriangleBase.lean",
+      "imports": [
+        "H7LeafRanks",
+        "H7ThreeLow"
+      ],
+      "origin": "H7-R21/formal/triangle/H7TriangleBase.lean",
+      "sha256": "00bda2c894568d337c028d6f8c4cb9f83ecc8ce003ce93c92e2a68bbfddfe6f8"
+    },
+    "H7TriangleBid": {
+      "bytes": 9425,
+      "file": "src/H7TriangleBid.lean",
+      "imports": [
+        "H7TriangleFourMap"
+      ],
+      "origin": "H7-R21/formal/triangle/H7TriangleBid.lean",
+      "sha256": "c690344fd826ea7988fac570cb2a3311df768046ea7d38e2202f1b75f53fb6bb"
+    },
+    "H7TriangleCrown": {
+      "bytes": 5428,
+      "file": "src/H7TriangleCrown.lean",
+      "imports": [
+        "H7TriangleSix"
+      ],
+      "origin": "H7-R21/formal/triangle/H7TriangleCrown.lean",
+      "sha256": "6e8e6496d79364a11e494ed7be31d7553437ddda225f02b9f9d14c697211845f"
+    },
+    "H7TriangleDoubleFloor": {
+      "bytes": 1027,
+      "file": "src/H7TriangleDoubleFloor.lean",
+      "imports": [
+        "H7TriangleBase"
+      ],
+      "origin": "H7-R21/formal/triangle/H7TriangleDoubleFloor.lean",
+      "sha256": "b6fc1b9406630ffd230bc22c2858f8dee02572f8909a41528af5fb9e67458229"
+    },
+    "H7TriangleFinal": {
+      "bytes": 1130,
+      "file": "src/H7TriangleFinal.lean",
+      "imports": [
+        "H7TriangleReduction",
+        "H7TriangleFive"
+      ],
+      "origin": "H7-R21/formal/triangle/H7TriangleFinal.lean",
+      "sha256": "4bfb1aed0267c75be3f6e13928c4e50ac3c3979bf5c4685c4304b5ba0a9ffafd"
+    },
+    "H7TriangleFive": {
+      "bytes": 8007,
+      "file": "src/H7TriangleFive.lean",
+      "imports": [
+        "H7TriangleFiveCount",
+        "H7TriangleDoubleFloor"
+      ],
+      "origin": "H7-R21/formal/triangle/H7TriangleFive.lean",
+      "sha256": "e4db02d0f2d798a582f805df5e7c44876aff0822a20893ff4a1fbce7b8622674"
+    },
+    "H7TriangleFiveCount": {
+      "bytes": 10167,
+      "file": "src/H7TriangleFiveCount.lean",
+      "imports": [
+        "H7TriangleFiveMap"
+      ],
+      "origin": "H7-R21/formal/triangle/H7TriangleFiveCount.lean",
+      "sha256": "8519ace9f47c1d63474cde80eb8c32b78b22b51fcb80292857211982308e055e"
+    },
+    "H7TriangleFiveData": {
+      "bytes": 868,
+      "file": "src/H7TriangleFiveData.lean",
+      "imports": [
+        "H7TriangleCrown"
+      ],
+      "origin": "H7-R21/formal/triangle/H7TriangleFiveData.lean",
+      "sha256": "8253f08fe45ce9ff7fb2e0f5f82fb50a13b2e611e0723f23c5a9a8b8c783fd45"
+    },
+    "H7TriangleFiveMap": {
+      "bytes": 8473,
+      "file": "src/H7TriangleFiveMap.lean",
+      "imports": [
+        "H7TriangleFiveData"
+      ],
+      "origin": "H7-R21/formal/triangle/H7TriangleFiveMap.lean",
+      "sha256": "973c2b517e56c598edecbb867ba448097701080a16aa59ce36c029fa2b517c8e"
+    },
+    "H7TriangleFourMap": {
+      "bytes": 6032,
+      "file": "src/H7TriangleFourMap.lean",
+      "imports": [
+        "H7TriangleBase"
+      ],
+      "origin": "H7-R21/formal/triangle/H7TriangleFourMap.lean",
+      "sha256": "ef6010bb67335d80459d64411595ca5c797ff1fa47eebd87770ca022b182c344"
+    },
+    "H7TriangleMenu": {
+      "bytes": 4793,
+      "file": "src/H7TriangleMenu.lean",
+      "imports": [
+        "H7TriangleSixGeometry"
+      ],
+      "origin": "H7-R21/formal/triangle/H7TriangleMenu.lean",
+      "sha256": "9f898b312a9b181bff1bd784dae250fb1440bb2bd17d7df77c44a0738b72b255"
+    },
+    "H7TriangleReduction": {
+      "bytes": 10342,
+      "file": "src/H7TriangleReduction.lean",
+      "imports": [
+        "H7TriangleTrial"
+      ],
+      "origin": "H7-R21/formal/triangle/H7TriangleReduction.lean",
+      "sha256": "ea00417df9f6f217283710197fd8fbbb473abcb64fae3d520931f2415857dfa1"
+    },
+    "H7TriangleRidge": {
+      "bytes": 5679,
+      "file": "src/H7TriangleRidge.lean",
+      "imports": [
+        "H7TriangleBid"
+      ],
+      "origin": "H7-R21/formal/triangle/H7TriangleRidge.lean",
+      "sha256": "9bd5868ac88e8d0635f27a0e179ceb14f69c26e7212ad8f49a1fc2a6d0dd0a48"
+    },
+    "H7TriangleSix": {
+      "bytes": 4815,
+      "file": "src/H7TriangleSix.lean",
+      "imports": [
+        "H7TriangleSixZero",
+        "H7TriangleSixMenu"
+      ],
+      "origin": "H7-R21/formal/triangle/H7TriangleSix.lean",
+      "sha256": "9d459ef83c2b623526e31ab633f1788413758c7d2db4b909d15c3cb61b877abd"
+    },
+    "H7TriangleSixCatalog": {
+      "bytes": 3419,
+      "file": "src/H7TriangleSixCatalog.lean",
+      "imports": [
+        "H7TriangleSixMap",
+        "H7TriangleSixGeometry"
+      ],
+      "origin": "H7-R21/formal/triangle/H7TriangleSixCatalog.lean",
+      "sha256": "927b42233e4e515baa1e7fe3c8d7da71a7709bfed97c3f3692fac7a9f59520b9"
+    },
+    "H7TriangleSixGeometry": {
+      "bytes": 6966,
+      "file": "src/H7TriangleSixGeometry.lean",
+      "imports": [
+        "H7TriangleRidge"
+      ],
+      "origin": "H7-R21/formal/triangle/H7TriangleSixGeometry.lean",
+      "sha256": "008a2bab1cdccdc84e13ff5e3fec45f2fdead842232bc1376552a420b1097dc6"
+    },
+    "H7TriangleSixMap": {
+      "bytes": 15561,
+      "file": "src/H7TriangleSixMap.lean",
+      "imports": [
+        "H7TriangleRidge"
+      ],
+      "origin": "H7-R21/formal/triangle/H7TriangleSixMap.lean",
+      "sha256": "c1a296d7ed14f274cd91c08f8ea096b7fcda03c227a706f3f191b37883c24f70"
+    },
+    "H7TriangleSixMenu": {
+      "bytes": 8193,
+      "file": "src/H7TriangleSixMenu.lean",
+      "imports": [
+        "H7TriangleMenu",
+        "H7TriangleSixMap"
+      ],
+      "origin": "H7-R21/formal/triangle/H7TriangleSixMenu.lean",
+      "sha256": "c939c54aa6931e764333711445f14c5e61ec6834a6f5aa8e3a30c6c384ce849c"
+    },
+    "H7TriangleSixZero": {
+      "bytes": 10245,
+      "file": "src/H7TriangleSixZero.lean",
+      "imports": [
+        "H7TriangleSixCatalog"
+      ],
+      "origin": "H7-R21/formal/triangle/H7TriangleSixZero.lean",
+      "sha256": "a66d0a6356c10118eade915eb796edcbbf9410f86fd5eea3141b26231901c17c"
+    },
+    "H7TriangleTrial": {
+      "bytes": 5147,
+      "file": "src/H7TriangleTrial.lean",
+      "imports": [
+        "H7TriangleFiveData"
+      ],
+      "origin": "H7-R21/formal/triangle/H7TriangleTrial.lean",
+      "sha256": "fcce5116c7717d107b8b568d6cb41d0c29482df9397221d5a538d119dd9d1fa3"
+    },
+    "H7TripleBridge": {
+      "bytes": 7754,
+      "file": "src/H7TripleBridge.lean",
+      "imports": [
+        "H7PetalKernel"
+      ],
+      "origin": "H7-R20/formal/source/inherited/H7TripleBridge.lean",
+      "sha256": "991cf6bc0cab2cce97534e52c8db431ab6c675d9b791c291f84382986f9e9573"
+    },
+    "H7WeakGround": {
+      "bytes": 10090,
+      "file": "src/H7WeakGround.lean",
+      "imports": [
+        "H7Profiles"
+      ],
+      "origin": "H7-R20/formal/source/H7WeakGround.lean",
+      "sha256": "60e7b9c3c47e18e841b6b11c76e540374bc94b3d52fa4adbf0f013e872f6fb7d"
+    },
+    "H7ZeroLayer": {
+      "bytes": 19276,
+      "file": "src/H7ZeroLayer.lean",
+      "imports": [
+        "H7MaskSingle"
+      ],
+      "origin": "H7-R20/formal/source/inherited/H7ZeroLayer.lean",
+      "sha256": "5af19db8c8206e904646a6b933b76b0a3a1a12ee1565be9f63c836f8bbc2e40b"
+    }
+  }
+}
