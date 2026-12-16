@@ -1,0 +1,198 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern,amsmath,amssymb,amsthm,mathtools}
+\usepackage[margin=27mm,headheight=15pt]{geometry}
+\usepackage{microtype,booktabs,enumitem,fancyhdr,xcolor}
+\definecolor{inkblue}{RGB}{29,68,100}
+\usepackage[colorlinks=true,linkcolor=inkblue,citecolor=inkblue,urlcolor=inkblue]{hyperref}
+\hypersetup{pdftitle={Strict majority in union-closed families of nonempty sets at height at most seven},
+pdfauthor={Yang Chen},pdfkeywords={union-closed sets, Frankl conjecture, bounded height, strict majority, Lean 4, formal verification},pdfsubject={Union-closed sets; bounded height; formal verification}}
+\pagestyle{fancy}\fancyhf{}
+\fancyhead[L]{\small\textsc{Union-closed families}}
+\fancyhead[R]{\small Strict majority at seven nonempty levels}
+\fancyfoot[C]{\thepage}
+\setlength{\emergencystretch}{2.5em}
+\setlist{itemsep=2pt,topsep=4pt,parsep=1pt}
+\setcounter{tocdepth}{1}
+\allowdisplaybreaks[2]
+\newtheorem{theorem}{Theorem}[section]
+\newtheorem{lemma}[theorem]{Lemma}
+\newtheorem{proposition}[theorem]{Proposition}
+\newtheorem{corollary}[theorem]{Corollary}
+\newtheorem{claim}[theorem]{Claim}
+\theoremstyle{definition}
+\newtheorem{definition}[theorem]{Definition}
+\theoremstyle{remark}
+\newtheorem{remark}[theorem]{Remark}
+\newcommand{\F}{\mathcal F}
+\newcommand{\G}{\mathcal G}
+\newcommand{\Hh}{\mathcal H}
+\newcommand{\rk}{\rho}
+\newcommand{\zset}{\varnothing}
+\newcommand{\src}[1]{\texttt{#1}}
+\newcommand{\Kc}{\Phi}
+\newcommand{\gap}{\mathop{\rm gap}}
+\newcommand{\Vtx}{\mathcal V}
+\title{\bfseries Strict majority in union-closed families of nonempty sets at height at most seven}
+\author{Yang Chen}
+\date{\small 14 December 2026}
+\begin{document}
+\maketitle
+\begin{abstract}
+We prove that a finite nonempty union-closed family of nonempty sets
+has a point belonging to strictly more than half its members if its
+longest strict inclusion chain has at most seven members.
+No bound is imposed on the number of members or on the sizes of the sets.
+We count extensions in the intersection system of complements,
+using ordered projections to rule out high-rank pair closures and
+nontrivial singleton closures. In the remaining system we select at most
+three points on each line and redistribute the surplus from one-point
+extensions. A local calculation concerns only traces on seven specified
+coordinates. A companion proof in Lean~4 verifies the theorem from its
+original hypotheses.
+\end{abstract}
+
+\section{Statement and approach}\label{sec:intro}
+A family is \emph{union-closed} if it contains the union of any two
+of its members. Height here counts \emph{members}, not strict inclusions.
+A family has no multiplicities. In particular, identical sets cannot be
+listed twice to change a frequency.
+
+\begin{theorem}\label{thm:main}
+Let $\G$ be a nonempty finite union-closed family of nonempty subsets
+of an arbitrary set. Suppose there are no eight members
+$G_1\subsetneq G_2\subsetneq\cdots\subsetneq G_8$ in $\G$. Then
+\[
+   \exists x\qquad 2|\{G\in\G:x\in G\}|>|\G|.
+\]
+\end{theorem}
+
+\begin{corollary}\label{cor:bottom}
+If a finite union-closed family has at least one nonempty member
+and every chain of nonempty members has at most seven terms,
+some point belongs to at least half of all its members.
+In particular, a family containing the empty set may have height
+eight in this statement, counting that set.
+\end{corollary}
+\begin{proof}
+Delete the empty set if present. The remaining $m$ members are still
+union-closed. The point in Theorem~\ref{thm:main} has frequency $f$
+with $2f\ge m+1$, which suffices even after restoring the deleted set.
+\end{proof}
+
+\paragraph{Context.}
+This is a bounded-height case of Frankl's union-closed sets conjecture
+\cite{survey}. For earlier height results see, for example, Tian
+\cite{tian} and Fischetti \cite{fischetti}. In the six-level setting,
+Malek \cite[Lemma~1 and Corollary~2]{malek} studies the forcing
+relation and one-point maxima in a minimum-ground counterexample;
+see also the terminal-pair analysis there. We use the same structural
+viewpoint, proving the bounds needed here at height seven.
+
+The public drafts in the project maintained by C.\,D.~Long
+give a six-level result \cite{long6} and a seven-level theorem
+under a maximum-degree-three hypothesis \cite[Theorem~1]{long7}.
+There an exceptional edge $ij$ means that the complement of $\{i,j\}$
+is missing from the original family, after identifying equal columns.
+Another sufficient condition requires every supported pair closure
+in the complement system to have rank two and size at most five;
+a refinement localizes the size restriction \cite{longlines}.
+These are not hypotheses in Theorem~\ref{thm:main}. In particular,
+a bound on the rank of a pair closure is not a bound on the degree of
+the exceptional graph. Counting lifts by closure, transferring surplus
+and using intersections of lower covers are common themes with this
+work. We make no claim of priority for these ideas or for the result.
+
+\paragraph{Proof organization.}
+After a reduction to omissions, two counts work in opposite directions.
+Pairs of columns force many rows \emph{above} a pair closure.
+At rank four we use this to obtain more distinct rows avoiding the
+generating pair than the column frequencies allow.
+Ordered projections control the exceptional cases in that assignment.
+We then prove that every singleton is itself a row. At this point
+a different count, by \emph{single} columns, is more effective:
+a deficit can occur only at a point belonging to every lower cover of
+a row. Two projection lemmas constrain these intersections. We select
+columns sparingly on long lines and pay for the remaining deficits
+simultaneously. Even equality in this last count leads to a contradiction.
+
+\input{sections/reduction}
+\input{sections/layers}
+\input{sections/rank-four}
+\input{sections/rank-four-dispatch}
+\input{sections/leaf}
+\input{sections/triangle}
+\input{sections/core}
+\input{sections/ledger}
+
+\section{Verification and contributions}\label{sec:verification}
+The mathematical proof uses finite inequalities on small retained
+alphabets; the number of other coordinates is arbitrary.
+The accompanying script \src{checks/verify-seven.py} is an independent
+way to reproduce the seven-letter calculation of Section~\ref{sec:dispatch}.
+It is not an assumption or a dependency of the Lean theorem.
+
+The companion source \src{FranklHeightSeven.lean} gives two statements
+in the namespace \src{FranklHeightSeven}: the theorem
+\src{strict\_majority} and its expanded version
+\src{predicate\_majority}. The input is a nonempty
+duplicate-free finite list of predicates on an arbitrary type, with
+inhabited members, pointwise binary union closure and no eight-term
+strict chain. The frequency is the number of predicates true at the
+chosen point. The length of the list is strictly less than twice this
+number. No finite type instance or auxiliary geometric premise is
+required.
+
+The checked source graph has 136 modules, importing only the bundled
+\src{Init} and \src{Std} libraries outside that graph. Its generic
+finite-generator lemmas and the approach to profiles and deletion
+continue an earlier six-level development of this project; the
+six-level conclusion is not used as a premise. With Lean~4.36.0,
+the accompanying \src{replay.py} builds in a fresh directory and
+checks the reported axiom dependencies. The final dependencies are
+\src{propext}, \src{Classical.choice} and \src{Quot.sound}.
+The local computations in the formalization are verified by kernel
+reduction, not by importing the output of a Python search. The
+formal proof checks the statement, not the prose, history or bibliography
+of this paper.
+
+\paragraph{Contributions and use of AI.}
+Yang Chen initiated and scoped the project, selected
+research directions across multiple rounds, organized the parallel work and cross-checks, set
+verification criteria, and maintained the research records and versions. OpenAI language-model
+agents developed the mathematical arguments, implemented the Lean formalization and local
+verification code, performed internal cross-checks, and drafted the manuscript. Yang Chen
+does not claim to have derived the proof or independently reviewed it in full. The internal
+checks are not independent human peer review. Prepared for submission to the alphaXiv AI Track, with the
+AI contribution disclosed above.
+
+\begin{thebibliography}{9}
+\bibitem{survey} H. Bruhn and O. Schaudt,
+\emph{The journey of the union-closed sets conjecture},
+\href{https://arxiv.org/abs/1309.3297}{arXiv:1309.3297}.
+\bibitem{tian} C. Tian,
+\emph{Frankl's conjecture at height four and the structure of height-five counterexamples},
+\href{https://arxiv.org/abs/2608.25147}{arXiv:2608.25147} (2026).
+\bibitem{fischetti} M. Fischetti,
+\emph{A proof of Frankl's union-closed sets conjecture at empty-set-free height five},
+\href{https://www.dei.unipd.it/~fisch/papers/2026_frankl_height5.pdf}{author manuscript},
+7 December 2026.
+\bibitem{malek} A.\,K. Malek,
+\emph{Pair-block closure in the one-isolate case},
+\href{https://hexagonmath.org/pdf/2612.00751v1}{Hexagon 2612.00751v1},
+revised 2 December 2026.
+\bibitem{long6} C.\,D. Long (project maintainer),
+\emph{Pair closures and Frankl's conjecture through six nonempty levels},
+\href{https://github.com/long-mathematics/frankl-union-closed-sets/blob/859454f3f78be79249846739fccb0b7d6b1624b6/research/height/frankl-height-six.tex}{research draft},
+11 December 2026.
+\bibitem{long7} C.\,D. Long (project maintainer),
+\emph{Frankl at seven nonempty levels with sparse exceptions to pair omissions},
+\href{https://github.com/long-mathematics/frankl-union-closed-sets/blob/859454f3f78be79249846739fccb0b7d6b1624b6/research/height/frankl-height-seven.tex}{research draft},
+11 December 2026.
+\bibitem{longlines} C.\,D. Long (project maintainer),
+\href{https://github.com/long-mathematics/frankl-union-closed-sets/blob/9e1a276f876c5bf62be0746a54cedaa12193889a/research/height/five-lines.md}{\emph{Seven nonempty levels with lines of up to five points}}
+and
+\href{https://github.com/long-mathematics/frankl-union-closed-sets/blob/9e1a276f876c5bf62be0746a54cedaa12193889a/research/height/local-lines.md}{\emph{A local version of the five-point line condition}},
+research drafts, 11 December 2026.
+\end{thebibliography}
+\end{document}
