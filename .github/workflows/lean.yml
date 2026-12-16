@@ -1,0 +1,59 @@
+name: Check Lean proof
+
+'on':
+  push:
+    branches: ['**']
+  workflow_dispatch: {}
+
+permissions:
+  contents: read
+
+concurrency:
+  group: lean-${{ github.workflow }}-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  replay:
+    name: Lean 4.36.0 / Linux
+    runs-on: ubuntu-24.04
+    timeout-minutes: 120
+    env:
+      JOBS: '2'
+    steps:
+      - name: Check out the selected revision
+        uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803 # v6.1.0
+        with:
+          persist-credentials: false
+          fetch-depth: 1
+
+      - name: Verify replay inputs and Lean sources
+        shell: bash
+        run: |
+          set -euo pipefail
+          sha256sum --check --strict --quiet verification/inputs.sha256
+          sha256sum --check --strict --quiet source.sha256
+          test "$(cat lean-toolchain)" = 'leanprover/lean4:v4.36.0'
+
+      - name: Install the pinned official Lean archive
+        shell: bash
+        run: |
+          set -euo pipefail
+          cd "$RUNNER_TEMP"
+          archive=lean-4.36.0-linux.tar.zst
+          digest=2b7ab1ed8b92d2e6abfaf41344823b510064dbc9c0260cac73eb496ab2dea6eb
+          curl --fail --location --silent --show-error --retry 3 \
+            --proto '=https' --proto-redir '=https' --connect-timeout 30 --max-time 900 \
+            --output "$archive" "https://github.com/leanprover/lean4/releases/download/v4.36.0/$archive"
+          printf '%s  %s\n' "$digest" "$archive" | sha256sum --strict --check -
+          tar --zstd --extract --no-same-owner --file "$archive"
+          "$RUNNER_TEMP/lean-4.36.0-linux/bin/lean" --version
+          printf 'LEAN=%s\n' "$RUNNER_TEMP/lean-4.36.0-linux/bin/lean" >> "$GITHUB_ENV"
+
+      - name: Rebuild all imports and check the final axioms
+        shell: bash
+        run: |
+          set -euo pipefail
+          log="$RUNNER_TEMP/replay.log"
+          python3 -I -u replay.py > "$log" 2>&1 || { tail -n 60 "$log"; exit 1; }
+          tail -n 7 "$log"
+          grep -Fqx 'CLEAN REPLAY EXIT 0 (136 modules; 546 axiom reports; final statements verified)' "$log"
