@@ -1,0 +1,10 @@
+/.lake/
+*.olean
+*.olean.*
+*.ilean
+*.trace
+*.tar.zst
+__pycache__/
+*.pyc
+/my-replay.log
+.DS_Store
