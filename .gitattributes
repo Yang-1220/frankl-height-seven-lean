@@ -1,0 +1,10 @@
+* text=auto eol=lf
+*.lean text eol=lf
+*.sha256 text eol=lf
+*.log text eol=lf
+*.json text eol=lf
+*.py text eol=lf
+*.md text eol=lf
+*.yml text eol=lf
+lean-toolchain text eol=lf
+*.pdf binary
