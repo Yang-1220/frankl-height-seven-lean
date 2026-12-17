@@ -1,6 +1,8 @@
 # Strict majority in union-closed families of nonempty sets at height at most seven
 
-**Yang Chen** (sole human author; prepared for the alphaXiv AI Track)
+**Yang Chen** (sole human author)
+
+**alphaXiv:** [2612.union-closed-families-height-seven](https://www.alphaxiv.org/abs/2612.union-closed-families-height-seven)
 
 **Theorem.** Let $G$ be a nonempty finite family of distinct nonempty sets,
 closed under binary union. If every strictly increasing inclusion chain
