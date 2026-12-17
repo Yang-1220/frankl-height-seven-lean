@@ -7,6 +7,11 @@ authors:
     given-names: "Yang"
 date-released: 2026-12-15
 abstract: "A finite nonempty union-closed family of nonempty sets has a point belonging to strictly more than half its members if its longest strict inclusion chain has at most seven members. Companion Lean 4 formalization with clean-rebuild verification."
+url: "https://www.alphaxiv.org/abs/2612.union-closed-families-height-seven"
+identifiers:
+  - type: other
+    value: "2612.union-closed-families-height-seven"
+    description: "alphaXiv identifier"
 keywords:
   - union-closed sets
   - Frankl conjecture
