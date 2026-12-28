@@ -1,0 +1,254 @@
+\section{Eliminating the leaves}\label{sec:leaf}
+
+\begin{theorem}\label{thm:leaf}
+In the reduced omission family, if $\rk(xy)\leq 3$ for every two
+distinct labels $x,y$, then every singleton is a row.
+\end{theorem}
+
+We use the star structure of Lemma~\ref{lem:stars} and the ordered
+layers of Lemma~\ref{lem:layers}. A terminal belongs to no other
+singleton closure. A terminal with singleton closure is an isolate;
+a leaf $P$ has $C(P)=Pp$, where $p$ is its predecessor and $C(p)=p$.
+We assume that there is such a leaf and keep it fixed. In particular
+$\rk(P)=2$. Every pair is supported: two labels present in at least
+half the rows each must occur together, since both miss the empty row.
+
+We retain only terminals, with the exterior terminals ordered before
+the exterior nonterminals. Each comparison below scores a trace by
+its weight minus half the total retained weight, occasionally rescaled
+by a positive factor. The sum over all layers is nonnegative. We
+speak of a \emph{single} or a \emph{double} for a layer with one or two
+switches, respectively. In a single at $h$, write
+$m_x=C(xh)\cap B$ for the minimum trace containing an active label $x$
+of the retained set $B$. In particular, if $P\in B$ then
+\begin{equation}\label{eq:leaf-min}
+ m_P=P\quad\text{when defined},\qquad P\notin m_x\quad(x\ne P).
+\end{equation}
+Indeed, if either assertion fails, some active trace contains $P,x$
+and $C(Px)$ is contained in one of $C(Ph),C(xh)$.
+Since $x$ is another terminal, $x\notin C(P)$, so $\rk(Px)=3$.
+The pair cap gives equality of the corresponding closures, forcing
+$h$ even on the branch with $h$ off. More generally $\rk(m_x)\leq 2$,
+since the switch gives a strict increment inside $C(xh)$.
+
+\subsection{Forcing sets over a leaf}
+
+Call $J$ \emph{independent over $P$} if every subset of $J$ is
+realized as the intersection of $J$ with some row containing $P$.
+In particular $J$ misses $C(P)$, and for $Y\subseteq J$,
+\begin{equation}\label{eq:leaf-inc}
+ \rk(PY)\geq 2+|Y|.
+\end{equation}
+Indeed, the labels of $Y$ can be adjoined in any order, each giving
+a strict increase by a row witnessing its absence after all earlier
+labels have been included. We say that $J$ \emph{forces} $P$ if
+$P\in C(J)$. Independence supplies a common supporting row.
+
+For $t\notin C(P)$ choose a terminal $T$ with $t\in C(T)$, taking
+$T=t$ for a terminal. We have
+\[
+ C(P)\subsetneq C(Pt)\subseteq C(PT),\qquad
+ C(Pt)=C(PT)\quad\text{by the pair cap}.
+\]
+Thus $t,T$ agree in every row containing $P$. Replacing all labels
+in an independent set by such terminals preserves independence:
+different labels must have different replacements, since their
+statuses can differ. It also preserves forcing, since every row
+containing the replacements contains the original labels.
+
+\begin{lemma}\label{lem:leaf-witness}
+There is a set of three or four terminals independent over $P$ and
+forcing $P$.
+\end{lemma}
+\begin{proof}
+Retain $P$ alone, scoring $+1$ for presence and $-1$ for absence.
+Every nonempty layer with at most two switches contains the empty
+trace: for doubles the only alternative would be a singleton isolate.
+The single at $p$ loses strictly, since $P$ forces $p$. Above four
+switches $P$ is impossible by rank. A positive layer therefore has
+three or four switches and contains only the trace $P$. Its branches
+give independence, and its minimum $C(J)\cap\{P\}$ gives forcing.
+Apply terminal replacement.
+\end{proof}
+
+\subsection{A forcing triple would supply two new isolates}
+
+\begin{lemma}\label{lem:leaf-triple}
+No three labels independent over $P$ force $P$.
+\end{lemma}
+\begin{proof}
+By terminal replacement suppose $a,b,c$ are such terminals.
+Retain $P,a,b,c$ and score $|W|-2$ on a trace $W$. The only possible
+positive traces are the three triples through $P$, worth one each,
+and the full trace, worth two: $abc$ forces $P$. Their ranks are at
+least four and five, respectively, by \eqref{eq:leaf-inc}.
+
+The zero-switch layer loses strictly, since the empty trace and the
+four singleton traces cost six against at most five. In any single
+with a gain, the empty trace and $P$ cost three by
+\eqref{eq:leaf-min}. To exceed this, the full trace and at least
+two triples are needed. Two triples intersect in $Px$ for some
+$x\in abc$, forcing $m_x=x$; all three triples force all three such
+singletons. This suffices in either case. In a double the full trace
+cannot occur. If the empty trace occurs it covers two triples, and
+three triples also force their common intersection $P$. Higher
+degrees admit no gain.
+
+There must therefore be a positive double $ij$ with no empty trace.
+Its minimum is a singleton isolate, say $a$ after relabeling. Both
+$Pab$ and $Pac$ must occur to outweigh the cost of $a$. Thus
+$a\in C(ij)$ and $\rk(ij)=3$ by the two increments over $a$.
+For $t\in\{b,c\}$ put $M_t=C(Patij)$. Then
+\begin{equation}\label{eq:leaf-max}
+ \rk(Pat)=4,\qquad r(M_t)=6,\qquad
+ c\notin M_b,\quad b\notin M_c.
+\end{equation}
+The first two equalities follow from independence, the two switches
+and the rank bound six; the omissions follow from the active traces.
+No row contains $bcij$: it would contain $a$ and hence $P$, and
+would extend both distinct maximal rows $M_b,M_c$.
+
+We claim that both switches are isolates. Otherwise, say $i$ is not,
+choose a leaf $I$ with $i\in C(I)$, possibly $I=i$.
+An off branch shows $i\notin C(P)$, so $I$ and $i$ agree on $P$-rows.
+Also $I\ne a$ since $a$ is an isolate, and $I\ne j$ since otherwise
+$C(ij)=C(j)$ would have rank at most two. Now
+$C(ij)\subseteq C(Ij)$, so these closures are equal by rank.
+Consequently $C(aI)\subseteq C(ij)$, and equality again follows:
+the two distinct terminals $a,I$ include a leaf. The branch of
+$Pab$ with $i$ on and $j$ off contains $a,I$, forcing $j$,
+a contradiction. The same argument applies to $j$.
+
+\medskip\noindent
+\textit{The six retained terminals.}
+Let $D=\{a,b,c,i,j\}$, retain $B=P D$, and score $|W|-3$.
+The implications $ij\Rightarrow a$, $abc\Rightarrow P$ and the
+impossibility of $bcij$ leave only the following possible gains:
+\[
+\begin{array}{c|l}
+ +1 & Pabc,\ Pabi,\ Pabj,\ Paci,\ Pacj,\ Paij,\ Pbci,\ Pbcj,\
+       abij,\ acij\\
+ +2 & Pabci,\ Pabcj,\ Pabij,\ Pacij .
+\end{array}
+\]
+Indeed, a positive trace has size at least four. A four-set without
+$P$ must omit $b$ or $c$; one containing $P$ cannot contain $ij$
+without $a$. For size five only the omissions of $b,c,i,j$ remain.
+
+We record three facts about this list.
+\begin{enumerate}
+\item
+Each listed four-set through $P$ has rank at least five.
+This follows for $Pabc$ from independence, for $Patu$
+($t\in\{b,c\}$, $u\in\{i,j\}$) by a switch over $Pat$,
+and for $Paij$ by two switches over $Pa$. For $Pbcu$,
+$C(Pbu)$ has rank at least four by a switch over $Pb$ and misses
+$c$ by containment in $M_b$. The other four-sets $atij$ have
+rank at least four by two switches over $at$. All displayed
+five-sets have rank at least six: use \eqref{eq:leaf-max} for
+$Patij$; when $Pabcu$ is supported, $C(Pabcu)$ strictly extends
+$C(Pabu)$, which misses $c$.
+\item
+No three labels of $D$ have rank at most two. Otherwise, being
+terminals, each of their pairs would generate the triple's closure.
+This fails for triples containing $ij$ by $\rk(ij)=3$, for $abc$
+by independence, for $atu$ by a switch-off branch over $Pat$, and
+for $bcu$ because $M_b$ contains $bu$ but not $c$.
+\item
+For each $x\in D$ the trace of $C(Px)$ is exactly $Px$.
+Indeed the five closures all have rank three and are distinct.
+Independence distinguishes the first three. For each $t\in abc$
+some active $Pab$ or $Pac$ contains $t$ with either switch off;
+the two switch closures differ by a branch with only one switch on.
+Since equal-rank comparable rows coincide, none of these closures
+can contain another label of $D$.
+\end{enumerate}
+
+At degree zero the empty trace and six singletons cost $15$, and
+the five exact pairs $Px$ cost another five. This exceeds the maximum
+gain $10+8=18$.
+
+In a single only four-sets gain. If their number is $q\leq 3$, the
+empty trace suffices. For $q\geq4$ one contains $P$, so the base
+cost including $P$ is five. For $q\geq6$ all five labels of $D$ are
+active, since five active labels permit only five four-sets.
+By \eqref{eq:leaf-min} and item 2 each of their minima is a singleton
+or pair in $D$. These cover five labels and hence cost at least
+three more units, enough through $q=8$.
+If $q\geq9$, at most one of the ten listed four-sets is missing.
+For $a$, the two pairs
+$(Pabc,Paij)$ and $(Pabi,Pacj)$ use four distinct entries and both
+intersect in $Pa$. For $b$ use $(Pabi,Pbcj)$ and $(Pabj,Pbci)$;
+for $c$ interchange $b,c$. Thus $Pa,Pb,Pc$ are active, so the
+three distinct singletons $a,b,c$ cost six more units.
+
+In a double only $abij,acij$ can gain, and the minimum costs at
+least two. Above degree two there is no gain. The resulting strictly
+negative total is impossible.
+\end{proof}
+
+\subsection{The four remaining switches}
+
+\begin{proof}[Proof of Theorem~\ref{thm:leaf}]
+By Lemmas~\ref{lem:leaf-witness} and \ref{lem:leaf-triple} there is
+an independent terminal quartet $J$ over $P$ forcing $P$.
+For $Y\subseteq J$, equality holds in \eqref{eq:leaf-inc}, since
+the remaining $4-|Y|$ increments must fit below rank six. Retain
+$P J$, assigning weight two to $P$ and one to each member of $J$.
+The threshold is three. Gains are $Pxy$ (one), $Pxyz$ (two),
+and $P J$ (three), with distinct $x,y,z\in J$. The negative traces
+are the empty trace (three), $P$ (one), $x$ (two), and $xy$ (one).
+
+At degree zero all six pairs $xy$ have exact trace $xy$:
+independence excludes any further member of $J$, and $P\in C(xy)$
+would imply $C(xy)=C(Px)$ by the pair cap, contrary to independence.
+Thus the empty trace, five singletons and six pairs cost
+$3+1+8+6=18$ against at most $6+8+3=17$.
+
+\medskip\noindent
+\textit{One switch $h$.}
+When gains occur, the empty trace and $P$ cost four, and $PJ$
+cannot occur. On $J$ draw the graph with edges $xy$ for active
+$Pxy$. Let $q$ be its edge count and $k$ the number of active
+$Pxyz$. At a vertex of degree at least two, intersect two incident
+traces to get $Px$, hence $m_x=x$, costing two. At a degree-one
+vertex on $xy$, its minimum is $x$ or $xy$, costing at least one.
+Two vertices can share a minimum only at the ends of an isolated
+edge. Thus the distinct costs cover half a unit per edge end,
+or $q$ units. With the base cost this covers $q+2k$ for $k\leq2$.
+
+If $k=3$, the pairwise intersections of the three traces $Pxyz$
+give a spanning star in the graph. All vertices then have positive
+degree and no edge is isolated. Each vertex gives at least half its
+degree plus one half, yielding the two additional units needed.
+If $k=4$, all six edges occur and all four $Px$ occur.
+For any two vertices $x,y$, the labels $x,y,h$ are independent
+over $P$: use $Pxy$ with $h$ on and off and $Px,Py$ with $h$ on.
+These give the all-on pattern and every pattern with a single
+omission; intersections give the rest. By Lemma~\ref{lem:leaf-triple},
+$C(xyh)$ misses $P$. Restricting the active $Pxy$ by this row
+therefore gives $xy$. The six pairs, four singletons and base cost
+cover even $6+8$.
+
+\medskip\noindent
+\textit{Two switches $i,j$.}
+Only the $q$ edges $Pxy$ can gain. If the empty trace occurs it
+pays for three. When $q\geq4$ the edges have no common vertex,
+giving $P$ as well. For $q\geq5$ take a vertex $x$ of degree
+at least two, giving $Px$. The branches of $Px$ and an edge
+missing $x$ with both switches on make $x,i,j$ independent over
+$P$, by intersections as above. Restricting $Px$ by $C(xij)$,
+which misses $P$, gives $x$ and pays the last two units.
+
+Without the empty trace the mandatory letter is an isolate
+$a\in J$, so only the three edges through $a$ are possible.
+All three are needed for positivity. For any $x\ne a$ in $J$,
+use $Pax$ and another edge missing $x$ to obtain the same
+independence of $x,i,j$ over $P$. The closure $C(xij)$ misses
+$P$ but contains $a$ since $a\in C(ij)$. Restriction now gives
+$ax$, whose unit together with the cost of $a$ suffices.
+
+No higher degree permits gains. The total is strictly negative,
+a contradiction. Hence there are no leaves, and the star structure
+implies that all singleton closures are singletons.
+\end{proof}

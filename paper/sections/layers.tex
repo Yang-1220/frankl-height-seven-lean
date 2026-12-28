@@ -1,0 +1,90 @@
+\section{Ordered projections}\label{sec:layers}
+A projection has to remember how many rows have the same trace:
+passing to distinct traces alone need not preserve the frequencies.
+
+Fix a retained alphabet $B\subseteq U$ and order the coordinates in
+$U\setminus B$. At a set $J\subseteq U\setminus B$ of \emph{switches},
+let $\Hh_J$ consist of the traces $W\subseteq B$ with the following
+property. Read the exterior coordinates in order. At a switch one must
+accept either bit; at any other position one may choose the bit as a
+function of preceding switch answers. The choices must ensure that
+every complete branch, with fixed trace $W$, is an actual row of $\F$.
+Call such a trace \emph{active}. The degree of the layer is $|J|$.
+The zero layer consists of all distinct traces. We use \emph{single}
+and \emph{double} for degrees one and two.
+
+\begin{lemma}[Layer rules]\label{lem:layers}
+The following hold on the actual rows.
+\begin{enumerate}[label=\textup{(\roman*)}]
+\item For every trace $W$,
+\[
+ |\{J:W\in\Hh_J\}|=|\{D\in\F:D\cap B=W\}|.
+\]
+Thus for nonnegative weights $w_b$, $b\in B$, the sum, over all
+layers and their distinct active traces, of the scores
+\[
+   s(W)=\sum_{b\in W}w_b-\tfrac12\sum_{b\in B}w_b
+\]
+is $\sum_{b\in B} w_b(f_b-m/2)\ge0$.
+\item Each layer is intersection-closed. If $W\in\Hh_J$ and
+$D\in\F$ contains $J$, then $D\cap W\in\Hh_J$.
+If some active trace contains $V\subseteq B$, the least such trace
+is $C(V,J)\cap B$. In particular the minimum of a nonempty layer
+is $C(J)\cap B$.
+\item For $V\subseteq W\in\Hh_J$ the set $V\cup J$ is supported and
+\[
+              \rk(V)+|J|\le \rk(V,J)\le 6 .
+\]
+For each $j\in J$ there is a row of trace $W$ containing
+$J\setminus\{j\}$ but missing $j$. Any base contained in all these
+rows can be used in place of $V$ for strict increments, provided the
+base together with $J$ has a common upper row.
+\item The \emph{anchor} $C(W,J)$ has trace $W$. For fixed $W$ its
+value determines $J$ at this projection.
+\item If all retained labels are terminals and exterior terminals
+precede exterior centers, every single contains the empty trace.
+If pair ranks are at most three, the minimum of a nonempty double
+on retained terminals is empty or a single isolate.
+\end{enumerate}
+\end{lemma}
+\begin{proof}
+For fixed $W$, put a Boolean indicator of row membership on each
+complete bit string. Eliminate positions from last to first. A
+nonswitch takes the maximum over the two children and a switch the
+minimum. This evaluates the stated rule: choices at a position have
+access to preceding answers only. For two bits the sum of maximum and
+minimum is the sum of the bits. Summing over both roles at each
+eliminated position therefore preserves the total number of ones.
+This proves (i), including the score formula by summing by columns.
+
+Run two strategies on the same switch answers and intersect their
+branches pointwise. Nonswitch bits are still functions of earlier
+answers, and switch bits agree, proving intersection closure. The
+same construction with a fixed $D\supseteq J$ gives restriction.
+The all-on branch contains $W,J$, so $C(W,J)$ is supported and has
+trace exactly $W$. If $V\subseteq W$, restricting to $C(V,J)$
+gives its entire trace, which lies in every active trace containing
+$V$. This proves (ii).
+The branches with just one switch off witness that each addition of
+a switch strictly increases closure over the stated base in any
+order. This proves (iii).
+
+Suppose two switch sets give the same anchor for $W$.
+Let $j$ be the last position at which their roles differ, a switch
+for $J$ but not for $J'$ after interchanging the names if necessary.
+The all-on branch for $J$ contains the common anchor, hence all of
+$J'$. Turn off $j$ alone. Earlier bits do not change and every later
+switch of $J'$ is still on. This gives a row containing $W,J'$ but
+not $j$, contradicting the common anchor. This proves (iv).
+
+For (v), at a single switch $h$ the rows $\zset,C(h)$ realize the
+empty retained trace, with any predecessor of $h$ occurring later
+in the order. At a double $J$ the minimum trace $V$ lies in $C(J)$.
+Hence $\rk(V)+2\le\rk(J)\le3$ by (iii), giving the assertion by
+Lemma~\ref{lem:stars} and separation.
+\end{proof}
+
+In a single at $h$, the least trace $m_x$ containing an active letter
+$x$ is $C(x,h)\cap B$, so $\rk(m_x)+1\le\rk(x,h)$. When the alphabet
+changes we restart the count; no credit from one projection is spent
+in a different projection.

@@ -1,0 +1,1390 @@
+2026-12-14T06:06:16Z
+Independent nonauthor clean-source replay: pinned 136 modules. No project oleans copied.
+FranklHeightSeven.lean: OK
+manifest.json: OK
+source.sha256: OK
+replay.py: OK
+6542cbd1232da9f84f62334791ce996ea92742ed8b8fc81bb0230947cd661fa7  FranklHeightSeven.lean
+9f2bed128096ec94a36c61e0483de1e10fe17417403465d6782dd4e504d6827f  manifest.json
+eeff98040e4feb64312598a0a9546984e6560ed2f0b28d3f54c7a4232ee2495c  source.sha256
+09e376fd26682e5a07e29c90d1fca389d20efb80debfa1f33ae545158b8fc748  replay.py
+136 listed sources verified against SHA256 manifest
+UTC 2026-12-14T06:06:18Z
+Lean (version 4.36.0, x86_64-unknown-linux-gnu, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+Manifest SHA256 9f2bed128096ec94a36c61e0483de1e10fe17417403465d6782dd4e504d6827f
+Verified source SHA256 and direct imports for 136 modules
+Clean workspace: no project oleans, LEAN_PATH is this directory only. JOBS = 2
+2026-12-14T06:06:19Z START lean -j1 -DwarningAsError=true -o H7TraceCore.olean H7TraceCore.lean
+2026-12-14T06:06:19Z START lean -j1 -DwarningAsError=true -o AcceptanceGenerators.olean AcceptanceGenerators.lean
+22df297832e7bd019faff1f59efcf8b58ab4d695cecdc636607d67d87a3c016f  H7TraceCore.lean
+'H7Trace.test_sound' depends on axioms: [propext, Classical.choice, Quot.sound]
+2026-12-14T06:06:28Z PASS H7TraceCore (1/136)
+2026-12-14T06:06:28Z START lean -j1 -DwarningAsError=true -o H7TraceCert0.olean H7TraceCert0.lean
+1efc4021abe94247fdd0b9953a172edad8db914b1ee6df309b42ba902ce73046  AcceptanceGenerators.lean
+'FranklGenerators.paid_injective' depends on axioms: [propext, Quot.sound]
+'FranklGenerators.closed_of_finite_meets' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FranklGenerators.finite_cost_three' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FranklGenerators.grow_eq_cl' depends on axioms: [propext, Quot.sound]
+'FranklGenerators.finite_minimum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FranklGenerators.prefix_strict' depends on axioms: [propext, Quot.sound]
+'FranklGenerators.minimum_nodup' depends on axioms: [propext, Quot.sound]
+'FranklGenerators.minimum_outside' depends on axioms: [propext, Quot.sound]
+'FranklGenerators.minimum_in_target' depends on axioms: [propext, Quot.sound]
+'FranklGenerators.cap_of_noSeven' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FranklGenerators.noSeven_of_cap' depends on axioms: [propext, Quot.sound]
+'FranklGenerators.depth_of_minimum' depends on axioms: [propext, Quot.sound]
+'FranklGenerators.at_most_three' depends on axioms: [propext, Quot.sound]
+'FranklGenerators.at_most_two' depends on axioms: [propext, Quot.sound]
+2026-12-14T06:06:35Z PASS AcceptanceGenerators (2/136)
+2026-12-14T06:06:35Z START lean -j1 -DwarningAsError=true -o H7TraceCert1.olean H7TraceCert1.lean
+c03b04cf9d926082c317b1019339a8380caef3e0deaa26d20f16c63a0d96ee02  H7TraceCert1.lean
+'H7Trace.cert_1_0_0' depends on axioms: [propext]
+'H7Trace.cert_1_16_0' depends on axioms: [propext]
+'H7Trace.cert_1_32_0' depends on axioms: [propext]
+'H7Trace.cert_1_64_0' depends on axioms: [propext]
+'H7Trace.cert_1_0_4' depends on axioms: [propext]
+'H7Trace.cert_1_0_8' depends on axioms: [propext]
+2026-12-14T06:14:41Z PASS H7TraceCert1 (3/136)
+2026-12-14T06:14:41Z START lean -j1 -DwarningAsError=true -o H7TraceCert2.olean H7TraceCert2.lean
+9bff210fe9f52ce91fd992e9e3bdbae9050acb2a5a5b7361d41093a00b109d25  H7TraceCert2.lean
+'H7Trace.cert_2_0_0' depends on axioms: [propext]
+'H7Trace.cert_2_16_0' depends on axioms: [propext]
+'H7Trace.cert_2_32_0' depends on axioms: [propext]
+'H7Trace.cert_2_64_0' depends on axioms: [propext]
+'H7Trace.cert_2_0_4' depends on axioms: [propext]
+'H7Trace.cert_2_0_8' depends on axioms: [propext]
+2026-12-14T06:19:46Z PASS H7TraceCert2 (4/136)
+2026-12-14T06:19:46Z START lean -j1 -DwarningAsError=true -o H7TraceCert3.olean H7TraceCert3.lean
+8920c77c56a81ee302ec37a7eb803c8fe3618524d0909a7fdc4cccee5c605c17  H7TraceCert3.lean
+'H7Trace.cert_3_0_0' depends on axioms: [propext]
+'H7Trace.cert_3_1_0' depends on axioms: [propext]
+'H7Trace.cert_3_2_0' depends on axioms: [propext]
+'H7Trace.cert_3_4_0' depends on axioms: [propext]
+'H7Trace.cert_3_5_0' depends on axioms: [propext]
+'H7Trace.cert_3_6_0' depends on axioms: [propext]
+'H7Trace.cert_3_8_0' depends on axioms: [propext]
+'H7Trace.cert_3_9_0' depends on axioms: [propext]
+'H7Trace.cert_3_10_0' depends on axioms: [propext]
+'H7Trace.cert_3_16_0' depends on axioms: [propext]
+'H7Trace.cert_3_17_0' depends on axioms: [propext]
+'H7Trace.cert_3_18_0' depends on axioms: [propext]
+'H7Trace.cert_3_20_0' depends on axioms: [propext]
+'H7Trace.cert_3_24_0' depends on axioms: [propext]
+'H7Trace.cert_3_32_0' depends on axioms: [propext]
+'H7Trace.cert_3_33_0' depends on axioms: [propext]
+'H7Trace.cert_3_34_0' depends on axioms: [propext]
+'H7Trace.cert_3_36_0' depends on axioms: [propext]
+'H7Trace.cert_3_40_0' depends on axioms: [propext]
+'H7Trace.cert_3_48_0' depends on axioms: [propext]
+'H7Trace.cert_3_64_0' depends on axioms: [propext]
+'H7Trace.cert_3_65_0' depends on axioms: [propext]
+'H7Trace.cert_3_66_0' depends on axioms: [propext]
+'H7Trace.cert_3_68_0' depends on axioms: [propext]
+'H7Trace.cert_3_72_0' depends on axioms: [propext]
+'H7Trace.cert_3_80_0' depends on axioms: [propext]
+'H7Trace.cert_3_96_0' depends on axioms: [propext]
+2026-12-14T06:19:51Z PASS H7TraceCert3 (5/136)
+2026-12-14T06:19:51Z START lean -j1 -DwarningAsError=true -o H7Exchange.olean H7Exchange.lean
+061ad0f65f6cb703bea549f12a7968a3e557478f7ef7a92eab7fe7bb243b04c2  H7Exchange.lean
+'H7Exchange.debt_of_minimum' depends on axioms: [propext, Quot.sound]
+H7Exchange.direct_at_shared.{u} {α : Type u} {F : Region α → Prop} {A B M : Region α} {a p q : α} {n : Nat}
+  (hc : ClosedWhenGood F) (cap : Cap F (n + 2)) (pc : PairCap F n) (ea : A = pair F a p) (eb : B = pair F a q)
+  (da : Depth F A n) (db : Depth F B n) (ha : Debt F A M) (hb : Debt F B M) (ne : A ≠ B) (aq : a ≠ q) :
+  ∃ t, M t ∧ ¬step F B p t ∧ Minimum F B M [p, t] ∧ ¬pair F p t a ∧ ¬pair F p t q
+H7Exchange.exclude_endpoints.{u} {α : Type u} {F : Region α → Prop} {A B M : Region α} {a q : α} {n : Nat}
+  (hc : ClosedWhenGood F) (cap : Cap F (n + 2)) (pc : PairCap F n) (eb : B = pair F a q) (da : Depth F A n)
+  (db : Depth F B n) (ha : Debt F A M) (hb : Debt F B M) (aq : a ≠ q) (blockB : Blocked F B M a q) (ne : A ≠ B)
+  (p : α) : A ≠ pair F a p ∧ A ≠ pair F q p
+H7Exchange.rank_four_shared.{u} {α : Type u} {F : Region α → Prop} {A B M : Region α} {a q : α} (hi : InterClosed F)
+  (rows : List (Region α)) (hen : ∀ (D : Region α), F D → D ∈ rows) (cap : Cap F 6) (pc : PairCap F 4)
+  (eb : B = pair F a q) (da : Depth F A 4) (db : Depth F B 4) (ha : Debt F A M) (hb : Debt F B M) (aq : a ≠ q)
+  (blockB : Blocked F B M a q) (common : ∃ p, A = pair F a p ∨ A = pair F q p) : A = B
+'H7Exchange.saturation' depends on axioms: [propext, choice, Quot.sound]
+'H7Exchange.complete' depends on axioms: [propext, choice, Quot.sound]
+'H7Exchange.two_min' depends on axioms: [propext]
+'H7Exchange.direct_at_shared' depends on axioms: [propext, choice, Quot.sound]
+'H7Exchange.shared_unique' depends on axioms: [propext, choice, Quot.sound]
+'H7Exchange.exclude_endpoints' depends on axioms: [propext, choice, Quot.sound]
+'H7Exchange.rank_four_shared' depends on axioms: [propext, choice, Quot.sound]
+2026-12-14T06:19:58Z PASS H7Exchange (6/136)
+2026-12-14T06:19:58Z START lean -j1 -DwarningAsError=true -o H7Profiles.olean H7Profiles.lean
+b475e0f83b3ca887e9a0411c0345e5313368de07f4476efe9955e12a20b7c58c  H7Profiles.lean
+'H7Profile.words_len' depends on axioms: [propext]
+'H7Profile.words_nodup' depends on axioms: [propext, Quot.sound]
+'H7Profile.nonempty_iff' depends on axioms: [propext, choice, Quot.sound]
+'H7Profile.sub_iff' depends on axioms: [propext, choice, Quot.sound]
+'H7Profile.strict_iff' depends on axioms: [propext, choice, Quot.sound]
+'H7Profile.union_iff' depends on axioms: [propext, choice, Quot.sound]
+'H7Profile.occ_eq' depends on axioms: [propext, choice, Quot.sound]
+'H7Profile.majority_iff' depends on axioms: [propext, choice, Quot.sound]
+'H7Profile.valid_image' depends on axioms: [propext, choice, Quot.sound]
+'H7Profile.bounded_image' depends on axioms: [propext, choice, Quot.sound]
+'H7Profile.reduce_to_words' depends on axioms: [propext, choice, Quot.sound]
+2026-12-14T06:20:02Z PASS H7Profiles (7/136)
+2026-12-14T06:20:02Z START lean -j1 -DwarningAsError=true -o H7RankCap.olean H7RankCap.lean
+58b66da4119bb9b94bf38b4a2a1eb51715b0416fb4455cf14ca89b95d9a7a7a5  H7RankCap.lean
+H7RankCap.rank_cap_from_frequencies.{u} {α : Type u} {F : Region α → Prop} {L : List (Region α)} {n : Nat}
+  (exactRows : ∀ (D : Region α), D ∈ L ↔ F D) (nd : L.Nodup) (bottom : F zero) (meets : InterClosed F)
+  (weak : ∀ (x : α), 2 * off L x ≤ L.length) (cap : Cap F (n + 2)) (l : 2 ≤ n) : PairCap F n
+'H7RankCap.pair_identity' depends on axioms: [propext, choice, Quot.sound]
+'H7RankCap.rank_cap_from_frequencies' depends on axioms: [propext, choice, Quot.sound]
+H7RankCap.rank_cap.{u} {α : Type u} {F : Region α → Prop} {L : List (Region α)} {n : Nat} (c : Counts F L)
+  (cap : Cap F (n + 2)) (l : 2 ≤ n) : PairCap F n
+H7RankCap.rank_four_shared_from_counts.{u} {α : Type u} {F : Region α → Prop} {L : List (Region α)} {x y : α}
+  {A B M : Region α} (c : Counts F L) (cap : Cap F 6) (eb : B = pair F x y) (da : Depth F A 4) (db : Depth F B 4)
+  (ha : Debt F A M) (hb : Debt F B M) (xy : x ≠ y) (blockB : Blocked F B M x y)
+  (common : ∃ p, A = pair F x p ∨ A = pair F y p) : A = B
+'H7RankCap.charge' depends on axioms: [propext, choice, Quot.sound]
+'H7RankCap.spare' depends on axioms: [propext, choice, Quot.sound]
+'H7RankCap.fresh' depends on axioms: [propext, choice, Quot.sound]
+'H7RankCap.receipt_unique' depends on axioms: [propext, choice, Quot.sound]
+'H7RankCap.no_max' depends on axioms: [propext, choice, Quot.sound]
+'H7RankCap.rank_cap' depends on axioms: [propext, choice, Quot.sound]
+'H7RankCap.rank_four_shared_from_counts' depends on axioms: [propext, choice, Quot.sound]
+2026-12-14T06:20:05Z PASS H7RankCap (8/136)
+2026-12-14T06:20:05Z START lean -j1 -DwarningAsError=true -o H7Branches.olean H7Branches.lean
+edb05cd7e20b7434c99b03f05dd355feb20d026b7a8cbca9201bc4a2355d1742  H7Branches.lean
+H7Branches.depth_grow.{u} {α : Type u} {F : Region α → Prop} {A T : Region α} {J : List α} {r : Nat}
+  (hc : ClosedWhenGood F) (d : Depth F A r) (ft : F T) (at' : Incl A T) (on : ∀ (x : α), x ∈ J → T x)
+  (o : OffRows F A J) (nd : J.Nodup) : Depth F (grow F A J) (r + J.length) ∧ Incl (grow F A J) T
+H7Branches.below_full.{u} {α : Type u} {F : Region α → Prop} {S W : Region α} {J : List α} {r : Nat}
+  (hc : ClosedWhenGood F) (cap : Cap F 6) (nd : J.Nodup) (two : 2 ≤ J.length) (full : Branches F S S J)
+  (b : Branches F S W J) (ne : W ≠ S) (d : Depth F (cl F W) r) : r ≤ 3
+'H7Branches.depth_grow' depends on axioms: [propext, Quot.sound]
+'H7Branches.Branches.base' depends on axioms: [propext, Quot.sound]
+'H7Branches.Branches.rank' depends on axioms: [propext, Quot.sound]
+'H7Branches.below_full' depends on axioms: [propext, Quot.sound]
+2026-12-14T06:20:08Z PASS H7Branches (9/136)
+2026-12-14T06:20:08Z START lean -j1 -DwarningAsError=true -o H7PrefixReceipts.olean H7PrefixReceipts.lean
+9187f501b05429c54d6ec105720b4ca8d0d8012604f7925f3b6831ef60b6f974  H7PrefixReceipts.lean
+H7PrefixReceipts.escape.{u} {α : Type u} {F : Region α → Prop} {A T : Region α} {J : List α} {i : α} {r : Nat}
+  (hc : ClosedWhenGood F) (cap : Cap F 6) (sat : r + J.length = 6) (d : Depth F A r) (ft : F T) (at' : Incl A T)
+  (nd : J.Nodup) (on : ∀ (x : α), x ∈ J → T x) (off : OffRows F A J) (ti : T i) (ai : ¬A i) :
+  ∃ x, x ∈ J ∧ ∃ N, F N ∧ Incl A N ∧ ¬N x ∧ (∀ (y : α), y ∈ J → y ≠ x → N y) ∧ ¬N i
+H7PrefixReceipts.prefix_receipt.{u} {α : Type u} {F : Region α → Prop} {A T : Region α} {J : List α} {i : α}
+  (hc : ClosedWhenGood F) (cap : Cap F 6) (d : Depth F A 3) (ft : F T) (at' : Incl A T) (nd : J.Nodup)
+  (three : J.length = 3) (on : ∀ (x : α), x ∈ J → T x) (off : OffRows F A J) (ti : T i) (ai : ¬A i) :
+  ∃ x, x ∈ J ∧ ∃ R, R = grow F A (J.erase x) ∧ Depth F R 5 ∧ ¬Depth F R 6 ∧ Proper R T ∧ ¬R i ∧ step F R i = T
+H7PrefixReceipts.capacity_two.{u} {α : Type u} {F : Region α → Prop} {S : Region α} {L : List (Region α)} {i j : α}
+  (meets : InterClosed F) (cap : Cap F 6) (exactRows : ∀ (D : Region α), D ∈ L ↔ F D) (nd : L.Nodup)
+  (full : Branches F S S [i, j]) : (single F S L i j).length + (single F S L j i).length ≤ 2 * (slots F S L i j).length
+'H7PrefixReceipts.escape' depends on axioms: [propext, choice, Quot.sound]
+'H7PrefixReceipts.prefix_receipt' depends on axioms: [propext, choice, Quot.sound]
+'H7PrefixReceipts.pay_single' depends on axioms: [propext, choice, Quot.sound]
+'H7PrefixReceipts.capacity_one' depends on axioms: [propext, choice, Quot.sound]
+'H7PrefixReceipts.capacity_two' depends on axioms: [propext, choice, Quot.sound]
+2026-12-14T06:20:11Z PASS H7PrefixReceipts (10/136)
+2026-12-14T06:20:11Z START lean -j1 -DwarningAsError=true -o H7Quadrangle.olean H7Quadrangle.lean
+06319016d66ee41548cde86903dfd9acbde59dd16d89efbba6d9bdb72e3cdd80  H7Quadrangle.lean
+H7Quadrangle.rowwise.{u} {α : Type u} {F : Region α → Prop} {S W : Region α} {E : List (α × α)} (s : Leaves F S)
+  (hc : ClosedWhenGood F) (p : Reps F S E) (q : Quad F E) (fw : F (cl F W))
+  (small : ∀ (r : Nat), Depth F (cl F W) r → r ≤ 3) : score E W ≤ 0
+H7Quadrangle.high_layer.{u} {α : Type u} {F : Region α → Prop} {S : Region α} {E : List (α × α)} {H : List (Region α)}
+  {J : List α} (s : Leaves F S) (hc : ClosedWhenGood F) (p : Reps F S E) (q : Quad F E) (cap : Cap F 6) (nd : J.Nodup)
+  (hi : 3 ≤ J.length) (act : ∀ (W : Region α), W ∈ H → Branches F S W J) : total E H ≤ 0
+H7Quadrangle.full_double.{u} {α : Type u} {F : Region α → Prop} {S : Region α} {E : List (α × α)} {H : List (Region α)}
+  {J : List α} (s : Leaves F S) (hc : ClosedWhenGood F) (p : Reps F S E) (q : Quad F E) (cap : Cap F 6) (nd : J.Nodup)
+  (two : J.length = 2) (act : ∀ (W : Region α), W ∈ H → Branches F S W J) (ndh : H.Nodup) (full : S ∈ H)
+  (empty : zero ∈ H) : total E H ≤ 0
+H7Quadrangle.original_nonnegative.{u} {α : Type u} {S : Region α} (E : List (α × α)) (L : List (Region α))
+  (ends : ∀ (e : α × α), e ∈ E → S e.fst ∧ S e.snd) (weak : ∀ (x : α), 2 * off L x ≤ L.length) :
+  0 ≤ total E (List.map (proj S) L)
+'H7Quadrangle.recover' depends on axioms: [propext, choice, Quot.sound]
+'H7Quadrangle.avoiding' depends on axioms: [propext, choice, Quot.sound]
+'H7Quadrangle.rowwise' depends on axioms: [propext, choice, Quot.sound]
+'H7Quadrangle.empty_negative' depends on axioms: [propext, choice, Quot.sound]
+'H7Quadrangle.high_layer' depends on axioms: [propext, choice, Quot.sound]
+'H7Quadrangle.full_double' depends on axioms: [propext, choice, Quot.sound]
+'H7Quadrangle.original_nonnegative' depends on axioms: [propext, choice, Quot.sound]
+2026-12-14T06:20:15Z PASS H7Quadrangle (11/136)
+2026-12-14T06:20:15Z START lean -j1 -DwarningAsError=true -o H7Ordered.olean H7Ordered.lean
+69d7a1074e0c17c6e960de3c7a4c97e0a773f84cf692e5e0b9dcbba79655ea75  H7Ordered.lean
+H7Ordered.actual_injective.{u} {α : Type u} {F : Region α → Prop} {s : Schedule α} {S : Region α} {p q : Token α}
+  (hp : Active F s S p.fst p.snd) (hq : Active F s S q.fst q.snd) (eq : actual F p = actual F q) : p = q
+H7Ordered.ordered_double.{u} {α : Type u} {F : Region α → Prop} {s : Schedule α} {S : Region α} {i j : α}
+  {H : List (Region α)} {E : List (α × α)} (lf : Leaves F S) (meets : InterClosed F) (hc : ClosedWhenGood F)
+  (pc : PairCap F 3) (cap : Cap F 6) (p : Reps F S E) (q : Quad F E) (ij : i ≠ j)
+  (sep : ∀ (x : α), S x → ¬step F zero x i) (exactH : ∀ (W : Region α), W ∈ H ↔ Active F s S W (labels [i, j]))
+  (nd : H.Nodup) (full : S ∈ H) : total E H ≤ 0
+H7Ordered.ordered_capacity.{u} {α : Type u} {F : Region α → Prop} {s : Schedule α} {S : Region α} {i j : α}
+  {L : List (Region α)} {P : List (Token α)} (meets : InterClosed F) (cap : Cap F 6)
+  (exactRows : ∀ (D : Region α), D ∈ L ↔ F D) (nd : L.Nodup) (full : Active F s S S (labels [i, j])) (unique : P.Nodup)
+  (eligible : ∀ (p : Token α), p ∈ P → LiveTriple F s S p)
+  (one : ∀ (p : Token α), p ∈ P → actual F p i ∧ ¬actual F p j ∨ actual F p j ∧ ¬actual F p i) :
+  P.length ≤ 2 * (slots F S L i j).length
+'H7Ordered.signature_eq' depends on axioms: [propext, choice, Quot.sound]
+'H7Ordered.actual_injective' depends on axioms: [propext, choice, Quot.sound]
+'H7Ordered.actual_nodup' depends on axioms: [propext, choice, Quot.sound]
+'H7Ordered.Strategy.branches' does not depend on any axioms
+'H7Ordered.empty_from_full' depends on axioms: [propext, choice, Quot.sound]
+'H7Ordered.ordered_double' depends on axioms: [propext, choice, Quot.sound]
+'H7Ordered.ordered_capacity' depends on axioms: [propext, choice, Quot.sound]
+2026-12-14T06:20:16Z PASS H7Ordered (12/136)
+2026-12-14T06:20:16Z START lean -j1 -DwarningAsError=true -o H7OrderedBasis.olean H7OrderedBasis.lean
+ebb5d4a3369db3561a2a4d5671736ab82a89bb1e752a2f6195af0f10f8a6350f  H7OrderedBasis.lean
+'H7OrderedBasis.realize' depends on axioms: [propext, choice, Quot.sound]
+'H7OrderedBasis.bijection' depends on axioms: [propext, choice, Quot.sound]
+'H7OrderedBasis.table_exists' depends on axioms: [propext, choice, Quot.sound]
+'H7OrderedBasis.exact_layers' depends on axioms: [propext, choice, Quot.sound]
+'H7OrderedBasis.active_meet' depends on axioms: [propext, Quot.sound]
+'H7OrderedBasis.least_trace' depends on axioms: [propext, Quot.sound]
+'H7OrderedBasis.empty_index' does not depend on any axioms
+'H7OrderedBasis.empty_single' depends on axioms: [propext, choice, Quot.sound]
+2026-12-14T06:20:20Z PASS H7OrderedBasis (13/136)
+2026-12-14T06:20:20Z START lean -j1 -DwarningAsError=true -o H7OrderedMargins.olean H7OrderedMargins.lean
+7ae31f675aeab6ac49e56afb97c139189fd1c08136dc04c70a5c92519a3f1ddc  H7TraceCert0.lean
+'H7Trace.cert_0_0_0' depends on axioms: [propext]
+'H7Trace.cert_0_16_0' depends on axioms: [propext]
+'H7Trace.cert_0_32_0' depends on axioms: [propext]
+'H7Trace.cert_0_64_0' depends on axioms: [propext]
+'H7Trace.cert_0_0_4' depends on axioms: [propext]
+'H7Trace.cert_0_0_8' depends on axioms: [propext]
+2026-12-14T06:20:22Z PASS H7TraceCert0 (14/136)
+2026-12-14T06:20:22Z START lean -j1 -DwarningAsError=true -o H7Saturation.olean H7Saturation.lean
+c33357621bb96c42e0da969346fec92ecb95121970065898562d268e5729eb56  H7Saturation.lean
+H7Saturation.saturated_signed.{u} {α : Type u} {L : List (Region α)} {X : List α} {h t δ : Nat} (l : Rows L h)
+  (lb : TransversalLB L t) (window : h + 1 ≤ t + δ) (nonempty : X ≠ [])
+  (d : Depth (completion L) (cl (completion L) (labels X)) (X.length + δ)) :
+  1 + (contain L X).length ≤ (avoid L X).length
+'H7Saturation.Rows.cap' depends on axioms: [propext, Quot.sound]
+'H7Saturation.extend' depends on axioms: [propext, choice, Quot.sound]
+'H7Saturation.escape' depends on axioms: [propext, choice, Quot.sound]
+'H7Saturation.payment' depends on axioms: [propext, choice, Quot.sound]
+'H7Saturation.saturated_signed' depends on axioms: [propext, choice, Quot.sound]
+2026-12-14T06:20:25Z PASS H7Saturation (15/136)
+2026-12-14T06:20:25Z START lean -j1 -DwarningAsError=true -o H7Core.olean H7Core.lean
+d3cd149cd5cc47269dc0ac8b67a816fb60ad7309d05cc57377d4c276fadc6057  H7OrderedMargins.lean
+'H7OrderedMargins.schedule_exists' depends on axioms: [propext, choice, Quot.sound]
+'H7OrderedMargins.terminal_single' depends on axioms: [propext, choice, Quot.sound]
+'H7OrderedMargins.columns' depends on axioms: [propext, choice, Quot.sound]
+'H7OrderedMargins.reserve' depends on axioms: [propext, choice, Quot.sound]
+'H7OrderedMargins.successor_of_single' depends on axioms: [propext, choice, Quot.sound]
+'H7OrderedMargins.seven_lower' depends on axioms: [propext, choice, Quot.sound]
+'H7OrderedMargins.paid_upper' depends on axioms: [propext, choice, Quot.sound]
+'H7OrderedMargins.forbid_seven' depends on axioms: [propext, choice, Quot.sound]
+2026-12-14T06:20:28Z PASS H7OrderedMargins (16/136)
+2026-12-14T06:20:28Z START lean -j1 -DwarningAsError=true -o H7LeafBase.olean H7LeafBase.lean
+c98c73cdb0bdcbe8a3b89692daa3d081c7df3e5c22816afffe5408eeeac30f36  H7Core.lean
+H7Core.restore.{u} {α : Type u} {F : Region α → Prop} {M A : Region α} {X : List α} {n : Nat} (hc : ClosedWhenGood F)
+  (cap : Cap F n) (fm : F M) (inCore : Incl A (core F M)) (gen : grow F A X = M) : cl F (labels X) = M
+H7Core.core_gap.{u} {α : Type u} {F : Region α → Prop} {M : Region α} {r : Nat} (s : System F) (d : Depth F M 4)
+  (dk : Depth F (core F M) r) : Depth F M (r + 3)
+H7Core.core_three.{u} {α : Type u} {F : Region α → Prop} {M : Region α} (s : System F) (d : Depth F M 4)
+  (dk : Depth F (core F M) 3) :
+  Depth F M 6 ∧
+    ∃ a b c,
+      Minimum F zero M [a, b, c] ∧
+        Minimum F (core F M) M [a, b, c] ∧ [a, b, c].Nodup ∧ ∀ (x : α), x ∈ [a, b, c] → ¬core F M x
+'H7Core.core_closed' depends on axioms: [propext, Quot.sound]
+'H7Core.cofinal' depends on axioms: [propext, choice, Quot.sound]
+'H7Core.restore' depends on axioms: [propext, choice, Quot.sound]
+'H7Core.three_needed' depends on axioms: [propext, choice, Quot.sound]
+'H7Core.core_cap' depends on axioms: [propext, choice, Quot.sound]
+'H7Core.core_three' depends on axioms: [propext, choice, Quot.sound]
+2026-12-14T06:20:28Z PASS H7Core (17/136)
+2026-12-14T06:20:28Z START lean -j1 -DwarningAsError=true -o H7CoreTickets.olean H7CoreTickets.lean
+043585d2058c87d35e7d64d946b3a2109ac66c782ed206f2ac8cff78079a5cfa  H7LeafBase.lean
+'H7Leaf.terminalize' depends on axioms: [propext, choice, Quot.sound]
+'H7Leaf.active_bound' depends on axioms: [propext, choice, Quot.sound]
+'H7Leaf.min_double' depends on axioms: [propext, choice, Quot.sound]
+2026-12-14T06:20:30Z PASS H7LeafBase (18/136)
+2026-12-14T06:20:30Z START lean -j1 -DwarningAsError=true -o H7LeafForced.olean H7LeafForced.lean
+a04990f57e4611ad124f0aa76baddaa13bde680439938780e93ac4cd13fb4510  H7CoreTickets.lean
+H7Core.universal_cap.{u} {α : Type u} {F : Region α → Prop} {M : Region α} {r : Nat} (s : System F) (fm : F M)
+  (d : Depth F (core F M) r) : r ≤ 3
+H7Core.actual_core_three.{u} {α : Type u} {L : List (Region α)} {M : Region α} (rows : Rows L 6) (bottom : zero ∈ L)
+  (atoms : ∀ (x : α), labels [x] ∈ L) (pc : PairCap (real L) 3) (ml : M ∈ L) (dk : Depth (real L) (core (real L) M) 3) :
+  Depth (real L) M 6 ∧
+    (∀ (E : Region α), E ∈ L → Proper E M → ¬Incl (core (real L) M) (core (real L) E)) ∧
+      ∃ a b c,
+        Minimum (real L) zero M [a, b, c] ∧
+          Minimum (real L) (core (real L) M) M [a, b, c] ∧
+            [a, b, c].Nodup ∧
+              (∀ (x : α), x ∈ [a, b, c] → ¬core (real L) M x) ∧
+                Ticket (real L) M a b c ∧
+                  Ticket (real L) M b c a ∧
+                    Ticket (real L) M c a b ∧
+                      [face (real L) M a b, face (real L) M b c, face (real L) M c a].Nodup ∧
+                        [pair (real L) a b, pair (real L) b c, pair (real L) c a].Nodup
+H7Core.Ticket.recovered.{u} {α : Type u} {F : Region α → Prop} {M H : Region α} {a b c : α} (t : Ticket F M a b c)
+  (s : System F) (ha : H a) (hb : H b) (he : Incl H (face F M a b)) : recover F M H = face F M a b
+H7Core.Ticket.pays.{u} {α : Type u} {F : Region α → Prop} {M H : Region α} {a b c x : α} (t : Ticket F M a b c)
+  (s : System F) (fh : F H) (ha : H a) (hb : H b) (lt : Proper H (face F M a b)) (mx : M x) (ex : ¬face F M a b x) :
+  F H ∧ step F H x = M ∧ ¬Cover F H M
+H7Core.Ticket.gap.{u} {α : Type u} {F : Region α → Prop} {M D H : Region α} {a b c : α} {r : Nat} (t : Ticket F M a b c)
+  (s : System F) (fh : F H) (ha : H a) (hb : H b) (d : Depth F D r) (dh : Incl D H) (dk : Incl D (core F M)) :
+  Depth F H (r + 2)
+'H7Core.universal_cap' depends on axioms: [propext, choice, Quot.sound]
+'H7Core.no_retention' depends on axioms: [propext, choice, Quot.sound]
+'H7Core.ticket' depends on axioms: [propext, choice, Quot.sound]
+'H7Core.rotate' depends on axioms: [propext, choice, Quot.sound]
+'H7Core.Ticket.recovered' depends on axioms: [propext, Quot.sound]
+'H7Core.Ticket.pays' depends on axioms: [propext, choice, Quot.sound]
+'H7Core.Ticket.gap' does not depend on any axioms
+'H7Core.Ticket.baseline' depends on axioms: [propext, choice, Quot.sound]
+'H7Core.actual_core_three' depends on axioms: [propext, choice, Quot.sound]
+2026-12-14T06:20:34Z PASS H7CoreTickets (19/136)
+2026-12-14T06:20:34Z START lean -j1 -DwarningAsError=true -o H7QTwo.olean H7QTwo.lean
+67ed9498bd2a27e31a0cc1a3702e30045250e80cb43beb46f60ea796071de06a  H7LeafForced.lean
+'H7Leaf.positive' depends on axioms: [propext, choice, Quot.sound]
+'H7Leaf.forced_three_or_four' depends on axioms: [propext, choice, Quot.sound]
+2026-12-14T06:20:35Z PASS H7LeafForced (20/136)
+2026-12-14T06:20:35Z START lean -j1 -DwarningAsError=true -o H7LeafMask.olean H7LeafMask.lean
+04478d249106953be7a8bfbb531bb8bb1dbd7ef8dd7b9807f26d278113690d3d  H7QTwo.lean
+H7QTwo.Two.exterior_four.{u} {α : Type u} {F : Region α → Prop} {M : Region α} {S : List α} {a b h : α}
+  (q : Two F S M a b h) (s : System F) (p : MaxThin F S) :
+  4 ≤ (ext S M).length ∧ ∀ (z : α), z ∈ ext S M → ¬Good F (add M z)
+H7QTwo.Two.puncture.{u} {α : Type u} {F : Region α → Prop} {M : Region α} {S : List α} {a b h : α} (q : Two F S M a b h)
+  (s : System F) (p : MaxThin F S) (tight : (ext S M).length = 4) : face F M a b = fun z => M z ∧ z ≠ h
+H7QTwo.Book.unique.{u} {α : Type u} {F : Region α → Prop} {A D E M N : Region α} {S W : List α} {z : α}
+  (i : Book F S M E A) (j : Book F W N D A) (zi : z ∈ gap S M E) (zj : z ∈ gap W N D) : M = N ∧ E = D
+H7QTwo.actual_q2.{u} {α : Type u} {L : List (Region α)} {M : Region α} {S : List α} {a b h : α} (rows : Rows L 6)
+  (bottom : zero ∈ L) (atoms : ∀ (z : α), labels [z] ∈ L) (pc : PairCap (real L) 3) (p : MaxThin (real L) S)
+  (q : Two (real L) S M a b h) (many : 5 ≤ (pick S (core (real L) M)).length) (tight : (ext S M).length ≤ 4) :
+  (ext S M).length = 4 ∧
+    (∀ (z : α), z ∈ ext S M → ¬Good (real L) (add M z)) ∧
+      (face (real L) M a b = fun z => M z ∧ z ≠ h) ∧
+        Book (real L) S M (face (real L) M b h) (pair (real L) b h) ∧
+          Book (real L) S M (face (real L) M h a) (pair (real L) h a) ∧
+            face (real L) M b h ≠ face (real L) M h a ∧ pair (real L) b h ≠ pair (real L) h a
+'H7QTwo.MaxThin.four' depends on axioms: [propext, choice, Quot.sound]
+'H7QTwo.Line.force' depends on axioms: [propext, choice, Quot.sound]
+'H7QTwo.selected_core' depends on axioms: [propext, choice, Quot.sound]
+'H7QTwo.Two.contains' depends on axioms: [propext, choice, Quot.sound]
+'H7QTwo.Two.exterior_four' depends on axioms: [propext, choice, Quot.sound]
+'H7QTwo.Two.puncture' depends on axioms: [propext, choice, Quot.sound]
+'H7QTwo.Two.no_redirect' depends on axioms: [propext, choice, Quot.sound]
+'H7QTwo.crossing_four' depends on axioms: [propext, choice, Quot.sound]
+'H7QTwo.Book.unique' depends on axioms: [propext, choice, Quot.sound]
+'H7QTwo.actual_q2' depends on axioms: [propext, choice, Quot.sound]
+2026-12-14T06:20:36Z PASS H7QTwo (21/136)
+2026-12-14T06:20:36Z START lean -j1 -DwarningAsError=true -o H7SaturationRank.olean H7SaturationRank.lean
+8a25a1ede4aeef7bae7401f50766788b999ebdd13195cee6cc1249983b67e30f  H7SaturationRank.lean
+H7Saturation.singleton_cap.{u} {α : Type u} {L : List (Region α)} {x : α} {h t δ r : Nat} (l : Rows L h)
+  (lb : TransversalLB L t) (window : h + 1 ≤ t + δ) (weak : Weak L)
+  (d : Depth (completion L) (cl (completion L) (labels [x])) r) : r ≤ δ
+H7Saturation.pair_cap.{u} {α : Type u} {L : List (Region α)} {h t δ : Nat} (l : Rows L h) (lb : TransversalLB L t)
+  (window : h + 1 ≤ t + δ) (weak : Weak L) : PairCap (completion L) (δ + 1)
+H7Saturation.tau_six.{u} {α : Type u} {L : List (Region α)} (l : Rows L 6) (lb : TransversalLB L 6) (weak : Weak L)
+  (bottom : zero ∈ L) (sep : Separated L) :
+  (∀ (x : α), labels [x] ∈ L) ∧
+    ∀ (x y : α),
+      x ≠ y →
+        pair (completion L) x y ∈ L ∧
+          Depth (completion L) (pair (completion L) x y) 2 ∧
+            ∀ (r : Nat), Depth (completion L) (pair (completion L) x y) r → r ≤ 2
+'H7Saturation.rank_short' depends on axioms: [propext, choice, Quot.sound]
+'H7Saturation.singleton_cap' depends on axioms: [propext, choice, Quot.sound]
+'H7Saturation.pair_cap' depends on axioms: [propext, choice, Quot.sound]
+'H7Saturation.not_zero' depends on axioms: [propext, choice, Quot.sound]
+'H7Saturation.simple_at_one' depends on axioms: [propext, choice, Quot.sound]
+'H7Saturation.tau_six' depends on axioms: [propext, choice, Quot.sound]
+2026-12-14T06:20:39Z PASS H7SaturationRank (22/136)
+2026-12-14T06:20:39Z START lean -j1 -DwarningAsError=true -o H7LineSum.olean H7LineSum.lean
+08b23f4f8c1d9ad14655fface860e8d8b2643f96c4bd95b10b4f5e6e48feb0c9  H7LeafMask.lean
+'H7Leaf.local_score' depends on axioms: [propext, choice, Quot.sound]
+2026-12-14T06:20:45Z PASS H7LeafMask (23/136)
+2026-12-14T06:20:45Z START lean -j1 -DwarningAsError=true -o H7LeafGeometry.olean H7LeafGeometry.lean
+b9260319d09a2f70cf0645b3fc9a3170523dc19b2e8a061ad70ec40cb443fd37  H7LineSum.lean
+'H7Line.group_by' depends on axioms: [propext, choice, Quot.sound]
+'H7Line.original' depends on axioms: [propext, choice, Quot.sound]
+2026-12-14T06:20:45Z PASS H7LineSum (24/136)
+2026-12-14T06:20:45Z START lean -j1 -DwarningAsError=true -o H7ThreeSelect.olean H7ThreeSelect.lean
+7cd2505171ffac11cb27a1393ab412b2a22b76d5f992c1e9346ca0bae72e8639  H7ThreeSelect.lean
+H7Three.actual_selection.{u} {α : Type u} {L : List (Region α)} (rows : Rows L 6) (weak : Weak L) (bottom : zero ∈ L)
+  (atoms : ∀ (x : α), labels [x] ∈ L) (pc : PairCap (real L) 3) :
+  ∃ S, Selection (real L) S ∧ ∀ (M : Region α), M ∈ L → 3 ≤ (ext S M).length
+'H7Three.exists_selection' depends on axioms: [propext, choice, Quot.sound]
+'H7Three.complement_escape' depends on axioms: [propext, choice, Quot.sound]
+'H7Three.exterior_line' depends on axioms: [propext, choice, Quot.sound]
+'H7Three.ext_recovers' depends on axioms: [propext, choice, Quot.sound]
+'H7Three.three_exterior' depends on axioms: [propext, choice, Quot.sound]
+'H7Three.actual_selection' depends on axioms: [propext, choice, Quot.sound]
+2026-12-14T06:20:47Z PASS H7ThreeSelect (25/136)
+2026-12-14T06:20:47Z START lean -j1 -DwarningAsError=true -o H7ThreeBudget.olean H7ThreeBudget.lean
+443877b9e09ce7a60fbda77af908522129184a3f9f731e9349b7482ebef604c7  H7LeafGeometry.lean
+'H7Leaf.single_leaf' depends on axioms: [propext, choice, Quot.sound]
+'H7Leaf.min_pair_cases' depends on axioms: [propext, choice, Quot.sound]
+'H7Leaf.isolate_first' depends on axioms: [propext, choice, Quot.sound]
+2026-12-14T06:20:50Z PASS H7LeafGeometry (26/136)
+2026-12-14T06:20:50Z START lean -j1 -DwarningAsError=true -o H7LeafFourMap.olean H7LeafFourMap.lean
+2fc71f7dfc0980abbbc3c9b6cfdf77c42d497ef585213d98ce44b65bb21cc8f0  H7ThreeBudget.lean
+H7Three.signed_tickets.{u} {α : Type u} {L : List (Region α)} {k : Nat} (rows : Rows L k) (S : List α) :
+  incoming L S top + mass L (netAt L S) = -mass L (score S)
+H7Three.actual_budget.{u} {α : Type u} {L : List (Region α)} {k : Nat} (rows : Rows L k) (weak : Weak L) (S : List α) :
+  incoming L S top + mass L (residual L S) ≤ 0
+'H7Three.destination' depends on axioms: [propext, choice, Quot.sound]
+'H7Three.signed_tickets' depends on axioms: [propext, choice, Quot.sound]
+'H7Three.shared_halves' depends on axioms: [propext, choice, Quot.sound]
+'H7Three.split_at' depends on axioms: [propext, choice, Quot.sound]
+'H7Three.actual_budget' depends on axioms: [propext, choice, Quot.sound]
+2026-12-14T06:20:53Z PASS H7ThreeBudget (27/136)
+2026-12-14T06:20:53Z START lean -j1 -DwarningAsError=true -o H7ThreeRecovery.olean H7ThreeRecovery.lean
+87202147e5769707b87bcf46038be022c890f9d6f8ee7c99e459d2acb7bc1e5c  H7ThreeRecovery.lean
+H7Three.recovery_actual.{u} {α : Type u} {L : List (Region α)} {E M : Region α} (rows : Rows L 6)
+  (c : Cover (real L) E M) (nr : Nonretained (real L) E M) :
+  ∃ H, Recovery (real L) M E H ∧ ∀ (z : α), M z → ¬E z → NoncoverUnit (real L) M H z ∧ 1 ≤ free L M z
+'H7Three.shared_many' depends on axioms: [propext, choice, Quot.sound]
+'H7Three.recovery_exists' depends on axioms: [propext, choice, Quot.sound]
+'H7Three.Recovery.pays' depends on axioms: [propext, choice, Quot.sound]
+'H7Three.Recovery.unique' does not depend on any axioms
+'H7Three.Recovery.not_containing' depends on axioms: [propext, Quot.sound]
+'H7Three.unique_cover_pays' depends on axioms: [propext, choice, Quot.sound]
+'H7Three.recovery_actual' depends on axioms: [propext, choice, Quot.sound]
+2026-12-14T06:20:58Z PASS H7ThreeRecovery (28/136)
+2026-12-14T06:20:58Z START lean -j1 -DwarningAsError=true -o H7ThreeClaims.olean H7ThreeClaims.lean
+cd1055f5a05bc608c4b451c41ffb6145ab305a5f357ff56e0367fd70e4c4044f  H7LeafFourMap.lean
+'H7Leaf.tri_exists' depends on axioms: [propext, choice, Quot.sound]
+2026-12-14T06:20:58Z PASS H7LeafFourMap (29/136)
+2026-12-14T06:20:58Z START lean -j1 -DwarningAsError=true -o H7LeafFour.olean H7LeafFour.lean
+c8bedf57c106d959414814b6fa40d8dd3b6609c5cfb5184f7b0bfa08441b492f  H7ThreeClaims.lean
+H7Three.mark_or_special.{u} {α : Type u} {F : Region α → Prop} {E H : Region α} {S : List α} {g : α → Region α}
+  (s : System F) (p : Selection F S) (lines : ChoiceLines F S g) (c : Cover F H E) (nr : Nonretained F H E) :
+  (∃ B z, Recovery F E H B ∧ Mark F S E B z ∧ ¬H z) ∨ ∃ x, Special F S g E x ∧ ¬H x
+H7Three.Special.shared.{u} {α : Type u} {F : Region α → Prop} {E M : Region α} {S : List α} {x : α} {g : α → Region α}
+  (sp : Special F S g E x) (s : System F) (p : Selection F S) (lines : ChoiceLines F S g) (c : Cover F E M)
+  (retain : Incl (core F M) (core F E)) (land : specialDest F g E x = M) :
+  ∃ a b, a ∈ pick S (g x) ∧ b ∈ pick S (g x) ∧ a ≠ b ∧ Shared F M E a ∧ Shared F M E b
+'H7Three.Selection.choices' depends on axioms: [propext, choice, Quot.sound]
+'H7Three.mark_or_special' depends on axioms: [propext, choice, Quot.sound]
+'H7Three.Special.arrives' depends on axioms: [propext, choice, Quot.sound]
+'H7Three.Special.shared' depends on axioms: [propext, choice, Quot.sound]
+'H7Three.core_point_depth' depends on axioms: [propext, choice, Quot.sound]
+'H7Three.core_line_depth' depends on axioms: [propext, choice, Quot.sound]
+'H7Three.low_nonretained' depends on axioms: [propext, choice, Quot.sound]
+'H7Three.low_mark' depends on axioms: [propext, choice, Quot.sound]
+2026-12-14T06:21:00Z PASS H7ThreeClaims (30/136)
+2026-12-14T06:21:00Z START lean -j1 -DwarningAsError=true -o H7ThreeFaces.olean H7ThreeFaces.lean
+ee6a3b5c815c6ffe3c96684f6669c7cecca68882aafd2d8a1c8a0aff268efed6  H7ThreeFaces.lean
+H7Three.GapRow.best_triple.{u} {α : Type u} {F : Region α → Prop} {M : Region α} {r : Nat} (d : GapRow F M r)
+  (S : List α) : ∃ a b c, Best F S M a b c
+H7Three.Best.direction.{u} {α : Type u} {F : Region α → Prop} {M : Region α} {S : List α} {a b c : α} {r : Nat}
+  (q : Best F S M a b c) (d : GapRow F M r) : Direction F M r a b c
+'H7Three.GapRow.nonretained' depends on axioms: [propext, choice, Quot.sound]
+'H7Three.GapRow.best_triple' depends on axioms: [propext, choice, Quot.sound]
+'H7Three.Best.rotate' depends on axioms: [propext, choice, Quot.sound]
+'H7Three.Best.direction' depends on axioms: [propext, choice, Quot.sound]
+'H7Three.Best.unselected_contains' depends on axioms: [propext, choice, Quot.sound]
+'H7Three.Best.no_line' depends on axioms: [propext, choice, Quot.sound]
+'H7Three.Best.distinct_faces' depends on axioms: [propext, choice, Quot.sound]
+2026-12-14T06:21:08Z PASS H7ThreeFaces (31/136)
+2026-12-14T06:21:08Z START lean -j1 -DwarningAsError=true -o H7ThreeMulti.olean H7ThreeMulti.lean
+30f0605129a0dbb4b72d5834c7b37f5895bac2af5a6f87f7f5c602fd3f6e990b  H7ThreeMulti.lean
+H7Three.actual_line_plan.{u} {α : Type u} {L : List (Region α)} {M : Region α} {S : List α} {g : α → Region α}
+  (rows : Rows L 6) (bottom : zero ∈ L) (atoms : ∀ (x : α), labels [x] ∈ L) (pc : PairCap (real L) 3) (mm : M ∈ L)
+  (high : ∀ (n : Nat), Depth (real L) M n → n ≤ 5) (dk : Depth (real L) (core (real L) M) 2) (p : Selection (real L) S)
+  (lines : ChoiceLines (real L) S g) :
+  Depth (real L) M 5 ∧ Line (real L) (core (real L) M) ∧ ∃ a b c marks sends, LinePlan (real L) S g M a b c marks sends
+H7Three.LinePlan.available.{u} {α : Type u} {F : Region α → Prop} {M : Region α} {S T : List α} {x a b c : α}
+  {g : α → Region α} {S' : List α} (q : LinePlan F S g M a b c T S') (hx : x ∈ T) :
+  ∃ E H, Recovery F M E H ∧ Mark F S M H x ∧ ¬E x ∧ ∀ (y : α), y ∈ T → y ≠ x → E y
+H7Three.LinePlan.special.{u} {α : Type u} {F : Region α → Prop} {M : Region α} {S T : List α} {x a b c : α}
+  {g : α → Region α} {S' : List α} (q : LinePlan F S g M a b c T S') (hx : x ∈ S') : Special F S g M x
+'H7Three.Best.offer' depends on axioms: [propext, choice, Quot.sound]
+'H7Three.GapRow.plan' depends on axioms: [propext, choice, Quot.sound]
+'H7Three.TriplePlan.marks' depends on axioms: [propext, choice, Quot.sound]
+'H7Three.LinePlan.available' depends on axioms: [propext, choice, Quot.sound]
+'H7Three.LinePlan.distinct' depends on axioms: [propext, choice, Quot.sound]
+'H7Three.LinePlan.thin' depends on axioms: [propext, choice, Quot.sound]
+'H7Three.actual_line_plan' depends on axioms: [propext, choice, Quot.sound]
+2026-12-14T06:21:12Z PASS H7ThreeMulti (32/136)
+2026-12-14T06:21:12Z START lean -j1 -DwarningAsError=true -o H7ThreeLow.olean H7ThreeLow.lean
+1063c033883b76a63fa542175736453309f294292d2b3a5774fd431a3133f3ba  H7ThreeLow.lean
+H7Three.retained_triangle.{u} {α : Type u} {F : Region α → Prop} {M : Region α} {x : α} (s : System F) (fm : F M)
+  (high : ∀ (n : Nat), Depth F M n → n ≤ 4) (k : core F M x)
+  (all : ∀ (E : Region α), Cover F E M → Incl (core F M) (core F E)) : TriangleAt F M
+H7Three.low_plan.{u} {α : Type u} {F : Region α → Prop} {M : Region α} {S : List α} {g : α → Region α} (s : System F)
+  (fm : F M) (high : ∀ (n : Nat), Depth F M n → n ≤ 4) (p : Selection F S) (lines : ChoiceLines F S g)
+  (none : ¬TriangleAt F M) (positive : 0 < (pick S (core F M)).length) :
+  (pick S (core F M)).length = 1 ∧
+    (CanMark F S M ∨ ¬CanMark F S M ∧ (∃ y, Special F S g M y) ∧ (Depth F M 4 ∨ (pick S M).length = 1))
+'H7Three.low_debt' depends on axioms: [propext, choice, Quot.sound]
+'H7Three.retained_pair' depends on axioms: [propext, choice, Quot.sound]
+'H7Three.retained_triangle' depends on axioms: [propext, choice, Quot.sound]
+'H7Three.low_plan' depends on axioms: [propext, choice, Quot.sound]
+2026-12-14T06:21:15Z PASS H7ThreeLow (33/136)
+2026-12-14T06:21:15Z START lean -j1 -DwarningAsError=true -o H7ThreeCapacities.olean H7ThreeCapacities.lean
+23d1fc72f1d2e0f2d57ed79e2c16ef0d4f8b6c30efb500ea2cf04e654e7c342c  H7LeafFour.lean
+'H7Leaf.double4' depends on axioms: [propext, choice, Quot.sound]
+2026-12-14T06:21:16Z PASS H7LeafFour (34/136)
+2026-12-14T06:21:16Z START lean -j1 -DwarningAsError=true -o H7LeafDefect.olean H7LeafDefect.lean
+d3df0ab38e4caf0385acf4475f605031fba5eeaaa3f0d667830e57414b8f691e  H7ThreeCapacities.lean
+H7Three.special_capacity.{u} {α : Type u} {F : Region α → Prop} {M N : Region α} {S T : List α} {g : α → Region α}
+  (s : System F) (p : Selection F S) (lines : ChoiceLines F S g) (nd : T.Nodup) (size : T.length ≤ 3)
+  (all : ∀ (x : α), x ∈ T → Special F S g M x ∧ specialDest F g M x = N) :
+  2 * T.length ≤ (gap S N M).length ∧ (T ≠ [] → T.length + 2 ≤ (gap S N M).length)
+H7Three.TriplePlan.exterior_five.{u} {α : Type u} {F : Region α → Prop} {M : Region α} {S : List α} {a b c : α}
+  {g : α → Region α} {r : Nat} (q : TriplePlan F S g M r a b c) (s : System F) (p : Selection F S)
+  (lines : ChoiceLines F S g) (few : selectedCount S a b c ≤ 1) : 5 ≤ (ext S M).length
+'H7Three.Special.two_fresh' depends on axioms: [propext, choice, Quot.sound]
+'H7Three.Special.one_fresh' depends on axioms: [propext, choice, Quot.sound]
+'H7Three.Special.at_least_five' depends on axioms: [propext, choice, Quot.sound]
+'H7Three.Special.at_least_six' depends on axioms: [propext, choice, Quot.sound]
+'H7Three.TriplePlan.exterior_five' depends on axioms: [propext, choice, Quot.sound]
+'H7Three.special_capacity' depends on axioms: [propext, choice, Quot.sound]
+2026-12-14T06:21:18Z PASS H7ThreeCapacities (35/136)
+2026-12-14T06:21:18Z START lean -j1 -DwarningAsError=true -o H7ThreeTight.olean H7ThreeTight.lean
+7815fdb941be6769b6708bb6902bd09930c6a20874fb495595495e53b9f31d18  H7ThreeTight.lean
+H7Three.tight_top.{u} {α : Type u} {L : List (Region α)} {E M : Region α} {S : List α} {x z : α} {g : α → Region α}
+  (rows : Rows L 6) (weak : Weak L) (s : System (real L)) (p : Selection (real L) S) (lines : ChoiceLines (real L) S g)
+  (u : Special (real L) S g M x) (ex : E x) (tight : (ext S M).length = 3) (small : (gap S M E).length < 3)
+  (hz : z ∈ ext S M) : dest L E z = top
+H7Three.Guard.tight_two.{u} {α : Type u} {L : List (Region α)} {M : Region α} {S : List α} {z a b c : α}
+  {g : α → Region α} (u : Guard (real L) S M a b c) (rows : Rows L 6) (weak : Weak L) (s : System (real L))
+  (p : Selection (real L) S) (lines : ChoiceLines (real L) S g) (q : TriplePlan (real L) S g M 3 a b c)
+  (two : selectedCount S a b c = 2) (tight : (ext S M).length = 3) (small : (gap S M (face (real L) M a b)).length < 3)
+  (hz : z ∈ ext S M) : dest L (face (real L) M a b) z = top
+H7Three.actual_six_plan.{u} {α : Type u} {L : List (Region α)} {M : Region α} {S : List α} {g : α → Region α}
+  (rows : Rows L 6) (weak : Weak L) (bottom : zero ∈ L) (atoms : ∀ (x : α), labels [x] ∈ L) (pc : PairCap (real L) 3)
+  (mm : M ∈ L) (dk : Depth (real L) (core (real L) M) 3) (p : Selection (real L) S) (lines : ChoiceLines (real L) S g) :
+  Depth (real L) M 6 ∧
+    3 ≤ (ext S M).length ∧
+      (∀ (z : α), z ∈ ext S M → dest L M z = top) ∧
+        ∃ a b c,
+          TriplePlan (real L) S g M 3 a b c ∧
+            (selectedCount S a b c ≤ 1 → 5 ≤ (ext S M).length) ∧
+              (2 ≤ selectedCount S a b c →
+                (c ∈ S → Guard (real L) S M a b c) ∧
+                  (a ∈ S → Guard (real L) S M b c a) ∧ (b ∈ S → Guard (real L) S M c a b))
+'H7Three.own_top' depends on axioms: [propext, choice, Quot.sound]
+'H7Three.tight_top' depends on axioms: [propext, choice, Quot.sound]
+'H7Three.pair_safe' depends on axioms: [propext, choice, Quot.sound]
+'H7Three.Best.guard' depends on axioms: [propext, choice, Quot.sound]
+'H7Three.Guard.tight_two' depends on axioms: [propext, choice, Quot.sound]
+'H7Three.actual_six_plan' depends on axioms: [propext, choice, Quot.sound]
+2026-12-14T06:21:21Z PASS H7ThreeTight (36/136)
+2026-12-14T06:21:21Z START lean -j1 -DwarningAsError=true -o H7PrivateCount.olean H7PrivateCount.lean
+bbb9e7475e22ce8d47caeee5b27e71ef01980fdc70409e173cfcdcf7f3cf9632  H7LeafDefect.lean
+'H7Leaf.forced_defect' depends on axioms: [propext, choice, Quot.sound]
+2026-12-14T06:21:23Z PASS H7LeafDefect (37/136)
+2026-12-14T06:21:23Z START lean -j1 -DwarningAsError=true -o H7LeafRanks.olean H7LeafRanks.lean
+e5240923212b7039e5e251312b4ea4ee84caf564f3fc23de0fca7d2af4f75f5c  H7PrivateCount.lean
+H7Three.private_count.{u} {α : Type u} {F : FranklGenerators.Region α → Prop} {M : FranklGenerators.Region α}
+  {S : List α} {U : List (FranklGenerators.Region α)} {r : Nat} (s : H7Core.System F) (p : H7Three.Selection F S)
+  (fm : F M) (nd : U.Nodup)
+  (all :
+    ∀ (E : FranklGenerators.Region α),
+      E ∈ U → H7Core.Cover F E M ∧ (∃ z, z ∈ S ∧ M z ∧ ¬E z) ∧ ∀ (z : α), z ∈ S → M z → ¬E z → H7Three.Private F M E z)
+  (dk : FranklGenerators.Depth F (H7Core.core F M) r) :
+  U.length + r ≤ 6 ∧
+    ((∃ x, x ∈ S ∧ H7Core.core F M x) →
+      U.length = 5 → ∀ (E : FranklGenerators.Region α), E ∈ U → (H7QTwo.gap S M E).length ≤ 2)
+'H7Three.private_steps' depends on axioms: [propext, Classical.choice, Quot.sound]
+'H7Three.private_count' depends on axioms: [propext, Classical.choice, Quot.sound]
+2026-12-14T06:21:25Z PASS H7PrivateCount (38/136)
+2026-12-14T06:21:25Z START lean -j1 -DwarningAsError=true -o H7PrivateStrict.olean H7PrivateStrict.lean
+8decc6e3c5d73867efc162302354b245bd2fcc220b61dfd2f3dedfffe438fc5a  H7LeafRanks.lean
+'H7Leaf.Defect.no_all' depends on axioms: [propext, choice, Quot.sound]
+'H7Leaf.Defect.pabdu' depends on axioms: [propext, choice, Quot.sound]
+'H7Leaf.Defect.atij' depends on axioms: [propext, choice, Quot.sound]
+'H7Leaf.Defect.bdu' depends on axioms: [propext, choice, Quot.sound]
+2026-12-14T06:21:26Z PASS H7LeafRanks (39/136)
+2026-12-14T06:21:26Z START lean -j1 -DwarningAsError=true -o H7LeafSixMap.olean H7LeafSixMap.lean
+baa10fa0c7bbb0f1f5adfbe695e8ac5ae3837c793c9423a837647ec8ae038614  H7PrivateStrict.lean
+H7Three.pure_strict.{u} {α : Type u} {F : FranklGenerators.Region α → Prop} {M : FranklGenerators.Region α} {S : List α}
+  {x : α} (s : H7Core.System F) (fm : F M) (all : ∀ (x : α), x ∈ S) (k : H7Core.core F M x)
+  (prior : ∀ (E : FranklGenerators.Region α), F E → FranklGenerators.Proper E M → ∀ (z : α), ¬H7Core.core F E z) :
+  ∃ z,
+    z ∈ S ∧
+      ∃ y, y ∈ S ∧ z ≠ y ∧ ∃ E B H D, H7Three.Recovery F M E H ∧ H7Three.Recovery F M B D ∧ M z ∧ ¬E z ∧ M y ∧ ¬B y
+'H7Three.pure_strict_distinct' depends on axioms: [propext, Classical.choice, Quot.sound]
+'H7Three.pure_strict' depends on axioms: [propext, Classical.choice, Quot.sound]
+2026-12-14T06:21:27Z PASS H7PrivateStrict (40/136)
+2026-12-14T06:21:27Z START lean -j1 -DwarningAsError=true -o H7SixGeometry.olean H7SixGeometry.lean
+b4179c0bc270cfacb54a274f6f151c678559c695547499cec105f60302d524e9  H7SixGeometry.lean
+'H7SixCore.frame_exists' depends on axioms: [propext, Classical.choice, Quot.sound]
+'H7SixCore.Frame.rank' depends on axioms: [propext, Classical.choice, Quot.sound]
+'H7SixCore.Frame.width' depends on axioms: [propext, Classical.choice, Quot.sound]
+'H7SixCore.Frame.overlap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'H7SixCore.Frame.full' depends on axioms: [propext, Classical.choice, Quot.sound]
+2026-12-14T06:21:32Z PASS H7SixGeometry (41/136)
+2026-12-14T06:21:32Z START lean -j1 -DwarningAsError=true -o H7SixLayer.olean H7SixLayer.lean
+e591235729ce114c4ab62fab69da3198e18bd0631da9435a107a65464523a197  H7SixLayer.lean
+'H7SixCore.Exact.shape' depends on axioms: [propext, Classical.choice, Quot.sound]
+'H7SixCore.Exact.single' depends on axioms: [propext, Classical.choice, Quot.sound]
+'H7SixCore.Exact.double' depends on axioms: [propext, Classical.choice, Quot.sound]
+'H7SixCore.Exact.basics' depends on axioms: [propext, Classical.choice, Quot.sound]
+2026-12-14T06:21:35Z PASS H7SixLayer (42/136)
+2026-12-14T06:21:35Z START lean -j1 -DwarningAsError=true -o H7SixBlocks.olean H7SixBlocks.lean
+9d86433fc0b0640842ebf4845c171d30ee1b9aba055fcb7400cc3fb994df12af  H7SixBlocks.lean
+'H7SixCore.incidence_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'H7SixCore.census' depends on axioms: [propext, Classical.choice, Quot.sound]
+'H7SixCore.group_cap' depends on axioms: [propext, Classical.choice, Quot.sound]
+2026-12-14T06:21:41Z PASS H7SixBlocks (43/136)
+2026-12-14T06:21:41Z START lean -j1 -DwarningAsError=true -o H7SixWings.olean H7SixWings.lean
+618e7554f723190bbbeeffc48ef23e6ae90c759f3261fa87c7cfaa13931a8501  H7SixWings.lean
+'H7SixCore.Shape.lane' depends on axioms: [propext, Classical.choice, Quot.sound]
+'H7SixCore.Shape.port' depends on axioms: [propext, Classical.choice, Quot.sound]
+'H7SixCore.Shape.cancel' depends on axioms: [propext, Classical.choice, Quot.sound]
+'H7SixCore.Shape.pure_meet' depends on axioms: [propext, Classical.choice, Quot.sound]
+2026-12-14T06:21:45Z PASS H7SixWings (44/136)
+2026-12-14T06:21:45Z START lean -j1 -DwarningAsError=true -o H7SixPrices.olean H7SixPrices.lean
+65e79c1c100aa290cb3da77cc6940234c86e18d531b907a8ee1470754b265c34  H7LeafSixMap.lean
+'H7Leaf.tag6_59' depends on axioms: [propext, choice, Quot.sound]
+2026-12-14T06:21:48Z PASS H7LeafSixMap (45/136)
+2026-12-14T06:21:48Z START lean -j1 -DwarningAsError=true -o H7LeafSixRanks.olean H7LeafSixRanks.lean
+2ca126b9644534762ed01ded670faf0b587c5152f864df654bf2eca27447d0ae  H7SixPrices.lean
+'H7SixCore.prices' depends on axioms: [propext, Classical.choice, Quot.sound]
+'H7SixCore.zero_score' depends on axioms: [propext, Classical.choice, Quot.sound]
+'H7SixCore.high_score' depends on axioms: [propext, Classical.choice, Quot.sound]
+2026-12-14T06:21:53Z PASS H7SixPrices (46/136)
+2026-12-14T06:21:53Z START lean -j1 -DwarningAsError=true -o H7SixDouble.olean H7SixDouble.lean
+5e43f5fe27b3fda7d50572fcede6de32e2c1e8a3c96f4fa82d2aaf438b8c782b  H7SixDouble.lean
+'H7SixCore.double_score' depends on axioms: [propext, Classical.choice, Quot.sound]
+2026-12-14T06:21:56Z PASS H7SixDouble (47/136)
+2026-12-14T06:21:56Z START lean -j1 -DwarningAsError=true -o H7SixSingle.olean H7SixSingle.lean
+cad6dcafe3d5957300c0e5aab4aa25472c6c12987dfce173f25fc43227311f41  H7SixSingle.lean
+'H7SixCore.single_score' depends on axioms: [propext, Classical.choice, Quot.sound]
+2026-12-14T06:22:03Z PASS H7SixSingle (48/136)
+2026-12-14T06:22:03Z START lean -j1 -DwarningAsError=true -o H7SixFinal.olean H7SixFinal.lean
+1b64f09c80be261cacc77894dd81d50a12824d719fba1a3453d25db41cec6d7a  H7SixFinal.lean
+H7SixCore.core_five.{u} {α : Type u} {L : List (FranklGenerators.Region α)} {M : FranklGenerators.Region α} {S : List α}
+  (rows : H7Saturation.Rows L 6) (weak : H7Saturation.Weak L) (bottom : H7RankCap.zero ∈ L)
+  (atoms : ∀ (x : α), FranklGenerators.labels [x] ∈ L) (pc : H7Exchange.PairCap (H7Saturation.real L) 3) (mm : M ∈ L)
+  (dk : FranklGenerators.Depth (H7Saturation.real L) (H7Core.core (H7Saturation.real L) M) 3)
+  (p : H7Three.Selection (H7Saturation.real L) S) : (H7QTwo.pick S (H7Core.core (H7Saturation.real L) M)).length ≤ 5
+'H7SixCore.core_five' depends on axioms: [propext, Classical.choice, Quot.sound]
+2026-12-14T06:22:06Z PASS H7SixFinal (49/136)
+2026-12-14T06:22:06Z START lean -j1 -DwarningAsError=true -o H7ThreeAlternates.olean H7ThreeAlternates.lean
+7f915a302c0eaaf9b0c26adbf56b4f2c6572caea02da9bced9b5dbca8c95a24e  H7ThreeAlternates.lean
+H7Three.LinePlan.offerPair.{u} {α : Type u} {F : Region α → Prop} {E M : Region α} {S T : List α} {x a b c : α}
+  {g : α → Region α} {marks sends : List α} (q : LinePlan F S g E a b c marks sends) (s : System F) (p : Selection F S)
+  (lines : ChoiceLines F S g) (cv : Cover F E M) (keep : Incl (core F M) (core F E)) (no : ¬FreeRow F M E)
+  (sub : T ⊆ sends) (hx : x ∈ T) (land : specialDest F g E x = M) : ∃ B W, OfferPair F S g M E B T x W
+'H7Three.Reserve.units' depends on axioms: [propext, choice, Quot.sound]
+'H7Three.Reserve.unique' does not depend on any axioms
+'H7Three.TriplePlan.cut' depends on axioms: [propext, choice, Quot.sound]
+'H7Three.LinePlan.other' depends on axioms: [propext, choice, Quot.sound]
+'H7Three.LinePlan.offerPair' depends on axioms: [propext, choice, Quot.sound]
+'H7Three.OfferPair.cross' depends on axioms: [propext, choice, Quot.sound]
+2026-12-14T06:22:09Z PASS H7ThreeAlternates (50/136)
+2026-12-14T06:22:09Z START lean -j1 -DwarningAsError=true -o H7ThreeCrossing.olean H7ThreeCrossing.lean
+d3f9d5b44bb3fa9fcbe1d216470e6661058897b960c9b7976623fc64a58b171b  H7ThreeCrossing.lean
+H7Three.OfferPair.six.{u} {α : Type u} {F : Region α → Prop} {A B D E M : Region α} {S T : List α} {x y z : α}
+  {g : α → Region α} {U V W : List α} (u : OfferPair F S g M E A T x U) (v : OfferPair F S g M E B T y V)
+  (w' : OfferPair F S g M E D T z W) (s : System F) (p : Selection F S) (lines : ChoiceLines F S g) (hx : x ∈ T)
+  (hy : y ∈ T) (hz : z ∈ T) (xy : x ≠ y) (xz : x ≠ z) (yz : y ≠ z) : 6 ≤ (pick S (Shared F M E)).length
+'H7Three.OfferPair.four' depends on axioms: [propext, choice, Quot.sound]
+'H7Three.OfferPair.six_overlap' depends on axioms: [propext, choice, Quot.sound]
+'H7Three.OfferPair.six' depends on axioms: [propext, choice, Quot.sound]
+2026-12-14T06:22:11Z PASS H7ThreeCrossing (51/136)
+2026-12-14T06:22:11Z START lean -j1 -DwarningAsError=true -o H7ThreeReserve.olean H7ThreeReserve.lean
+0d87d1ffc33be23553f1970ebe4361cf9fc80017f4e67db3f66e221c67734cee  H7LeafSixRanks.lean
+'H7Leaf.upper6' depends on axioms: [propext, choice, Quot.sound]
+'H7Leaf.sixRanks' depends on axioms: [propext, choice, Quot.sound]
+2026-12-14T06:22:14Z PASS H7LeafSixRanks (52/136)
+2026-12-14T06:22:14Z START lean -j1 -DwarningAsError=true -o H7LeafSixZero.olean H7LeafSixZero.lean
+7d8aef6a541fc00c62d3f4b890aba0a05db834b6e91857352eeae9e6b493ac8f  H7ThreeReserve.lean
+H7Three.LinePlan.retained_supply.{u} {α : Type u} {F : Region α → Prop} {E M : Region α} {S T : List α} {a b c : α}
+  {g : α → Region α} {marks sends : List α} (q : LinePlan F S g E a b c marks sends) (s : System F) (p : Selection F S)
+  (lines : ChoiceLines F S g) (cv : Cover F E M) (keep : Incl (core F M) (core F E)) (nd : T.Nodup) (sub : T ⊆ sends)
+  (land : ∀ (x : α), x ∈ T → specialDest F g E x = M) :
+  2 * T.length ≤ (pick S (Shared F M E)).length ∨
+    2 * T.length ≤ (gap S M E).length ∧
+      ∃ H, Reserve F M E H ∧ ∀ (z : α), z ∈ gap S M E → NoncoverUnit F M H z ∧ ∀ (B : Region α), ¬Recovery F M B H
+H7Three.Block.supply.{u} {α : Type u} {F : Region α → Prop} {E M : Region α} {S T : List α} {g : α → Region α}
+  (q : Block F S g M E T) (s : System F) (p : Selection F S) (lines : ChoiceLines F S g) (cv : Cover F E M) :
+  2 * T.length ≤ (pick S (Shared F M E)).length ∨ Backed F M E ∧ 2 * T.length ≤ (gap S M E).length
+'H7Three.Stash.unique' depends on axioms: [propext, Quot.sound]
+'H7Three.Stash.units' depends on axioms: [propext, choice, Quot.sound]
+'H7Three.LinePlan.retained_supply' depends on axioms: [propext, choice, Quot.sound]
+'H7Three.Block.supply' depends on axioms: [propext, choice, Quot.sound]
+2026-12-14T06:22:14Z PASS H7ThreeReserve (53/136)
+2026-12-14T06:22:14Z START lean -j1 -DwarningAsError=true -o H7ThreeBank.olean H7ThreeBank.lean
+22ac5780ca6b7be8665a81ee0109c53d1c43628e0461e33a7a2771b902edce80  H7LeafSixZero.lean
+'H7Leaf.zero6' depends on axioms: [propext, choice, Quot.sound]
+2026-12-14T06:22:17Z PASS H7LeafSixZero (54/136)
+2026-12-14T06:22:17Z START lean -j1 -DwarningAsError=true -o H7LeafSixSingle.olean H7LeafSixSingle.lean
+cf6635a4f04af8bf9f2936b93cdac54b7c08c71b1e7c6d31de44dab2f9d8a2a8  H7ThreeBank.lean
+H7Three.share_bound.{u} {α : Type u} (z : α) (L : List (Region α)) (M : Region α) :
+  (mass L fun E => shareCell (real L) M E z) ≤ if M z then 2 * extra L M z else 0
+H7Three.noncover_bound.{u} {α : Type u} {L : List (Region α)} {M : Region α} {S marks : List α}
+  {rate : Region α → α → Int} (s : System (real L)) (nd : L.Nodup) (d : Rates rate) (ok : Marked (real L) S M marks)
+  (z : α) :
+  ((if z ∈ marks then 2 else 0) +
+      mass L fun H => directCell (real L) marks rate M H z + mass L fun E => backCell (real L) marks rate M E H z) ≤
+    if M z then 2 * free L M z else 0
+'H7Three.one_slot' depends on axioms: [propext, choice, Quot.sound]
+'H7Three.share_bound' depends on axioms: [propext, choice, Quot.sound]
+'H7Three.one_noncover' depends on axioms: [propext, choice, Quot.sound]
+'H7Three.noncover_bound' depends on axioms: [propext, choice, Quot.sound]
+2026-12-14T06:22:18Z PASS H7ThreeBank (55/136)
+2026-12-14T06:22:18Z START lean -j1 -DwarningAsError=true -o H7ThreeWallet.olean H7ThreeWallet.lean
+f0a68a5ef37e7cf867f034e4d42d0489075b4f5e0faa358ec3005c89d4b6c446  H7ThreeWallet.lean
+H7Three.wallet_bound.{u} {α : Type u} {L : List (Region α)} {M : Region α} {S marks : List α}
+  {rate : Region α → α → Int} (s : System (real L)) (nd : L.Nodup) (d : Rates rate) (ok : Marked (real L) S M marks)
+  (p : Selection (real L) S) :
+  2 * ↑marks.length + mass L (wallet L S marks rate M) ≤ 2 * (residual L S M + ↑(pick S (core (real L) M)).length)
+'H7Three.balance_bound' depends on axioms: [propext, choice, Quot.sound]
+'H7Three.Marked.mass' depends on axioms: [propext, choice, Quot.sound]
+'H7Three.wallet_bound' depends on axioms: [propext, choice, Quot.sound]
+'H7Three.balance_back' depends on axioms: [propext, choice, Quot.sound]
+'H7Three.balance_direct' depends on axioms: [propext, choice, Quot.sound]
+'H7Three.wallet_shared' depends on axioms: [propext, choice, Quot.sound]
+2026-12-14T06:22:20Z PASS H7ThreeWallet (56/136)
+2026-12-14T06:22:20Z START lean -j1 -DwarningAsError=true -o H7ThreePricing.olean H7ThreePricing.lean
+0b454c3a459c835cb3848797165f9e602081395f483e58fa0d9896918ecaf582  H7LeafSixSingle.lean
+'H7Leaf.single6' depends on axioms: [propext, choice, Quot.sound]
+2026-12-14T06:22:21Z PASS H7LeafSixSingle (57/136)
+2026-12-14T06:22:21Z START lean -j1 -DwarningAsError=true -o H7LeafSix.olean H7LeafSix.lean
+b87a9f441a5f00347ec0650e559b0398c6b310d449acf37c60bd4755c2e4f199  H7ThreePricing.lean
+H7Three.Control.double.{u} {α : Type u} {L : List (Region α)} {E M : Region α} {S marks : List α}
+  {rate : Region α → α → Int} (m : Control (real L) S M marks) (d : Rates rate) (cv : Cover (real L) E M)
+  (large : 2 ≤ (gap marks M E).length) : 2 ≤ wallet L S marks rate M E
+H7Three.Stash.half.{u} {α : Type u} {L : List (Region α)} {E M H : Region α} {S : List α} {z : α} {g : α → Region α}
+  {marks : List α} (v : Stash (real L) M E H) (s : System (real L)) (nd : L.Nodup) (lines : ChoiceLines (real L) S g)
+  (m : Control (real L) S M marks) (small : (gap marks M E).length < 2) (mz : M z) (nz : ¬E z) (nm : ¬z ∈ marks) :
+  1 ≤ balance L marks (price (real L) S g marks) M E z
+'H7Three.LinePlan.control' depends on axioms: [propext, choice, Quot.sound]
+'H7Three.Control.double' depends on axioms: [propext, choice, Quot.sound]
+'H7Three.Stash.not_heavy' depends on axioms: [propext, choice, Quot.sound]
+'H7Three.Stash.half' depends on axioms: [propext, choice, Quot.sound]
+'H7Three.Stash.whole' depends on axioms: [propext, choice, Quot.sound]
+2026-12-14T06:22:23Z PASS H7ThreePricing (58/136)
+2026-12-14T06:22:23Z START lean -j1 -DwarningAsError=true -o H7ThreePaid.olean H7ThreePaid.lean
+845efc3d2c92d2b19234cbefd30c5bfe2cbfe12d67805aeb52c0e4fc03ff2eaa  H7ThreePaid.lean
+H7Three.Block.paid.{u} {α : Type u} {L : List (Region α)} {E M : Region α} {S T : List α} {g : α → Region α}
+  {marks : List α} (q : Block (real L) S g M E T) (s : System (real L)) (nd : L.Nodup) (p : Selection (real L) S)
+  (lines : ChoiceLines (real L) S g) (m : Control (real L) S M marks) (few : marks = [] ∨ T.length ≤ 1)
+  (direct : T ≠ [] → ¬Cover (real L) E M → T.length ≤ 1 ∧ LowUnmarked (real L) S E) :
+  2 * ↑T.length ≤ bank L S g marks M E
+H7Three.bank_bound.{u} {α : Type u} {L : List (Region α)} {M : Region α} {S : List α} {g : α → Region α}
+  {marks : List α} (s : System (real L)) (nd : L.Nodup) (m : Control (real L) S M marks) (p : Selection (real L) S) :
+  2 * ↑marks.length + mass L (bank L S g marks M) ≤ 2 * (residual L S M + ↑(pick S (core (real L) M)).length)
+'H7Three.bank_bound' depends on axioms: [propext, choice, Quot.sound]
+'H7Three.Special.direct' depends on axioms: [propext, choice, Quot.sound]
+'H7Three.Stash.bank_protected' depends on axioms: [propext, choice, Quot.sound]
+'H7Three.Block.at_cover' depends on axioms: [propext, choice, Quot.sound]
+'H7Three.Block.paid' depends on axioms: [propext, choice, Quot.sound]
+2026-12-14T06:22:28Z PASS H7ThreePaid (59/136)
+2026-12-14T06:22:28Z START lean -j1 -DwarningAsError=true -o H7ThreeBook.olean H7ThreeBook.lean
+a79596e53b0994a16b8456c1b322a72b36317da92b442ddb62e4aeb55e19f11d  H7LeafSix.lean
+'H7Leaf.no_forced_three' depends on axioms: [propext, choice, Quot.sound]
+'H7Leaf.forced_four' depends on axioms: [propext, choice, Quot.sound]
+2026-12-14T06:22:29Z PASS H7LeafSix (60/136)
+2026-12-14T06:22:29Z START lean -j1 -DwarningAsError=true -o H7LeafStrip.olean H7LeafStrip.lean
+12497595bff1eca94c7d1172ed3451e1f3e728e9ba21015c0b0c74e0ccdfd9f3  H7LeafStrip.lean
+'H7Leaf.stripTriple' depends on axioms: [propext, choice, Quot.sound]
+'H7Leaf.singleEdge' depends on axioms: [propext, choice, Quot.sound]
+'H7Leaf.quad_exists' depends on axioms: [propext, choice, Quot.sound]
+2026-12-14T06:22:32Z PASS H7LeafStrip (61/136)
+2026-12-14T06:22:32Z START lean -j1 -DwarningAsError=true -o H7LeafQuadMap.olean H7LeafQuadMap.lean
+49b931dd9e85b6eadf2d7ca700efe5dc88af8614dff93f8fd2f2dd06e364b0af  H7ThreeBook.lean
+H7Three.book_exists.{u} {α : Type u} {F : Region α → Prop} {S : List α} {g : α → Region α} (s : System F)
+  (p : Selection F S) (lines : ChoiceLines F S g) (no : ∀ (M : Region α), F M → ¬TriangleAt F M) : ∃ f, Book F S g f
+H7Three.Book.paid.{u} {α : Type u} {L : List (Region α)} {E M : Region α} {S : List α} {g : α → Region α}
+  {f : Region α → Sheet α} (q : Book (real L) S g f) (s : System (real L)) (nd : L.Nodup) (p : Selection (real L) S)
+  (lines : ChoiceLines (real L) S g) (fm : real L M) (fe : real L E) :
+  2 * ↑(posted (real L) g E M (f E)).length ≤ bank L S g (f M).marks M E
+'H7Three.sheet_exists' depends on axioms: [propext, choice, Quot.sound]
+'H7Three.book_exists' depends on axioms: [propext, choice, Quot.sound]
+'H7Three.Correct.post_block' depends on axioms: [propext, choice, Quot.sound]
+'H7Three.Book.paid' depends on axioms: [propext, choice, Quot.sound]
+2026-12-14T06:22:32Z PASS H7ThreeBook (62/136)
+2026-12-14T06:22:32Z START lean -j1 -DwarningAsError=true -o H7PrivateBase.olean H7PrivateBase.lean
+81f27d36f39ff6248e0af666fd3e0a027e4596478214ca9591143e6bf7eba799  H7PrivateBase.lean
+H7Three.pure_low_strict.{u} {α : Type u} {L : List (FranklGenerators.Region α)} {M : FranklGenerators.Region α}
+  {S : List α} {x : α} (s : H7Core.System (H7Saturation.real L)) (fm : H7Saturation.real L M)
+  (p : H7Three.Selection (H7Saturation.real L) S) (all : ∀ (x : α), x ∈ S) (_nd : L.Nodup)
+  (k : H7Core.core (H7Saturation.real L) M x)
+  (prior :
+    ∀ (E : FranklGenerators.Region α),
+      H7Saturation.real L E → FranklGenerators.Proper E M → ∀ (z : α), ¬H7Core.core (H7Saturation.real L) E z)
+  (hi : ∀ (n : Nat), FranklGenerators.Depth (H7Saturation.real L) M n → n ≤ 4) : 0 < H7Three.residual L S M
+H7Three.pure_no_base.{u} {α : Type u} {L : List (FranklGenerators.Region α)} {S : List α}
+  {g : α → FranklGenerators.Region α} {f : FranklGenerators.Region α → H7Three.Sheet α}
+  (s : H7Core.System (H7Saturation.real L)) (p : H7Three.Selection (H7Saturation.real L) S) (all : ∀ (x : α), x ∈ S)
+  (nd : L.Nodup) (q : H7Three.Book (H7Saturation.real L) S g f)
+  (lo :
+    ∀ (M : FranklGenerators.Region α),
+      M ∈ L → (∀ (n : Nat), FranklGenerators.Depth (H7Saturation.real L) M n → n ≤ 4) → H7Three.residual L S M ≤ 0)
+  (E : FranklGenerators.Region α) : E ∈ L → (f E).base = 0
+'H7Three.pure_low_strict' depends on axioms: [propext, Classical.choice, Quot.sound]
+'H7Three.pure_no_base' depends on axioms: [propext, Classical.choice, Quot.sound]
+2026-12-14T06:22:34Z PASS H7PrivateBase (63/136)
+2026-12-14T06:22:34Z START lean -j1 -DwarningAsError=true -o H7PrivateLine.olean H7PrivateLine.lean
+be78e364fbe911d9741da8efb5431e0a860a5cfb59ab775a321ac7d69b99ae5a  H7PrivateLine.lean
+H7Three.line_strict.{u} {α : Type u} {L : List (FranklGenerators.Region α)} {M : FranklGenerators.Region α} {S : List α}
+  (s : H7Core.System (H7Saturation.real L)) (p : H7Three.Selection (H7Saturation.real L) S)
+  (ℓ : H7QTwo.Line (H7Saturation.real L) M) (sat : (H7QTwo.pick S M).length = 3) : 0 < H7Three.residual L S M
+H7Three.line_thin.{u} {α : Type u} {F : FranklGenerators.Region α → Prop} {S : List α} (p : H7Three.Selection F S)
+  (thin : ∀ (D : FranklGenerators.Region α), H7QTwo.Line F D → (H7QTwo.pick S D).length ≤ 2) (x : α) : x ∈ S
+'H7Three.line_strict' depends on axioms: [propext, Classical.choice, Quot.sound]
+'H7Three.line_thin' depends on axioms: [propext, Classical.choice, Quot.sound]
+2026-12-14T06:22:37Z PASS H7PrivateLine (64/136)
+2026-12-14T06:22:37Z START lean -j1 -DwarningAsError=true -o H7ThreeRoutes.olean H7ThreeRoutes.lean
+f99147bf8a4d3379ebb15520fe6dd4da82c8059772631cb550573ed58431729f  H7ThreeRoutes.lean
+H7Three.route_special.{u} {α : Type u} {L : List (Region α)} {E : Region α} {S : List α} {g : α → Region α}
+  {u : Sheet α} (rows : Rows L 6) (s : System (real L)) (lines : ChoiceLines (real L) S g)
+  (q : Correct (real L) S g E u) : ↑u.sends.length = mass (top :: L) fun M => ↑(posted (real L) g E M u).length
+H7Three.route_actual.{u} {α : Type u} {L : List (Region α)} {E : Region α} {S : List α} (rows : Rows L 6)
+  (none : tickets L S E top = []) : ↑(ext S E).length = mass L fun M => ↑(tickets L S E M).length
+'H7Three.Correct.afford' depends on axioms: [propext, choice, Quot.sound]
+'H7Three.route_count' depends on axioms: [propext, choice, Quot.sound]
+'H7Three.route_special' depends on axioms: [propext, choice, Quot.sound]
+'H7Three.route_actual' depends on axioms: [propext, choice, Quot.sound]
+'H7Three.ext_partition' depends on axioms: [propext, choice, Quot.sound]
+'H7Three.incoming_eq' depends on axioms: [propext, choice, Quot.sound]
+2026-12-14T06:22:39Z PASS H7ThreeRoutes (65/136)
+2026-12-14T06:22:39Z START lean -j1 -DwarningAsError=true -o H7ThreeShares.olean H7ThreeShares.lean
+9f7a114575a1e3955f02a830ab6dd063b667fb263fa2100fd580b841965c56d8  H7ThreeShares.lean
+H7Three.base_total.{u} {α : Type u} {L : List (Region α)} {E : Region α} {S : List α} {g : α → Region α} {u : Sheet α}
+  (rows : Rows L 6) (weak : Weak L) (s : System (real L)) (p : Selection (real L) S) (fe : real L E)
+  (q : Correct (real L) S g E u) : 12 * ↑u.base ≤ atTop L S u E + mass L (share L S u E)
+H7Three.base_cover.{u} {α : Type u} {L : List (Region α)} {E M : Region α} {S : List α} {g : α → Region α} {u : Sheet α}
+  (q : Correct (real L) S g E u) (s : System (real L)) (fm : real L M) (pos : share L S u E M ≠ 0) :
+  Depth (real L) M 6 ∧ Cover (real L) E M ∧ u.sends = [] ∧ ¬Depth (real L) (core (real L) E) 2 ∧ 0 < (gap S M E).length
+'H7Three.share_low' depends on axioms: [propext, choice, Quot.sound]
+'H7Three.base_cover' depends on axioms: [propext, choice, Quot.sound]
+'H7Three.base_arith' depends on axioms: [propext, choice, Quot.sound]
+'H7Three.share_total' depends on axioms: [propext, choice, Quot.sound]
+'H7Three.base_total' depends on axioms: [propext, choice, Quot.sound]
+2026-12-14T06:22:45Z PASS H7ThreeShares (66/136)
+2026-12-14T06:22:45Z START lean -j1 -DwarningAsError=true -o H7ThreeSurplus.olean H7ThreeSurplus.lean
+7ba11b222bcd46a963d0c36b38d78f884bc8affa70d62304436a53d6d7452de0  H7LeafQuadMap.lean
+'H7Leaf.tagQ_63' depends on axioms: [propext, choice, Quot.sound]
+2026-12-14T06:22:46Z PASS H7LeafQuadMap (67/136)
+2026-12-14T06:22:46Z START lean -j1 -DwarningAsError=true -o H7LeafQuadRanks.olean H7LeafQuadRanks.lean
+11207f2d64e4e0497ec3b99712323258a46548d5ae928d597fd9fbb5b2d17242  H7ThreeSurplus.lean
+H7Three.Book.total.{u} {α : Type u} {L : List (Region α)} {S : List α} {g : α → Region α} {f : Region α → Sheet α}
+  (q : Book (real L) S g f) (rows : Rows L 6) (weak : Weak L) (s : System (real L)) (p : Selection (real L) S)
+  (lines : ChoiceLines (real L) S g) : mass L (surplus L S g f) ≤ 0
+H7Three.Book.high_bound.{u} {α : Type u} {L : List (Region α)} {M : Region α} {S : List α} {g : α → Region α}
+  {f : Region α → Sheet α} (q : Book (real L) S g f) (rows : Rows L 6) (s : System (real L)) (p : Selection (real L) S)
+  (d : Depth (real L) M 6) :
+  12 * ↑(ext S M).length - 12 * ↑(pick S (core (real L) M)).length + mass L (spare L S g f M) ≤ surplus L S g f M
+'H7Three.Book.outgoing' depends on axioms: [propext, choice, Quot.sound]
+'H7Three.Book.total' depends on axioms: [propext, choice, Quot.sound]
+'H7Three.Book.top_bound' depends on axioms: [propext, choice, Quot.sound]
+'H7Three.Book.top_six' depends on axioms: [propext, choice, Quot.sound]
+'H7Three.Book.low_bound' depends on axioms: [propext, choice, Quot.sound]
+'H7Three.Book.high_bound' depends on axioms: [propext, choice, Quot.sound]
+'H7Three.Book.equality' depends on axioms: [propext, choice, Quot.sound]
+2026-12-14T06:22:50Z PASS H7ThreeSurplus (68/136)
+2026-12-14T06:22:50Z START lean -j1 -DwarningAsError=true -o H7ThreeNegative.olean H7ThreeNegative.lean
+b80ed3791067db4bae228cd51635892489193fbb08e2713d8d43c63a21b54738  H7ThreeNegative.lean
+H7Three.Book.small_high.{u} {α : Type u} {L : List (Region α)} {M : Region α} {S : List α} {g : α → Region α}
+  {f : Region α → Sheet α} (q : Book (real L) S g f) (rows : Rows L 6) (weak : Weak L) (s : System (real L))
+  (p : Selection (real L) S) (lines : ChoiceLines (real L) S g) (dm : Depth (real L) M 6)
+  (small : ¬Depth (real L) (core (real L) M) 2) : 0 ≤ surplus L S g f M
+'H7Three.Book.negative' depends on axioms: [propext, choice, Quot.sound]
+'H7Three.Book.private_bound' depends on axioms: [propext, choice, Quot.sound]
+'H7Three.Book.small_high' depends on axioms: [propext, choice, Quot.sound]
+'H7Three.Book.line_high' depends on axioms: [propext, choice, Quot.sound]
+2026-12-14T06:22:54Z PASS H7ThreeNegative (69/136)
+2026-12-14T06:22:54Z START lean -j1 -DwarningAsError=true -o H7ThreeBonus.olean H7ThreeBonus.lean
+3c772a14e85708f896e996899d9d3ba49cf4514fd208270bb047b1a1e87e8fc5  H7ThreeBonus.lean
+H7Three.TriplePlan.sum_gain.{u} {α : Type u} {L : List (Region α)} {M : Region α} {S : List α} {a b c : α}
+  {g : α → Region α} {f : Region α → Sheet α} (t : TriplePlan (real L) S g M 3 a b c) (q : Book (real L) S g f)
+  (rows : Rows L 6) (weak : Weak L) (s : System (real L)) (p : Selection (real L) S) (lines : ChoiceLines (real L) S g)
+  (d : GapRow (real L) M 3) (many : 2 ≤ selectedCount S a b c) :
+  ↑(selectedCount S a b c) * bonus (ext S M).length (selectedCount S a b c) ≤ mass L (spare L S g f M)
+'H7Three.three_subtotal' depends on axioms: [propext, choice, Quot.sound]
+'H7Three.Guard.no_share' depends on axioms: [propext, choice, Quot.sound]
+'H7Three.Guard.gain' depends on axioms: [propext, choice, Quot.sound]
+'H7Three.TriplePlan.gain' depends on axioms: [propext, choice, Quot.sound]
+'H7Three.TriplePlan.sum_gain' depends on axioms: [propext, choice, Quot.sound]
+2026-12-14T06:22:58Z PASS H7ThreeBonus (70/136)
+2026-12-14T06:22:58Z START lean -j1 -DwarningAsError=true -o H7ThreeZero.olean H7ThreeZero.lean
+ce356947511dd817555302bfcaa201f0f863323552abc5ceea73d8a80232b160  H7ThreeZero.lean
+H7Three.Book.zeros.{u} {α : Type u} {L : List (Region α)} {S : List α} {g : α → Region α} {f : Region α → Sheet α}
+  (q : Book (real L) S g f) (rows : Rows L 6) (weak : Weak L) (s : System (real L)) (p : Selection (real L) S)
+  (lines : ChoiceLines (real L) S g) (five : Five L S) (M : Region α) : M ∈ L → surplus L S g f M = 0
+'H7Three.bonus_arith' depends on axioms: [propext, choice, Quot.sound]
+'H7Three.Book.three_high' depends on axioms: [propext, choice, Quot.sound]
+'H7Three.Book.nonnegative' depends on axioms: [propext, choice, Quot.sound]
+'H7Three.Book.zeros' depends on axioms: [propext, choice, Quot.sound]
+2026-12-14T06:23:00Z PASS H7ThreeZero (71/136)
+2026-12-14T06:23:00Z START lean -j1 -DwarningAsError=true -o H7ThreePure.olean H7ThreePure.lean
+3f93649c5dee935b450be24ebdf14f18d07e510ce40311551d51e116d7d86b3a  H7ThreePure.lean
+H7Three.Book.no_high.{u} {α : Type u} {L : List (Region α)} {M : Region α} {S : List α} {g : α → Region α}
+  {f : Region α → Sheet α} (q : Book (real L) S g f) (rows : Rows L 6) (weak : Weak L) (s : System (real L))
+  (p : Selection (real L) S) (lines : ChoiceLines (real L) S g) (five : Five L S) (zeroes : Balanced L S g f) :
+  ¬Depth (real L) M 6
+'H7Three.Book.clear' depends on axioms: [propext, choice, Quot.sound]
+'H7Three.Book.thin' depends on axioms: [propext, choice, Quot.sound]
+'H7Three.Book.quiet' depends on axioms: [propext, choice, Quot.sound]
+'H7Three.Book.no_high' depends on axioms: [propext, choice, Quot.sound]
+2026-12-14T06:23:02Z PASS H7ThreePure (72/136)
+2026-12-14T06:23:02Z START lean -j1 -DwarningAsError=true -o H7ThreeIsolated.olean H7ThreeIsolated.lean
+0f39fb500820d13c56830c4838a93d8bd0031ed27ed6a2cf62274e5db9b8737f  H7ThreeIsolated.lean
+H7Three.no_isolated.{u} {α : Type u} {L : List (Region α)} (rows : Rows L 6) (weak : Weak L) (bottom : zero ∈ L)
+  (atoms : ∀ (x : α), labels [x] ∈ L) (pc : PairCap (real L) 3)
+  (noTriangle : ∀ (M : Region α), M ∈ L → ¬TriangleAt (real L) M)
+  (coreFive :
+    ∀ (M : Region α),
+      M ∈ L →
+        Depth (real L) (core (real L) M) 3 →
+          ∀ (S : List α), Selection (real L) S → (pick S (core (real L) M)).length ≤ 5) :
+  False
+'H7Three.Book.raise' depends on axioms: [propext, choice, Quot.sound]
+'H7Three.Book.impossible' depends on axioms: [propext, choice, Quot.sound]
+'H7Three.no_isolated' depends on axioms: [propext, choice, Quot.sound]
+2026-12-14T06:23:04Z PASS H7ThreeIsolated (73/136)
+2026-12-14T06:23:04Z START lean -j1 -DwarningAsError=true -o H7TraceGeometry.olean H7TraceGeometry.lean
+dd459029ff888c6d56813333f37c0023308ed7d5d97fb5996ab6039188d9bc2a  H7TraceGeometry.lean
+'H7Trace.bridge_all' depends on axioms: [propext]
+2026-12-14T06:23:07Z PASS H7TraceGeometry (74/136)
+2026-12-14T06:23:07Z START lean -j1 -DwarningAsError=true -o H7TraceLocal.olean H7TraceLocal.lean
+8791859daddff4ccec292831ece1364f4133f6cdc54a11ae1c6cebb158aa7a01  H7LeafQuadRanks.lean
+'H7Leaf.zeroQ' depends on axioms: [propext, choice, Quot.sound]
+'H7Leaf.quadRanks' depends on axioms: [propext, choice, Quot.sound]
+2026-12-14T06:23:08Z PASS H7LeafQuadRanks (75/136)
+2026-12-14T06:23:08Z START lean -j1 -DwarningAsError=true -o H7LeafQuadSingle.olean H7LeafQuadSingle.lean
+961589d924906e7610ad33f3b2327e82cbb5edee90b55b52e30f67eaa240cfef  H7TraceLocal.lean
+'H7Trace.single_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'H7Trace.double_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+2026-12-14T06:23:10Z PASS H7TraceLocal (76/136)
+2026-12-14T06:23:10Z START lean -j1 -DwarningAsError=true -o H7MaskMap.olean H7MaskMap.lean
+32966cfdc78ec35bdc9ac39ca0936d3a8436f69aa8e2c51441654e09e18aa141  H7LeafQuadSingle.lean
+'H7Leaf.orient' depends on axioms: [propext, choice, Quot.sound]
+'H7Leaf.singleQ' depends on axioms: [propext, choice, Quot.sound]
+2026-12-14T06:23:20Z PASS H7LeafQuadSingle (77/136)
+2026-12-14T06:23:20Z START lean -j1 -DwarningAsError=true -o H7LeafQuadDouble.olean H7LeafQuadDouble.lean
+17f1758f236c64dca85b547fdeb32756df7dc16baef530e28d6d75a30f2576b9  H7MaskMap.lean
+'H7MaskMap.mask_lt' depends on axioms: [propext, choice, Quot.sound]
+'H7MaskMap.mask_eq' depends on axioms: [propext, choice, Quot.sound]
+'H7MaskMap.sub_iff' depends on axioms: [propext, choice, Quot.sound]
+'H7MaskMap.lifted_score' depends on axioms: [propext, choice, Quot.sound]
+'H7MaskMap.meet_masks' depends on axioms: [propext, choice, Quot.sound]
+'H7MaskMap.width_mask' depends on axioms: [propext, choice, Quot.sound]
+'H7MaskMap.positive_width' depends on axioms: [propext, choice, Quot.sound]
+2026-12-14T06:23:23Z PASS H7MaskMap (78/136)
+2026-12-14T06:23:23Z START lean -j1 -DwarningAsError=true -o H7TraceZero.olean H7TraceZero.lean
+489fc4bcb1afeac71377f4a63f65730a30efe3209ecb0be9df58e815126b0114  H7LeafQuadDouble.lean
+'H7Leaf.doubleQ' depends on axioms: [propext, choice, Quot.sound]
+'H7Leaf.highQ' depends on axioms: [propext, choice, Quot.sound]
+2026-12-14T06:23:27Z PASS H7LeafQuadDouble (79/136)
+2026-12-14T06:23:27Z START lean -j1 -DwarningAsError=true -o H7LeafFinal.olean H7LeafFinal.lean
+a0a15535e2df780008c05cd9e35f8c0dcb4b5dda785ce2cc6286a24fa9088c2b  H7LeafFinal.lean
+'H7Leaf.no_leaf' depends on axioms: [propext, choice, Quot.sound]
+'H7Leaf.isolated' depends on axioms: [propext, choice, Quot.sound]
+'H7Leaf.singleton_rows' depends on axioms: [propext, choice, Quot.sound]
+2026-12-14T06:23:29Z PASS H7LeafFinal (80/136)
+2026-12-14T06:23:29Z START lean -j1 -DwarningAsError=true -o H7TriangleBase.olean H7TriangleBase.lean
+00bda2c894568d337c028d6f8c4cb9f83ecc8ce003ce93c92e2a68bbfddfe6f8  H7TriangleBase.lean
+'H7Triangle.make_world' depends on axioms: [propext, choice, Quot.sound]
+'H7Triangle.Rank.toggle' depends on axioms: [propext, choice, Quot.sound]
+'H7Triangle.singleAt' depends on axioms: [propext, choice, Quot.sound]
+2026-12-14T06:23:31Z PASS H7TriangleBase (81/136)
+2026-12-14T06:23:31Z START lean -j1 -DwarningAsError=true -o H7TriangleDoubleFloor.olean H7TriangleDoubleFloor.lean
+0d0fed0e6feb7de33debdf8853cebbfc1ef0c13119bbb29c6acc704f38616b0b  H7TraceZero.lean
+'H7Trace.budget_all' depends on axioms: [propext]
+'H7Trace.high_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'H7Trace.zero_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+2026-12-14T06:23:31Z PASS H7TraceZero (82/136)
+2026-12-14T06:23:31Z START lean -j1 -DwarningAsError=true -o H7MaskLayer.olean H7MaskLayer.lean
+b6fc1b9406630ffd230bc22c2858f8dee02572f8909a41528af5fb9e67458229  H7TriangleDoubleFloor.lean
+H7Triangle.double_floor.{ℓ} {α : Type ℓ} {F : FranklGenerators.Region α → Prop} {L H : List (FranklGenerators.Region α)}
+  {G : List α} {s : H7Ordered.Schedule α} {S : FranklGenerators.Region α} {u v : α} (ctx : H7Triangle.World F L G)
+  (ne : u ≠ v) (ex : H7Leaf.Exact F s S (FranklGenerators.labels [u, v]) H) :
+  H7Ordered.Active F s S H7RankCap.zero (FranklGenerators.labels [u, v]) ∨
+    ∃ x, S x ∧ H7Ordered.Active F s S (FranklGenerators.labels [x]) (FranklGenerators.labels [u, v])
+'H7Triangle.double_floor' depends on axioms: [propext, Classical.choice, Quot.sound]
+2026-12-14T06:23:32Z PASS H7TriangleDoubleFloor (83/136)
+2026-12-14T06:23:32Z START lean -j1 -DwarningAsError=true -o H7TriangleFourMap.olean H7TriangleFourMap.lean
+ef6010bb67335d80459d64411595ca5c797ff1fa47eebd87770ca022b182c344  H7TriangleFourMap.lean
+'H7Triangle.t4_15' depends on axioms: [propext, choice, Quot.sound]
+2026-12-14T06:23:40Z PASS H7TriangleFourMap (84/136)
+2026-12-14T06:23:40Z START lean -j1 -DwarningAsError=true -o H7TriangleBid.olean H7TriangleBid.lean
+c690344fd826ea7988fac570cb2a3311df768046ea7d38e2202f1b75f53fb6bb  H7TriangleBid.lean
+'H7Triangle.Bid.hit' depends on axioms: [propext, choice, Quot.sound]
+'H7Triangle.win' depends on axioms: [propext, choice, Quot.sound]
+2026-12-14T06:23:47Z PASS H7TriangleBid (85/136)
+2026-12-14T06:23:47Z START lean -j1 -DwarningAsError=true -o H7TriangleRidge.olean H7TriangleRidge.lean
+e6778031d01228a62063d57696ccb7297748ec95d8c1dd6d2bef471c29ab17a6  H7MaskLayer.lean
+'H7MaskLayer.geometric' depends on axioms: [propext, choice, Quot.sound]
+'H7MaskLayer.minimum_row' depends on axioms: [propext, choice, Quot.sound]
+'H7MaskLayer.local_base' depends on axioms: [propext, choice, Quot.sound]
+'H7MaskLayer.double_layer' depends on axioms: [propext, choice, Quot.sound]
+'H7MaskLayer.high_layer' depends on axioms: [propext, choice, Quot.sound]
+2026-12-14T06:23:47Z PASS H7MaskLayer (86/136)
+2026-12-14T06:23:47Z START lean -j1 -DwarningAsError=true -o H7MaskSingle.olean H7MaskSingle.lean
+9bd5868ac88e8d0635f27a0e179ceb14f69c26e7212ad8f49a1fc2a6d0dd0a48  H7TriangleRidge.lean
+'H7Triangle.Ridge.cone' depends on axioms: [propext, choice, Quot.sound]
+2026-12-14T06:23:51Z PASS H7TriangleRidge (87/136)
+2026-12-14T06:23:51Z START lean -j1 -DwarningAsError=true -o H7TriangleSixGeometry.olean H7TriangleSixGeometry.lean
+050eb5869ca3c920d93cfacb4a7b1298c32e55bcee8e2138da814de557d5bc3e  H7MaskSingle.lean
+'H7MaskSingle.witnesses' depends on axioms: [propext, choice, Quot.sound]
+'H7MaskSingle.single_min' depends on axioms: [propext, choice, Quot.sound]
+'H7MaskSingle.single_layer' depends on axioms: [propext, choice, Quot.sound]
+2026-12-14T06:23:51Z PASS H7MaskSingle (88/136)
+2026-12-14T06:23:51Z START lean -j1 -DwarningAsError=true -o H7MaskAssembly.olean H7MaskAssembly.lean
+135ee23f84df0b32c88fd326eb8c7a26efbf03088b7fb930fa630f4ee0b340d2  H7MaskAssembly.lean
+'H7MaskAssembly.upper_nonzero' depends on axioms: [propext, choice, Quot.sound]
+'H7MaskAssembly.cubic_with_zero' depends on axioms: [propext, choice, Quot.sound]
+2026-12-14T06:23:53Z PASS H7MaskAssembly (89/136)
+2026-12-14T06:23:53Z START lean -j1 -DwarningAsError=true -o H7MaskGrowth.olean H7MaskGrowth.lean
+008a2bab1cdccdc84e13ff5e3fec45f2fdead842232bc1376552a420b1097dc6  H7TriangleSixGeometry.lean
+'H7Triangle.unique_over' depends on axioms: [propext, choice, Quot.sound]
+'H7Triangle.Cone.zeroXY' depends on axioms: [propext, choice, Quot.sound]
+'H7Triangle.Cone.zeroAU' depends on axioms: [propext, choice, Quot.sound]
+2026-12-14T06:23:54Z PASS H7TriangleSixGeometry (90/136)
+2026-12-14T06:23:54Z START lean -j1 -DwarningAsError=true -o H7TriangleMenu.olean H7TriangleMenu.lean
+f68e0509ba638be227e5c9a51a4c77a416f6502b19b1fb69f4a0554f6e566b88  H7MaskGrowth.lean
+'H7MaskGrowth.cubic_peeling' depends on axioms: [propext, Quot.sound]
+'H7MaskGrowth.growth' depends on axioms: [propext, choice, Quot.sound]
+2026-12-14T06:23:55Z PASS H7MaskGrowth (91/136)
+2026-12-14T06:23:55Z START lean -j1 -DwarningAsError=true -o H7MaskNormalize.olean H7MaskNormalize.lean
+c014eb5063deeef4351f110b859b8071654ea94a4dbedc754d1c7b1d1bf61f5a  H7MaskNormalize.lean
+'H7MaskNormalize.pair_cap' depends on axioms: [propext, choice, Quot.sound]
+'H7MaskNormalize.faces' depends on axioms: [propext, choice, Quot.sound]
+'H7MaskNormalize.coordinates' depends on axioms: [propext, choice, Quot.sound]
+'H7MaskNormalize.normalized' depends on axioms: [propext, choice, Quot.sound]
+2026-12-14T06:23:57Z PASS H7MaskNormalize (92/136)
+2026-12-14T06:23:57Z START lean -j1 -DwarningAsError=true -o H7FourBase.olean H7FourBase.lean
+9f898b312a9b181bff1bd784dae250fb1440bb2bd17d7df77c44a0738b72b255  H7TriangleMenu.lean
+'H7Triangle.menu2' depends on axioms: [propext, choice, Quot.sound]
+'H7Triangle.menu3' depends on axioms: [propext, choice, Quot.sound]
+2026-12-14T06:23:58Z PASS H7TriangleMenu (93/136)
+2026-12-14T06:23:58Z START lean -j1 -DwarningAsError=true -o H7PetalKernel.olean H7PetalKernel.lean
+51aa2af200d56bb7e26940ab7aac6b57c67b10dba2589fcc6727d2714ab2aea7  H7PetalKernel.lean
+'H7PetalKernel.counts' depends on axioms: [propext, choice, Quot.sound]
+'H7PetalKernel.terminal_above' depends on axioms: [propext, choice, Quot.sound]
+'H7PetalKernel.flip_minimum' depends on axioms: [propext, Quot.sound]
+'H7PetalKernel.petal_depth' depends on axioms: [propext, choice, Quot.sound]
+'H7PetalKernel.flower_depth' depends on axioms: [propext, choice, Quot.sound]
+'H7PetalKernel.excludes_to_four' depends on axioms: [propext, choice, Quot.sound]
+'H7PetalKernel.petal_or_obstruction' depends on axioms: [propext, choice, Quot.sound]
+2026-12-14T06:24:00Z PASS H7PetalKernel (94/136)
+2026-12-14T06:24:00Z START lean -j1 -DwarningAsError=true -o H7TriangleSixMap.olean H7TriangleSixMap.lean
+f1486dc40e67e4d870c9f268906616e99c0d8c3c54585e9058a58d2aefcd3b5d  H7FourBase.lean
+'H7FourBase.budget' depends on axioms: [propext, Classical.choice, Quot.sound]
+'H7FourBase.zero_loss' depends on axioms: [propext, Classical.choice, Quot.sound]
+'H7FourBase.pair_limit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'H7FourBase.escape_single' depends on axioms: [propext, Classical.choice, Quot.sound]
+'H7FourBase.escape_double' depends on axioms: [propext, Classical.choice, Quot.sound]
+'H7FourBase.forbid' depends on axioms: [propext, Classical.choice, Quot.sound]
+2026-12-14T06:24:04Z PASS H7FourBase (95/136)
+2026-12-14T06:24:04Z START lean -j1 -DwarningAsError=true -o H7FlowerKernel.olean H7FlowerKernel.lean
+d727571c50dc3cdd9e73b107493a0d0cbd156cbd56e92cbdcec215c09e618b05  H7FlowerKernel.lean
+'H7FlowerKernel.Seed.center' depends on axioms: [propext, choice, Quot.sound]
+'H7FlowerKernel.Seed.r3' depends on axioms: [propext, choice, Quot.sound]
+'H7FlowerKernel.Seed.intersection' depends on axioms: [propext, choice, Quot.sound]
+'H7FlowerKernel.Seed.unique' depends on axioms: [propext, choice, Quot.sound]
+'H7FlowerKernel.Seed.singleton' depends on axioms: [propext, choice, Quot.sound]
+2026-12-14T06:24:06Z PASS H7FlowerKernel (96/136)
+2026-12-14T06:24:06Z START lean -j1 -DwarningAsError=true -o H7FourShapes.olean H7FourShapes.lean
+92adf1214fbf19dbff4310890cf0ea76872f1c62b47541c7c0e96ae15dc85402  H7FourShapes.lean
+'H7FourProduce.shape' depends on axioms: [propext, Classical.choice, Quot.sound]
+'H7FourProduce.least_single' depends on axioms: [propext, Classical.choice, Quot.sound]
+'H7FourProduce.single_loss' depends on axioms: [propext, Classical.choice, Quot.sound]
+2026-12-14T06:24:12Z PASS H7FourShapes (97/136)
+2026-12-14T06:24:12Z START lean -j1 -DwarningAsError=true -o H7FourProduce.olean H7FourProduce.lean
+2b692ea449520b0062f359da518b0603948a4f8aa7039d282c30aad6224bd699  H7FourProduce.lean
+'H7FourProduce.high_positive' depends on axioms: [propext, Classical.choice, Quot.sound]
+'H7FourProduce.balance' depends on axioms: [propext, Classical.choice, Quot.sound]
+'H7FourProduce.many_bad' depends on axioms: [propext, Classical.choice, Quot.sound]
+'H7FourProduce.produce' depends on axioms: [propext, Classical.choice, Quot.sound]
+2026-12-14T06:24:15Z PASS H7FourProduce (98/136)
+2026-12-14T06:24:15Z START lean -j1 -DwarningAsError=true -o H7TripleBridge.olean H7TripleBridge.lean
+991cf6bc0cab2cce97534e52c8db431ab6c675d9b791c291f84382986f9e9573  H7TripleBridge.lean
+'H7TripleBridge.Base.flower' depends on axioms: [propext, choice, Quot.sound]
+'H7TripleBridge.has_exterior' depends on axioms: [propext, choice, Quot.sound]
+'H7TripleBridge.reorder' depends on axioms: [propext, Quot.sound]
+'H7TripleBridge.orient' depends on axioms: [propext, Quot.sound]
+'H7TripleBridge.assemble' depends on axioms: [propext, choice, Quot.sound]
+2026-12-14T06:24:17Z PASS H7TripleBridge (99/136)
+2026-12-14T06:24:17Z START lean -j1 -DwarningAsError=true -o H7WeakGround.olean H7WeakGround.lean
+c1a296d7ed14f274cd91c08f8ea096b7fcda03c227a706f3f191b37883c24f70  H7TriangleSixMap.lean
+'H7Triangle.t6_63' depends on axioms: [propext, choice, Quot.sound]
+2026-12-14T06:24:18Z PASS H7TriangleSixMap (100/136)
+2026-12-14T06:24:18Z START lean -j1 -DwarningAsError=true -o H7TriangleSixCatalog.olean H7TriangleSixCatalog.lean
+60e7b9c3c47e18e841b6b11c76e540374bc94b3d52fa4adbf0f013e872f6fb7d  H7WeakGround.lean
+'H7WeakGround.exists_minimal' depends on axioms: [propext, choice, Quot.sound]
+'H7WeakGround.ground_cut' depends on axioms: [propext, Quot.sound]
+'H7WeakGround.ground_lt' depends on axioms: [propext, Quot.sound]
+'H7WeakGround.occ_keep' depends on axioms: [propext, choice, Quot.sound]
+'H7WeakGround.occ_drop' depends on axioms: [propext, choice, Quot.sound]
+'H7WeakGround.union_cut' depends on axioms: [propext, Quot.sound]
+'H7WeakGround.strict_cut' depends on axioms: [propext, Quot.sound]
+'H7WeakGround.nonempty_cut' depends on axioms: [propext, choice, Quot.sound]
+'H7WeakGround.bad_cut' depends on axioms: [propext, choice, Quot.sound]
+'H7WeakGround.separated' depends on axioms: [propext, choice, Quot.sound]
+'H7WeakGround.minimal_collision' depends on axioms: [propext, choice, Quot.sound]
+'H7WeakGround.minimal_collision_away' depends on axioms: [propext, choice, Quot.sound]
+'H7WeakGround.reduce_to_minimal' depends on axioms: [propext, choice, Quot.sound]
+2026-12-14T06:24:19Z PASS H7WeakGround (101/136)
+2026-12-14T06:24:19Z START lean -j1 -DwarningAsError=true -o H7TriangleSixMenu.olean H7TriangleSixMenu.lean
+c939c54aa6931e764333711445f14c5e61ec6834a6f5aa8e3a30c6c384ce849c  H7TriangleSixMenu.lean
+'H7Triangle.Cone.pay61x8' depends on axioms: [propext, choice, Quot.sound]
+2026-12-14T06:24:23Z PASS H7TriangleSixMenu (102/136)
+2026-12-14T06:24:23Z START lean -j1 -DwarningAsError=true -o H7ZeroLayer.olean H7ZeroLayer.lean
+927b42233e4e515baa1e7fe3c8d7da71a7709bfed97c3f3692fac7a9f59520b9  H7TriangleSixCatalog.lean
+'H7Triangle.upper6' depends on axioms: [propext, choice, Quot.sound]
+2026-12-14T06:24:29Z PASS H7TriangleSixCatalog (103/136)
+2026-12-14T06:24:29Z START lean -j1 -DwarningAsError=true -o H7TriangleSixZero.olean H7TriangleSixZero.lean
+5af19db8c8206e904646a6b933b76b0a3a1a12ee1565be9f63c836f8bbc2e40b  H7ZeroLayer.lean
+'H7ZeroLayer.unique_side' depends on axioms: [propext, Classical.choice, Quot.sound]
+'H7ZeroLayer.core_rows' depends on axioms: [propext, Classical.choice, Quot.sound]
+'H7ZeroLayer.extra_rows' depends on axioms: [propext, Classical.choice, Quot.sound]
+'H7ZeroLayer.zero_base' depends on axioms: [propext, Classical.choice, Quot.sound]
+'H7ZeroLayer.zero_layer' depends on axioms: [propext, Classical.choice, Quot.sound]
+2026-12-14T06:24:35Z PASS H7ZeroLayer (104/136)
+2026-12-14T06:24:35Z START lean -j1 -DwarningAsError=true -o H7CubicExclusion.olean H7CubicExclusion.lean
+68766de5e17d823787903879194b3c7ca565565be96c5129ef667da1e35ce3e3  H7CubicExclusion.lean
+H7CubicExclusion.exclude.{u} {α : Type u} {F : Region α → Prop} {B : Alphabet α} {M : Region α} {G : List α}
+  {L : List (Region α)} (f : Family F L) (bot : F zero) (cap : Cap F 6) (ng : G.Nodup) (all : ∀ (x : α), x ∈ G)
+  (stars : Stars F) (roots : Roots F B) (escape : PetalEscape F B) (event : CubicEvent F B M) : False
+'H7CubicExclusion.exclude' depends on axioms: [propext, Classical.choice, Quot.sound]
+2026-12-14T06:24:36Z PASS H7CubicExclusion (105/136)
+2026-12-14T06:24:36Z START lean -j1 -DwarningAsError=true -o H7PetalFinal.olean H7PetalFinal.lean
+6e66bf303ca133e2c18f4490b7d4f093122ad0626e1c0a4a3428d9a2ccaa9853  H7PetalFinal.lean
+H7PetalFinal.no_triple.{u} {α : Type u} {F : Region α → Prop} {s : Schedule α} {M : Region α} {L : List (Region α)}
+  {G J : List α} {p a i j : α} (f : Family F L) (stars : Stars F) (bot : F zero) (cap : Cap F 6) (ng : G.Nodup)
+  (all : ∀ (x : α), x ∈ G) (b : Base F M p a i j) (t : Triple F p a i j s J) : False
+'H7PetalFinal.escape' depends on axioms: [propext, Classical.choice, Quot.sound]
+'H7PetalFinal.no_cubic' depends on axioms: [propext, Classical.choice, Quot.sound]
+'H7PetalFinal.no_triple' depends on axioms: [propext, Classical.choice, Quot.sound]
+2026-12-14T06:24:37Z PASS H7PetalFinal (106/136)
+2026-12-14T06:24:37Z START lean -j1 -DwarningAsError=true -o H7PetalSlots.olean H7PetalSlots.lean
+1537016ec1b800d3a9d891b54826d8cfd00bd28a04c5724b35cc998b2f4e6a8c  H7PetalSlots.lean
+'H7PetalSlots.fixed_anchor' depends on axioms: [propext, Quot.sound]
+'H7PetalSlots.same_vertex' depends on axioms: [propext, choice, Quot.sound]
+'H7PetalSlots.ticket_unique' depends on axioms: [propext, choice, Quot.sound]
+'H7PetalSlots.joint_at' depends on axioms: [propext]
+'H7PetalSlots.ticket_if_full' depends on axioms: [propext, choice, Quot.sound]
+'H7PetalSlots.fresh_of_many' depends on axioms: [propext, choice, Quot.sound]
+2026-12-14T06:24:41Z PASS H7PetalSlots (107/136)
+2026-12-14T06:24:41Z START lean -j1 -DwarningAsError=true -o H7PositiveBridge.olean H7PositiveBridge.lean
+094a2124a23e3ba145d1b2656bf5c0eb4f3ba8e820e24beb2fd7cdd08ad774b3  H7PositiveBridge.lean
+'H7PositiveBridge.positive_double' depends on axioms: [propext, choice, Quot.sound]
+'H7PositiveBridge.fresh_of_positive' depends on axioms: [propext, choice, Quot.sound]
+2026-12-14T06:24:43Z PASS H7PositiveBridge (108/136)
+2026-12-14T06:24:43Z START lean -j1 -DwarningAsError=true -o H7PureGreedy.olean H7PureGreedy.lean
+7363339182191f8fea1d68d81a18cb0edce758203b67a3efa353e64980a6e694  H7PureGreedy.lean
+'H7PureGreedy.target_eq' depends on axioms: [propext, choice, Quot.sound]
+'H7PureGreedy.source_out' depends on axioms: [propext, choice, Quot.sound]
+'H7PureGreedy.choose_menu' depends on axioms: [propext, choice, Quot.sound]
+'H7PureGreedy.greedy' depends on axioms: [propext, choice, Quot.sound]
+2026-12-14T06:24:44Z PASS H7PureGreedy (109/136)
+2026-12-14T06:24:44Z START lean -j1 -DwarningAsError=true -o H7PureDispatch.olean H7PureDispatch.lean
+9bf490c8c6c565db4cf8a1bd607409214196d5769b1e5343969ca507a8bfcf8f  H7PureDispatch.lean
+H7PureDispatch.dispatch.{u} {α : Type u} {F : Region α → Prop} {L : List (Region α)} {G : List α} {r : Rep α}
+  {I : List (Event α)} {W : FlowerOf α} {c : Center α} (f : Family F L) (stars : Stars F) (bot : F zero) (cap : Cap F 6)
+  (ng : G.Nodup) (all : ∀ (x : α), x ∈ G) (fixed : Fixed F r)
+  (valid : ∀ (e : Event α), e ∈ I → H7PureGreedy.Pure F W c e) (nd : I.Nodup) : ∃ pay, Dispatches F r W I pay
+'H7PureDispatch.fresh' depends on axioms: [propext, Classical.choice, Quot.sound]
+'H7PureDispatch.dispatch' depends on axioms: [propext, Classical.choice, Quot.sound]
+2026-12-14T06:24:45Z PASS H7PureDispatch (110/136)
+2026-12-14T06:24:45Z START lean -j1 -DwarningAsError=true -o H7MixedLift.olean H7MixedLift.lean
+a66d0a6356c10118eade915eb796edcbbf9410f86fd5eea3141b26231901c17c  H7TriangleSixZero.lean
+'H7Triangle.zero6' depends on axioms: [propext, choice, Quot.sound]
+'H7Triangle.sixDouble' depends on axioms: [propext, choice, Quot.sound]
+2026-12-14T06:24:47Z PASS H7TriangleSixZero (111/136)
+2026-12-14T06:24:47Z START lean -j1 -DwarningAsError=true -o H7ResidualSeed.olean H7ResidualSeed.lean
+12f61bda58554e9bd337eb0ef1ecf646de72712ce310d6264d31a583453759e4  H7ResidualSeed.lean
+'H7ResidualSeed.Raw.orient' depends on axioms: [propext, choice, Quot.sound]
+'H7ResidualSeed.Data.nd' depends on axioms: [propext, choice, Quot.sound]
+'H7ResidualSeed.Data.target_eq' depends on axioms: [propext, Quot.sound]
+'H7ResidualSeed.external_of' depends on axioms: [propext, choice, Quot.sound]
+2026-12-14T06:24:49Z PASS H7ResidualSeed (112/136)
+2026-12-14T06:24:49Z START lean -j1 -DwarningAsError=true -o H7TriangleSix.olean H7TriangleSix.lean
+6994220fc69d4a261fa38736df1be3560521f6692b71d6de27cb24e0e7cb7cc6  H7MixedLift.lean
+'H7Mixed.lifts' depends on axioms: [propext, Classical.choice, Quot.sound]
+'H7Mixed.Lifted.deep' depends on axioms: [propext, Classical.choice, Quot.sound]
+'H7Mixed.lifted_shape' depends on axioms: [propext, Classical.choice, Quot.sound]
+'H7Mixed.produce_shape' depends on axioms: [propext, Classical.choice, Quot.sound]
+2026-12-14T06:24:50Z PASS H7MixedLift (113/136)
+2026-12-14T06:24:50Z START lean -j1 -DwarningAsError=true -o H7MixedDouble.olean H7MixedDouble.lean
+4f10c7df41846b36c2f72e2e0298fdab46f870b452b74d6aab3411bbfe207eac  H7MixedDouble.lean
+'H7Mixed.reproject' depends on axioms: [propext, Quot.sound]
+'H7Mixed.no_lifted_triple' depends on axioms: [propext, Classical.choice, Quot.sound]
+'H7Mixed.not_in_pair' depends on axioms: [propext, Classical.choice, Quot.sound]
+'H7Mixed.convert' depends on axioms: [propext, Classical.choice, Quot.sound]
+'H7Mixed.doubles' depends on axioms: [propext, Classical.choice, Quot.sound]
+'H7Mixed.at_least_one_terminal' depends on axioms: [propext, Classical.choice, Quot.sound]
+2026-12-14T06:24:52Z PASS H7MixedDouble (114/136)
+2026-12-14T06:24:52Z START lean -j1 -DwarningAsError=true -o H7MixedFresh.olean H7MixedFresh.lean
+9d459ef83c2b623526e31ab633f1788413758c7d2db4b909d15c3cb61b877abd  H7TriangleSix.lean
+'H7Triangle.singles6' depends on axioms: [propext, choice, Quot.sound]
+'H7Triangle.no_ridge' depends on axioms: [propext, choice, Quot.sound]
+2026-12-14T06:24:53Z PASS H7TriangleSix (115/136)
+2026-12-14T06:24:53Z START lean -j1 -DwarningAsError=true -o H7ResidualGreedy.olean H7ResidualGreedy.lean
+f06a42d1243f0a22d1b37a46d9b74602670705ac1509028422d84cd2ca887cff  H7MixedFresh.lean
+'H7Mixed.fresh_many' depends on axioms: [propext, Classical.choice, Quot.sound]
+'H7Mixed.mixed_fresh' depends on axioms: [propext, Classical.choice, Quot.sound]
+'H7Mixed.fresh' depends on axioms: [propext, Classical.choice, Quot.sound]
+H7Mixed.fresh.{u} {α : Type u} {F : FranklGenerators.Region α → Prop} {M : FranklGenerators.Region α}
+  {L : List (FranklGenerators.Region α)} {G : List α} {p a i j : α} {r : H7PetalSlots.Rep α} {E : H7PetalSlots.Served α}
+  (f : H7OrderedMargins.Family F L) (stars : H7OrderedMargins.Stars F) (bot : F H7RankCap.zero)
+  (cap : FranklGenerators.Cap F 6) (ng : G.Nodup) (all : ∀ (x : α), x ∈ G) (fixed : H7PetalSlots.Fixed F r)
+  (b : H7Mixed.Raw F M p a i j) (menu : H7PetalSlots.Menu F p a i j E) :
+  H7PetalSlots.Vacant F r (H7Exchange.pair F i j) E
+2026-12-14T06:24:55Z PASS H7MixedFresh (116/136)
+2026-12-14T06:24:55Z START lean -j1 -DwarningAsError=true -o H7TriangleCrown.olean H7TriangleCrown.lean
+fb9612148677636ed4b7ba8ccb80856006803ccda48a95dcb0bca62fe5d89156  H7ResidualGreedy.lean
+'H7ResidualGreedy.to_mixed' depends on axioms: [propext, choice, Quot.sound]
+'H7ResidualGreedy.flower_rank' depends on axioms: [propext, choice, Quot.sound]
+'H7ResidualGreedy.menu_at' depends on axioms: [propext, choice, Quot.sound]
+'H7ResidualGreedy.dispatch' depends on axioms: [propext, choice, Quot.sound]
+'H7ResidualGreedy.terminal_dispatch' depends on axioms: [propext, choice, Quot.sound]
+2026-12-14T06:24:55Z PASS H7ResidualGreedy (117/136)
+2026-12-14T06:24:55Z START lean -j1 -DwarningAsError=true -o H7RankFourAccounts.olean H7RankFourAccounts.lean
+8b30bc453efc3f6041bc5ef681fe082f14eadc6e8ba314e9f3b22a91ddf4ff7f  H7RankFourAccounts.lean
+'H7RankFourAccounts.supply' depends on axioms: [propext, choice, Quot.sound]
+'H7RankFourAccounts.balance' depends on axioms: [propext, choice, Quot.sound]
+'H7RankFourAccounts.highs_nd' depends on axioms: [propext, choice, Quot.sound]
+'H7RankFourAccounts.slack' depends on axioms: [propext, choice, Quot.sound]
+'H7RankFourAccounts.impossible' depends on axioms: [propext, choice, Quot.sound]
+2026-12-14T06:24:57Z PASS H7RankFourAccounts (118/136)
+2026-12-14T06:24:57Z START lean -j1 -DwarningAsError=true -o H7RankFourClaims.olean H7RankFourClaims.lean
+9a52f4c19893d0c4c49de482db39eea6f4bbd6ac18d1d4894ee1b7b700eaa20d  H7RankFourClaims.lean
+'H7RankFourClaims.joint_pair' depends on axioms: [propext, Quot.sound]
+'H7RankFourClaims.claim_unique' depends on axioms: [propext, choice, Quot.sound]
+'H7RankFourClaims.routed_paid' does not depend on any axioms
+2026-12-14T06:24:58Z PASS H7RankFourClaims (119/136)
+2026-12-14T06:24:58Z START lean -j1 -DwarningAsError=true -o H7ResidualDispatch.olean H7ResidualDispatch.lean
+6e8e6496d79364a11e494ed7be31d7553437ddda225f02b9f9d14c697211845f  H7TriangleCrown.lean
+'H7Triangle.Crown.clean' depends on axioms: [propext, choice, Quot.sound]
+2026-12-14T06:24:59Z PASS H7TriangleCrown (120/136)
+2026-12-14T06:24:59Z START lean -j1 -DwarningAsError=true -o H7TriangleFiveData.olean H7TriangleFiveData.lean
+8253f08fe45ce9ff7fb2e0f5f82fb50a13b2e611e0723f23c5a9a8b8c783fd45  H7TriangleFiveData.lean
+2026-12-14T06:24:59Z PASS H7TriangleFiveData (121/136)
+2026-12-14T06:24:59Z START lean -j1 -DwarningAsError=true -o H7TriangleFiveMap.olean H7TriangleFiveMap.lean
+c0ffde5d5801f54d3fdb066a215ab0263548e2f68640a8c3a9f014f14c89651a  H7ResidualDispatch.lean
+'H7ResidualDispatch.all' depends on axioms: [propext, Classical.choice, Quot.sound]
+2026-12-14T06:25:00Z PASS H7ResidualDispatch (122/136)
+2026-12-14T06:25:00Z START lean -j1 -DwarningAsError=true -o H7RankFourPriority.olean H7RankFourPriority.lean
+c7a11f3a0dc7cc3ce506c17da673d3f0492888dec319ab736d6271fd2f022e25  H7RankFourPriority.lean
+'H7RankFourPriority.debt_pair' depends on axioms: [propext, choice, Quot.sound]
+'H7RankFourPriority.direct' depends on axioms: [propext, Quot.sound]
+'H7RankFourPriority.internal' depends on axioms: [propext, Quot.sound]
+'H7RankFourPriority.coverage' depends on axioms: [propext, choice, Quot.sound]
+'H7RankFourPriority.classify' depends on axioms: [propext, choice, Quot.sound]
+2026-12-14T06:25:03Z PASS H7RankFourPriority (123/136)
+2026-12-14T06:25:03Z START lean -j1 -DwarningAsError=true -o H7RankFourFinal.olean H7RankFourFinal.lean
+12d9d350c22945f23ee02fd7734b519f43c650e412330065002f43332bd70740  H7RankFourFinal.lean
+H7RankFourFinal.rank_three.{u} {α : Type u} {F : Region α → Prop} {L : List (Region α)} {G : List α} (f : Family F L)
+  (stars : Stars F) (bot : F zero) (u : Unique F) (cap : Cap F 6) (ng : G.Nodup) (all : ∀ (x : α), x ∈ G) : PairCap F 3
+'H7RankFourFinal.no_vertex' depends on axioms: [propext, Classical.choice, Quot.sound]
+'H7RankFourFinal.rank_three' depends on axioms: [propext, Classical.choice, Quot.sound]
+2026-12-14T06:25:04Z PASS H7RankFourFinal (124/136)
+2026-12-14T06:25:04Z START lean -j1 -DwarningAsError=true -o H7DeepSlice.olean H7DeepSlice.lean
+d830e3dc4ba455a215de64d176bb1203f360743d1a7ee7e838b60356bdfb6703  H7DeepSlice.lean
+'H7DeepSlice.misses_deep' depends on axioms: [propext, choice, Quot.sound]
+'H7DeepSlice.spare' depends on axioms: [propext, choice, Quot.sound]
+'H7DeepSlice.pay' depends on axioms: [propext, choice, Quot.sound]
+'H7DeepSlice.shallow' depends on axioms: [propext, choice, Quot.sound]
+2026-12-14T06:25:07Z PASS H7DeepSlice (125/136)
+2026-12-14T06:25:07Z START lean -j1 -DwarningAsError=true -o H7Forced.olean H7Forced.lean
+dd196511b58065608ce92f3daaaf064cb86859e9b4a508708d2ecf8b79ddb4ff  H7Forced.lean
+'H7Forced.stars' depends on axioms: [propext, choice, Quot.sound]
+'H7Forced.unique_predecessor' depends on axioms: [propext, choice, Quot.sound]
+2026-12-14T06:25:09Z PASS H7Forced (126/136)
+2026-12-14T06:25:09Z START lean -j1 -DwarningAsError=true -o H7ReducedRows.olean H7ReducedRows.lean
+973c2b517e56c598edecbb867ba448097701080a16aa59ce36c029fa2b517c8e  H7TriangleFiveMap.lean
+'H7Triangle.t5_1' depends on axioms: [propext, choice, Quot.sound]
+'H7Triangle.t5_31' depends on axioms: [propext, choice, Quot.sound]
+2026-12-14T06:25:10Z PASS H7TriangleFiveMap (127/136)
+2026-12-14T06:25:10Z START lean -j1 -DwarningAsError=true -o H7TriangleFiveCount.olean H7TriangleFiveCount.lean
+223b58de594ec2e031085241e486ee105f02194ad87d89ce62cbc2c1a449b6a2  H7ReducedRows.lean
+'H7ReducedRows.family' depends on axioms: [propext, Classical.choice, Quot.sound]
+'H7ReducedRows.cap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'H7ReducedRows.rank_three' depends on axioms: [propext, Classical.choice, Quot.sound]
+2026-12-14T06:25:11Z PASS H7ReducedRows (128/136)
+2026-12-14T06:25:11Z START lean -j1 -DwarningAsError=true -o H7Gateway.olean H7Gateway.lean
+fe438e55d8558996b82abe91422762d1f21bda7177a429dbc96fa8550f66b98c  H7Gateway.lean
+H7Gateway.counterexample.{u} {α : Type u} (A : List (FranklGenerators.Region α)) (hne : A ≠ []) (hd : A.Nodup)
+  (nonempty : ∀ (D : FranklGenerators.Region α), D ∈ A → ∃ x, D x)
+  (unions :
+    ∀ (D : FranklGenerators.Region α), D ∈ A → ∀ (E : FranklGenerators.Region α), E ∈ A → (fun x => D x ∨ E x) ∈ A)
+  (height : H7ReducedRows.NoEight fun D => D ∈ A)
+  (weak : ∀ (x : α), 2 * H7Profile.occ (fun y D => D y) A x ≤ A.length) : ∃ β F L G, H7Gateway.Reduced F L G
+'H7Gateway.counterexample' depends on axioms: [propext, Classical.choice, Quot.sound]
+'H7Gateway.strict_of_reduced' depends on axioms: [propext, Classical.choice, Quot.sound]
+2026-12-14T06:25:13Z PASS H7Gateway (129/136)
+2026-12-14T06:25:13Z START lean -j1 -DwarningAsError=true -o H7SourceIsolated.olean H7SourceIsolated.lean
+a378fca32af66b8eaf388986b7d64a7b72bff1f70b9cffc507d077c5419ba39d  H7SourceIsolated.lean
+H7SourceIsolated.counterexample.{u} {α : Type u} (A : List (FranklGenerators.Region α)) (hne : A ≠ []) (hd : A.Nodup)
+  (nonempty : ∀ (D : FranklGenerators.Region α), D ∈ A → ∃ x, D x)
+  (unions :
+    ∀ (D : FranklGenerators.Region α), D ∈ A → ∀ (E : FranklGenerators.Region α), E ∈ A → (fun x => D x ∨ E x) ∈ A)
+  (height : H7ReducedRows.NoEight fun D => D ∈ A)
+  (weak : ∀ (x : α), 2 * H7Profile.occ (fun y D => D y) A x ≤ A.length) :
+  ∃ β L G,
+    H7Saturation.Rows L 6 ∧
+      H7Saturation.Weak L ∧
+        H7RankCap.zero ∈ L ∧
+          (∀ (x : β), FranklGenerators.labels [x] ∈ L) ∧
+            H7Exchange.PairCap (H7Saturation.real L) 3 ∧ G.Nodup ∧ ∀ (x : β), x ∈ G
+H7SourceIsolated.strict_of_isolated.{u} {α : Type u}
+  (step :
+    ∀ {β : Type} {L : List (FranklGenerators.Region β)} {G : List β},
+      H7Saturation.Rows L 6 →
+        H7Saturation.Weak L →
+          H7RankCap.zero ∈ L →
+            (∀ (x : β), FranklGenerators.labels [x] ∈ L) →
+              H7Exchange.PairCap (H7Saturation.real L) 3 → G.Nodup → (∀ (x : β), x ∈ G) → False)
+  (A : List (FranklGenerators.Region α)) (hne : A ≠ []) (hd : A.Nodup)
+  (nonempty : ∀ (D : FranklGenerators.Region α), D ∈ A → ∃ x, D x)
+  (unions :
+    ∀ (D : FranklGenerators.Region α), D ∈ A → ∀ (E : FranklGenerators.Region α), E ∈ A → (fun x => D x ∨ E x) ∈ A)
+  (height : H7ReducedRows.NoEight fun D => D ∈ A) : ∃ x, A.length < 2 * H7Profile.occ (fun y D => D y) A x
+'H7SourceIsolated.counterexample' depends on axioms: [propext, Classical.choice, Quot.sound]
+'H7SourceIsolated.strict_of_isolated' depends on axioms: [propext, Classical.choice, Quot.sound]
+2026-12-14T06:25:14Z PASS H7SourceIsolated (130/136)
+2026-12-14T06:25:14Z START lean -j1 -DwarningAsError=true -o H7TriangleTrial.olean H7TriangleTrial.lean
+fcce5116c7717d107b8b568d6cb41d0c29482df9397221d5a538d119dd9d1fa3  H7TriangleTrial.lean
+'H7Triangle.Trial.bid' depends on axioms: [propext, choice, Quot.sound]
+2026-12-14T06:25:18Z PASS H7TriangleTrial (131/136)
+2026-12-14T06:25:18Z START lean -j1 -DwarningAsError=true -o H7TriangleReduction.olean H7TriangleReduction.lean
+ea00417df9f6f217283710197fd8fbbb473abcb64fae3d520931f2415857dfa1  H7TriangleReduction.lean
+'H7Triangle.Trial.peripheral' depends on axioms: [propext, choice, Quot.sound]
+'H7Triangle.Trial.auxiliary' depends on axioms: [propext, choice, Quot.sound]
+'H7Triangle.triangle_to_five' depends on axioms: [propext, choice, Quot.sound]
+2026-12-14T06:25:26Z PASS H7TriangleReduction (132/136)
+8519ace9f47c1d63474cde80eb8c32b78b22b51fcb80292857211982308e055e  H7TriangleFiveCount.lean
+'H7Triangle.upper5' depends on axioms: [propext, choice, Quot.sound]
+'H7Triangle.five_net' depends on axioms: [propext, choice, Quot.sound]
+2026-12-14T06:25:36Z PASS H7TriangleFiveCount (133/136)
+2026-12-14T06:25:36Z START lean -j1 -DwarningAsError=true -o H7TriangleFive.olean H7TriangleFive.lean
+e4db02d0f2d798a582f805df5e7c44876aff0822a20893ff4a1fbce7b8622674  H7TriangleFive.lean
+H7Triangle.no_five.{ℓ} {α : Type ℓ} {F : Region α → Prop} {L : List (Region α)} {G : List α} {a b c i j : α}
+  (ctx : World F L G) (q : Five F a b c i j) : False
+'H7Triangle.Five.empty' depends on axioms: [propext, choice, Quot.sound]
+'H7Triangle.Five.single' depends on axioms: [propext, choice, Quot.sound]
+'H7Triangle.Five.double' depends on axioms: [propext, choice, Quot.sound]
+'H7Triangle.Five.high' depends on axioms: [propext, choice, Quot.sound]
+'H7Triangle.no_five' depends on axioms: [propext, choice, Quot.sound]
+2026-12-14T06:25:42Z PASS H7TriangleFive (134/136)
+2026-12-14T06:25:42Z START lean -j1 -DwarningAsError=true -o H7TriangleFinal.olean H7TriangleFinal.lean
+4bfb1aed0267c75be3f6e13928c4e50ac3c3979bf5c4685c4304b5ba0a9ffafd  H7TriangleFinal.lean
+H7Triangle.no_triangle.{ℓ} {α : Type ℓ} {L : List (Region α)} {G : List α} {M : Region α} (rows : Rows L 6)
+  (weak : H7Saturation.Weak L) (bottom : zero ∈ L) (atoms : ∀ (x : α), labels [x] ∈ L) (pc : PairCap (real L) 3)
+  (ng : G.Nodup) (all : ∀ (x : α), x ∈ G) (mm : M ∈ L) : ¬H7Three.TriangleAt (real L) M
+'H7Triangle.no_triangle' depends on axioms: [propext, choice, Quot.sound]
+2026-12-14T06:25:43Z PASS H7TriangleFinal (135/136)
+2026-12-14T06:25:43Z START lean -j1 -DwarningAsError=true -o FranklHeightSeven.olean FranklHeightSeven.lean
+6542cbd1232da9f84f62334791ce996ea92742ed8b8fc81bb0230947cd661fa7  FranklHeightSeven.lean
+FranklHeightSeven.strict_majority.{u} {α : Type u} (G : List (α → Prop)) (hne : G ≠ []) (hd : G.Nodup)
+  (hmember : ∀ (A : α → Prop), A ∈ G → ∃ x, A x)
+  (hunion : ∀ (A : α → Prop), A ∈ G → ∀ (B : α → Prop), B ∈ G → (fun x => A x ∨ B x) ∈ G)
+  (hheight : H7ReducedRows.NoEight fun R => R ∈ G) : ∃ x, G.length < 2 * H7Profile.occ (fun y A => A y) G x
+FranklHeightSeven.predicate_majority.{u} {α : Type u} (G : List (α → Prop)) (hne : G ≠ []) (hd : G.Nodup)
+  (hmember : ∀ (A : α → Prop), A ∈ G → ∃ x, A x)
+  (hunion : ∀ (A : α → Prop), A ∈ G → ∀ (B : α → Prop), B ∈ G → (fun x => A x ∨ B x) ∈ G)
+  (hheight :
+    ∀ (A B C D E F H K : α → Prop),
+      A ∈ G →
+        B ∈ G →
+          C ∈ G →
+            D ∈ G →
+              E ∈ G →
+                F ∈ G →
+                  H ∈ G →
+                    K ∈ G →
+                      (∀ (x : α), A x → B x) ∧ A ≠ B →
+                        (∀ (x : α), B x → C x) ∧ B ≠ C →
+                          (∀ (x : α), C x → D x) ∧ C ≠ D →
+                            (∀ (x : α), D x → E x) ∧ D ≠ E →
+                              (∀ (x : α), E x → F x) ∧ E ≠ F →
+                                (∀ (x : α), F x → H x) ∧ F ≠ H → (∀ (x : α), H x → K x) ∧ H ≠ K → False) :
+  ∃ x, G.length < 2 * List.countP (fun A => Decidable.decide (A x)) G
+'FranklHeightSeven.impossible_model' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FranklHeightSeven.strict_majority' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FranklHeightSeven.predicate_majority' depends on axioms: [propext, Classical.choice, Quot.sound]
+2026-12-14T06:25:44Z PASS FranklHeightSeven (136/136)
+UTC 2026-12-14T06:25:44Z elapsed 1166.01 seconds
+CLEAN REPLAY EXIT 0 (136 modules; 546 axiom reports; final statements verified)
+2026-12-14T06:25:44Z

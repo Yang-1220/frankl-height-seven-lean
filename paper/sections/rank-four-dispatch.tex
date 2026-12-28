@@ -1,0 +1,436 @@
+\section{Eliminating rank-four pair closures}\label{sec:dispatch}
+
+We complete the injection of upper items into lower slots. The issue is
+that a lower row suitable for one event can already have been used by
+another. We will test an arbitrary partial assignment, not assume a
+matching exists.
+
+Fix one minimum pair \(x,y\) for each residual event of
+Lemma~\ref{lem:residual}. For the event currently being treated write
+\[
+ A=C(P,a),\quad R=C(x,y),\quad M=C(A,x,y)=C(P,R),
+ \qquad E_i=C(A,i)\quad(i=x,y).
+\]
+Here \(P,a\) are the fixed terminal generators of \(A\), while \(x,y\)
+need not be terminal. Recall that \(r(A)=4\), \(r(R)=3\),
+\(A\cap R=\{a\}\), and the flower hub \(a\) is determined by \(R\).
+Minimum cost two gives
+\[
+ r(E_x)=r(E_y)=5,\quad E_x\cap E_y=A,\quad
+ y\notin E_x,\quad x\notin E_y,\quad r(M)=6 .
+\]
+Indeed, the two proper intermediate rows have rank five and any proper
+extension of \(A\) inside both would have to equal both. No vertex
+\(T\in\mathcal V\) satisfies \(R\subseteq T\subseteq M\).
+
+We use only slots
+\begin{equation}\label{eq:dispatch-slot}
+ (T,R),\qquad T\in\mathcal V,\quad e_T\cap R=\zset,\quad
+ R\nsubseteq T,\quad N=C(T,R)\in\F,\quad \lambda_T(N)=1 .
+\end{equation}
+In particular, the lower row has rank three. The joint row \(N\) need
+not equal the target \(M\) of the event. Process the residual events in
+any order, assigning a distinct slot of this form to each. If a previous
+event has used a slot with second coordinate \(R\), then, by the unique
+flower hub and intersection assertions of Lemma~\ref{lem:residual}, its
+source and target have the form
+\begin{equation}\label{eq:dispatch-occupant}
+ A'=C(a,Q),\qquad M'=C(R,Q),\qquad A'\cap R=\{a\}.
+\end{equation}
+In particular \(Q\notin R\) and \(Q\ne P\): otherwise the previous
+event would be the present one.
+
+\subsection{Four retained terminals}
+
+The following comparison uses the ordered layers of Lemma~\ref{lem:layers}.
+For four distinct terminals \(P,a,I,J\), suppose
+\[
+ r(C(P,a))=4,\qquad a\in C(I,J),\qquad r(C(I,J))\ge3,
+ \qquad r(C(a,I)),r(C(a,J))\ge2 .
+\]
+Suppose also that a row containing \(PaI\) or \(PaJ\) has rank at least
+five, and a row containing \(PIJ\) has rank at least six. As throughout,
+a word denotes the set of its letters. Use these four letters as retained
+set, with the other terminals queried before nonterminals. For an index
+\(K\) call \(|K|\) its degree; the score of the layer \(\Hh_K\) is the
+sum of \(|W|-2\) over its distinct traces \(W\).
+
+\begin{lemma}\label{lem:dispatch-production}
+At least \(n-3\) indices have positive score. Each has degree two or
+three, score one, and active trace \(aIJ\). The row \(C(K)\) misses
+\(P\), contains \(a\), and contains at least one of \(I,J\).
+In degree two it has rank four and contains exactly one of \(I,J\).
+\end{lemma}
+
+\begin{proof}
+The sum of the scores is nonnegative by the four column inequalities
+and the exact layer identity. At degree zero the empty trace and four
+singleton traces cost six units; the only possible gains are \(PaI,PaJ,aIJ\)
+and the full set, worth at most five in total. Indeed \(IJ\) implies \(a\),
+and the singleton closures of distinct terminals do not contain one
+another's generators.
+
+At a single index \(\{h\}\) the empty trace occurs by
+Lemma~\ref{lem:layers}, costing two units. The full trace is impossible
+by the extra strict increment. For any retained letter \(b\) appearing
+in the layer, the least trace through \(b\) is the trace of \(C(b,h)\).
+It cannot contain \(Pa\): the off response would then show
+\(h\notin C(P,a)\), making \(C(b,h)\) a strict extension of a rank-four
+row, contrary to the pair cap. If both \(PaI,PaJ\) occur, their meet is
+\(Pa\); the least traces through \(P,a\) must therefore be the two
+singletons. If just one of these two triples occurs, say \(PaI\), along
+with \(aIJ\), the least trace through \(P\) is \(P\) or \(PI\). In the
+second case its meet with \(aIJ\) is \(I\). Thus even with two or three
+gains we lose at least one unit net. With at most one gain this is
+immediate.
+
+In degree at least two only \(aIJ\) can gain, and only up to degree
+three, by adding the degree to the rank of the retained closure.
+Consequently every positive layer earns one, and there are at least
+\(1+(n-4)=n-3\) such layers. Its least trace, \(C(K)\) restricted to
+the quartet, is contained in \(aIJ\); size at most one would cancel
+the gain. Since \(IJ\) implies \(a\), this gives the stated containment.
+In degree two the two strict increments over the least trace occur
+inside the pair closure \(C(K)\). Thus its rank is at least four, and
+the least trace cannot be \(aIJ\), which would require rank at least
+five.
+\end{proof}
+
+\subsection{A bound on doubles, including occupied slots}
+
+We record an argument common to the two applications of this lemma.
+Suppose we have distinct two-element indices \(K\) from a single ordered
+comparison, with a specified active strategy for each, and write \(T=C(K)\).
+Suppose that
+\begin{enumerate}
+\item \(r(T)=4\), \(P\notin T\), \(a\in T\), and \(T\) contains exactly
+one of \(x,y\);
+\item every response of the specified strategy contains \(R\).
+\end{enumerate}
+The second condition is about the original rows, not their projections.
+If there is no unused slot \eqref{eq:dispatch-slot}, then
+\begin{equation}\label{eq:dispatch-count}
+ \#\{K\}\le n-|R|-1\le n-4 .
+\end{equation}
+
+To see this, first observe that \(N_K=C(R,K)=C(R,T)\) exists by the
+all-on response, and determines \(K\). Indeed, if \(N_K=N_{K'}\), take
+the last coordinate at which the two indices differ, say
+\(b\in K\setminus K'\). In the strategy for \(K\) the all-on response
+contains \(N_K\), hence \(K'\). Turn just \(b\) off. Earlier coordinates
+do not change and all later members of \(K'\) are common switches, still
+on. The response contains \(R,K'\), hence \(N_K\) and \(b\), a
+contradiction. This argument uses only the common query order. It
+continues to apply when \(R\) is forced by the displayed trace rather
+than itself retained.
+
+Assign a label outside \(R\cup\{P\}\) to every such index, as follows.
+If a fixed generator of \(T\) belongs to \(R\), the other, say \(t\),
+is outside \(R\), since \(r(R)=3\). It is not \(P\). Use \(t\):
+the row \(C(R,t)=N_K\) determines the index. Otherwise \((T,R)\)
+qualifies for \eqref{eq:dispatch-slot}, since adjoining the missing
+one of \(x,y\) to \(T\) recovers \(N_K\). Use the label \(Q\) of
+its previous occupant in \eqref{eq:dispatch-occupant}. Two such
+assignments with equal \(Q\) would come from the same event, which
+has received only one slot, hence the same \(T,N_K,K\). Finally,
+\(t=Q\) across the two cases would give \(C(a,Q)\subseteq T\) for the
+first-case vertex. Equal ranks force equality, impossible since this
+vertex contains \(x\) or \(y\) whereas \(A'\cap R=\{a\}\).
+This proves \eqref{eq:dispatch-count}. The labels in this argument
+are used only to bound the number of indices for the current event;
+they do not allocate additional slots.
+
+\subsection{When a minimum label is nonterminal}
+
+Suppose, after interchanging \(x,y\) if necessary, that \(x\) is
+nonterminal. Take terminals \(X,Y\) with \(x\in C(X)\),
+\(y\in C(Y)\), choosing \(X\ne x\) and taking \(Y=y\) if \(y\)
+is terminal. Both are outside \(A\), and they are distinct: otherwise
+a single singleton closure would contain \(x,y\), which themselves
+have singleton closures, contrary to the unique-predecessor property.
+In fact \(X\notin R\), since every label in \(R\) is singleton-closed.
+Thus \(C(X,Y)\) strictly contains \(R\) and has rank four.
+The quartet \(P,a,X,Y\) satisfies the hypotheses of
+Lemma~\ref{lem:dispatch-production}: the rank bounds follow from
+containment of \(E_x,E_y,M\), respectively, and the terminality of \(a\).
+In particular \(XY\) implies \(a\). Every positive index is a double,
+since three increments over \(C(X,Y)\) are impossible.
+
+For such a double \(K\), every response at trace \(aXY\) contains
+\(R\). No closed row \(L\) of rank at least three contained in every
+response can lie in \(T=C(K)\). Indeed, for \(K=\{b,c\}\) the two
+one-off responses give
+\[
+ L\subsetneq C(L,b)\subsetneq T
+\]
+if \(L\subseteq T\), contradicting the pair cap. Now \(C(a,X)\)
+has rank at least three by the chain
+\(\zset\subsetneq C(x)\subsetneq C(X)\subsetneq C(a,X)\).
+Therefore \(X\notin T\) and \(Y\in T\). If \(Y\ne y\), the same
+argument with \(C(a,Y)\) is impossible. Hence \(Y=y\). Applying the
+observation to \(L=R\) shows \(x\notin T\). The two conditions of
+\eqref{eq:dispatch-count} now hold for every positive index, in the
+original order of this lifted comparison. Since there are at least
+\(n-3\), a fresh slot exists. In particular the case where both
+minimum labels are nonterminal cannot occur, even before testing
+occupancy.
+
+\subsection{The two-terminal case forces a triple}
+
+It remains to consider \(x,y\) terminal. Suppose no fresh slot exists.
+Use Lemma~\ref{lem:dispatch-production} with \(I=x,J=y\); the rank
+hypotheses follow from \(R,E_x,E_y,M\). Every positive double satisfies
+the two conditions of \eqref{eq:dispatch-count} at trace \(axy\).
+Thus there is a positive triple \(D=\{u,v,w\}\). Interchange \(x,y\)
+so that \(ax\subseteq C(D)\). In the comparison just made, \(axy\)
+is active at \(D\), whence
+\begin{equation}\label{eq:dispatch-cubic}
+ N=C(R,D)\in\F,\quad r(N)=6,\quad P\notin N,\quad
+ b\notin C(R,D\setminus\{b\})\quad(b\in D).
+\end{equation}
+Indeed each off response witnesses the last assertion and the all-on
+response misses \(P\). If \(D\subseteq M\), the rank-six row \(N\)
+would equal \(M\), impossible. Rename the three letters so that
+\(u\notin M\).
+
+Before enlarging the retained set we need one restriction on traces
+through a side.
+
+\begin{lemma}\label{lem:dispatch-escape}
+For \(\{i,j\}=\{x,y\}\) and \(h\notin R\), if \(R\subseteq C(i,h)\),
+then \(a\notin C(j,h)\).
+\end{lemma}
+\begin{proof}
+Otherwise \(C(i,h)\) has rank four, and \(h\notin M\) since there is
+no rank-four vertex between \(R\) and \(M\). Take a terminal \(t\)
+with \(h\in C(t)\), allowing \(t=h\). Then \(t\notin M\), and
+\(C(i,t)=C(i,h)\) by the pair cap. Also \(C(j,t)\) strictly contains
+\(C(a,j)\), so has rank at least three.
+
+Use the score \(|W|-2\) on the four terminals \(P,i,j,t\), again
+querying exterior terminals before exterior centers.
+Any row containing \(Pij\) equals \(M\). A row containing \(Pit\)
+would also contain \(j\), so none exists. Any row containing \(Pjt\)
+strictly extends \(E_j\) and has rank six. At degree zero there are
+therefore at most three one-unit gains against a loss of six from the
+empty trace and singletons. At any positive degree only \(ijt\) can
+gain. In degree one this is offset by the empty trace. In degree two a
+positive layer would have least trace contained in \(ijt\) of size at
+least two. Each pair of \(i,j,t\) has rank at least three, so the two
+increments inside the index pair closure are impossible. In higher
+degrees \(ijt\) cannot occur because it generates a rank-four row.
+This contradicts nonnegativity of the total score.
+\end{proof}
+
+\subsection{Seven marked letters: the degree-zero deficit}
+
+Make a new ordered comparison on the original rows, retaining
+\(B=\{P,a,x,y,u,v,w\}\). Write \(R_0=\{a,x,y\}\) and \(Z_B=Z\cap B\).
+Give \(P,x,y\) weight ten and the other four letters weight eight;
+the score per trace is
+\begin{equation}\label{eq:dispatch-price}
+ \sigma(W)=8|W|+2|W\cap\{P,x,y\}|-31 .
+\end{equation}
+The constant is half the total weight. Every supported \(W\subseteq B\)
+has \(r(C(W))\ge |W|\). Indeed, generate in the order \(a,x,y,u,v,w,P\),
+skipping absent letters. The first three steps are strict when present
+by terminality and \(y\notin E_x\); the remaining ones are strict by
+\eqref{eq:dispatch-cubic}. In degree \(d\), therefore, \(|W|\le6-d\).
+Only traces of size at least four gain. All traces satisfy the implications
+\begin{equation}\label{eq:dispatch-forcing}
+ xy\ \Longrightarrow\ a,\qquad D\ \Longrightarrow\ ax .
+\end{equation}
+
+We claim that the degree-zero score is strictly negative. Its mandatory
+traces include the empty set, the seven singleton-closure traces, and
+\(ax,ay,R_0\). They are exact by terminality, the two faces \(E_x,E_y\)
+and \eqref{eq:dispatch-cubic}: the flower misses \(D\), and no member of
+\(D\) forces a different one. The only possible deviation from singleton
+traces is \(C(P)_B=Pb\) for one predecessor \(b\in D\).
+These traces cost \(215\) units, or \(207\) with such a predecessor.
+Furthermore \(C(x,u)_B,C(y,u)_B\) contain neither \(P\) nor another
+letter of \(D\). If neither contains \(R_0\), they are distinct and
+each costs at least five. If one contains \(R_0\), the other is exactly
+\(ju\) for the other side \(j\), by Lemma~\ref{lem:dispatch-escape},
+and costs thirteen. Thus losses are at least \(225\) or \(217\),
+respectively.
+
+For clarity, all possible gains without \(P\) are bounded as follows.
+A symbol \(D_s\) denotes an arbitrary \(s\)-subset of \(D\), and
+\(i\) ranges over \(x,y\).
+\[
+\begin{array}{c|rrrrr|r}
+ \text{trace}&R_0D_1&aiD_2&R_0D_2&axD&R_0D&\text{total}\\ \hline
+ \text{number at most}&3&6&3&1&1&\\
+ \text{gain each}&5&3&13&11&21&\\
+ \text{gain at most}&15&18&39&11&21&104
+\end{array}
+\]
+This list follows from \eqref{eq:dispatch-forcing}. With \(P\) but
+without \(a\), only the six \(PiD_2\) can gain, at most \(30\) in all;
+a predecessor \(b\in D\) excludes the two omitting \(b\), saving ten.
+With \(Pa\) and neither side there are at most three \(PaD_2\), worth
+nine in all.
+
+Put \(e=|D\setminus M|\). A trace with \(Pxy\) must be \(M_B\) and
+gains \(23,15,7\) for \(e=1,2,3\) respectively. A trace containing
+\(Pa\) and exactly one side \(i\) contains \((E_i)_B\).
+It cannot contain a further letter of \(M\), since adjoining one to
+\(E_i\) gives \(M\). Thus the base trace has score \(8k-3\), where
+\(k=|D\cap E_i|\le3-e\); further traces add nonempty parts of
+\(D\setminus M\) of sizes \(s\) and have scores \(8(k+s)-3\).
+For a fixed side these parts are pairwise disjoint: adjoining just
+one such letter to \(E_i\) already gives a rank-six row and determines
+the trace. For \(e=1\) the bound on the \(x\)-side is \(13+21=34\).
+On the \(y\)-side, if \(k=2\) we cannot add \(u\), as \(D\) forces
+\(x\), and if \(k\le1\) the bound is \(5+13=18\). For \(e=2\)
+each side contributes at most \(5+13+13=31\), and for \(e=3\) at
+most \(21\), by disjointness. Hence all gains together are at most
+\[
+ 104+30+9+\max\{23+34+18,\ 15+62,\ 7+42\}=220 ,
+\]
+or \(210\) in the predecessor case. Both are strictly below the
+corresponding losses.
+
+\subsection{The single and double layers}
+
+Here is the finite inequality used for the remaining degrees. Its
+universe consists of the \(128\) subsets of the specified set \(B\);
+the number of labels outside \(B\) does not enter it.
+
+\begin{lemma}\label{lem:dispatch-masks}
+For a nonempty layer \(\Hh_K\) of degree one or two, let
+\(q=\bigcap_{W\in\Hh_K}W\). Then
+\[
+ \sum_{W\in\Hh_K}\sigma(W)\ \le\
+ \begin{cases}
+ 8& |K|=1,\ q\ne\zset,\\
+ 0&\text{otherwise}.
+ \end{cases}
+\]
+\end{lemma}
+\begin{proof}
+We first give all the restrictions used in the calculation.
+Classify each letter of \(D\) according to its position:
+\[
+ 0:U\setminus M,\quad 1:A,\quad 2:E_x\setminus A,\quad
+ 3:E_y\setminus A,\quad 4:M\setminus(E_x\cup E_y).
+\]
+These sets partition \(U\). The class of \(u\) is zero; there are
+\(25\) ordered choices for the classes of \(v,w\). They determine
+\(A_B,(E_x)_B,(E_y)_B\) by adjoining to \(Pa\) the class-one letters,
+then to \(A_B\) the corresponding side and its class-two or class-three
+letters.
+
+Write \(d=|K|\). The family of traces is closed under intersections
+and contains its minimum \(q=C(K)_B\). Call a mask \emph{valid} if
+it has size at most \(6-d\), satisfies \eqref{eq:dispatch-forcing}, and
+satisfies the following rule whenever it contains \(Pa\):
+\begin{itemize}
+\item it contains \(A_B\), and if \(d=2\) it equals \(A_B\);
+\item if it meets \((E_i)_B\setminus A_B\), it equals \((E_i)_B\).
+\end{itemize}
+These rules hold because a strict extension of \(A\) has rank at
+least five, and adding any member of \(E_i\setminus A\) to \(A\)
+gives \(E_i\), of rank five. The extra \(d\) increments are required
+in both cases.
+
+For a double the two increments over \(q\) fit inside \(C(K)\), a
+pair closure. Hence \(|q|\le2\), \(q\ne Pa\), and \(q\ne xy\).
+This leaves \(1+7+21-2=27\) possibilities. For a single \(K=\{h\}\)
+the minimum is empty or a singleton from \(D\), since all four other
+letters are terminals and there is at most one proper predecessor.
+Moreover for any letter \(i\) present in this layer the least trace
+through \(i\), namely \(C(i,h)_B\), has size at most three and cannot
+contain \(Pa\), by the one increment inside a pair closure. If this
+least trace is \(R_0\) for a side \(i\in\{x,y\}\), the singleton of
+the opposite side \(j\) must also occur. Indeed the off response shows
+\(h\notin R\); Lemma~\ref{lem:dispatch-escape} excludes \(a\) from
+\(C(j,h)\), and its trace lies in \(R_0\) and cannot contain both sides.
+In this exception \(q=\zset\), since \(q\subseteq R_0\).
+
+For reproducibility we specify the entire finite test. Set
+\(s(H)=\sum_{t\in H}\sigma(t)\), and for an intersection-closed family
+\(H\) put
+\[
+ H+t=H\cup\{t\}\cup\{z\cap t:z\in H\}.
+\]
+This is again intersection-closed. For each of the \(25(4+27)=775\)
+choices just listed, set \(b\) equal to the proposed upper bound and
+form the list \(L\) of valid positive masks containing \(q\), ordered
+by decreasing score, breaking ties arbitrarily. Start with
+\(\operatorname{Visit}(\{q\},L)\).
+\begin{enumerate}
+\item \(\operatorname{Visit}(H,L)\): return if
+\(s(H)+\sum_{t\in L}\sigma(t)\le b\). If \(s(H)>b\), run
+\(\operatorname{Finish}(H)\). For each \(t\in L\setminus H\) in order,
+run \(\operatorname{Visit}(H+t,L_{>t})\), where \(L_{>t}\) is the
+suffix after \(t\). The same upper-bound test can stop the loop for
+any remaining suffix.
+\item \(\operatorname{Finish}(H)\): return if \(s(H)\le b\). In degree
+one, find a present letter \(i\) for which the current least mask
+\(z\) through \(i\) violates the size, \(Pa\), or opposite-singleton
+condition. If one exists, try every valid proper submask \(t\) of \(z\)
+containing \(i\) and \(q\) and meeting those conditions, recursively
+calling \(\operatorname{Finish}(H+t)\). Also, if \(i\) is a side,
+\(R_0\subseteq z\), and \(q=\zset\), try
+\(\operatorname{Finish}((H+R_0)+\{j\})\) for the opposite side \(j\).
+Then return. If there was no violation to repair, or if the degree
+is two, signal failure.
+\end{enumerate}
+The supplied \texttt{checks/verify-seven.py} implements this test
+using only sets and integer arithmetic. It terminates without failure
+in all \(775\) cases. The companion Lean proof checks the inequality
+with a separate bit-mask catalogue.
+
+To justify exhaustiveness, suppose that an actual layer violates the
+bound. Follow the branch taking all its positive masks in order,
+skipping only ones already forced. Every inserted intersection belongs
+to the layer. The suffix test counts every gain not yet included on
+this branch, possibly overcounting, so it cannot prune the branch.
+Once all its gains are present, the current family still scores above
+\(b\). At each repair the actual least mask through \(i\) is a submask
+of the current one. It is either among the proper submasks tried, or
+the exceptional \(R_0\) for which the opposite singleton is supplied
+at the same step. Each repair strictly enlarges the family, and along
+this branch only actual masks are inserted. As the omitted actual
+masks are now negative, the score stays above \(b\). Thus a true
+violation would signal failure. This proves the finite inequality.
+\end{proof}
+
+\subsection{Paying the singleton allowances}
+
+For \(b\in D\) let \(k_b\) count the single indices \(\{h\}\) with
+minimum \(\{b\}\). If \(k_b>0\), then \(C(h)=\{b,h\}\) for every
+such \(h\), and \(C(b)=\{b\}\). Fix one of them, \(h_0\).
+All rows containing \(h_0\) contain \(b\). The row \(C(b)\) and the
+\(k_b-1\) other distinct rows \(C(h)\) contain \(b\) but not \(h_0\).
+Writing \(f_z=|\{Z\in\F:z\in Z\}|\), we obtain
+\[
+ f_b-m/2\ \ge\ f_b-f_{h_0}\ \ge\ k_b .
+\]
+The outer inequality \(f_b-m/2\ge k_b\) is also true when \(k_b=0\).
+Thus the weighted sum of the actual column margins on \(B\) is at
+least \(8\sum_{b\in D}k_b\). By Lemma~\ref{lem:layers} this is the
+sum of the layer scores. Degrees at least three have only negative
+traces by size, the zero layer is strictly negative, and
+Lemma~\ref{lem:dispatch-masks} bounds the remaining sum by
+\(8\sum_{b\in D}k_b\). This contradiction excludes the positive
+triple and hence proves existence of a fresh slot also in the
+two-terminal case.
+
+\begin{theorem}\label{thm:paircap}
+Every pair of distinct labels has a supported closure of rank at most
+three.
+\end{theorem}
+\begin{proof}
+All residual events can now be assigned successively, without reuse.
+The slots \eqref{eq:dispatch-slot} are disjoint from ordinary slots:
+their lower row is noncanonical and the joint cost is one, not two.
+They are disjoint from internal transfers, whose lower row has rank
+four. All assignments use either an empty lower row or one not
+contained in its receiving vertex. If any vertex existed, a nonempty
+singleton closure inside it avoiding both fixed representatives would
+remain unused. Thus the injection would contradict \eqref{eq:global-pairs}. The pair cap
+four and pair support now give the result.
+\end{proof}

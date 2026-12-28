@@ -1,0 +1,315 @@
+\section{The count by selected columns}\label{sec:ledger}
+We finish the proof of Theorem~\ref{thm:main}. In contrast to the
+rank-four count, columns are now taken one at a time, and only for
+the selected set $S$. We retain \emph{all} actual rows.
+
+\subsection{The identity and its local resources}
+For each $H\in\F$ and $z\in S\setminus H$ send one unit, indexed by
+$(H,z)$, to $C(H,z)$, possibly $U$. We call this unit a ticket and
+write $I(M)$ for the number arriving at $M$. Summing by last label gives
+\begin{equation}\label{eq:total}
+ I(U)+\sum_{M\in\F}\bigl(I(M)-|M\cap S|\bigr)
+      =\sum_{z\in S}(m-2f_z)\le0 .
+\end{equation}
+Fix an actual $M$. For $z\in S\cap M$ let $k_z$ be the number of
+lower covers of $M$ missing $z$. Each such cover $E$ gives a ticket
+$(E,z)$ to $M$. Exactly the core labels have $k_z=0$. After providing
+one unit for every selected noncore label, the amount left from
+the covers is
+\[
+ J(M)=\sum_{z\in S\cap M}\max(k_z-1,0).
+\]
+Call a missing incidence $(E,z)$ \emph{shared} when $k_z\ge2$ and
+\emph{private} when $k_z=1$. We may allocate half a unit at \emph{each}
+shared incidence simultaneously, since $k_z/2\le k_z-1$.
+Let $B(M)$ count the other tickets arriving at $M$, those from
+noncovers. Thus \eqref{eq:total} reads
+\begin{equation}\label{eq:resources}
+ I(U)+\sum_{M\in\F}\bigl(J(M)+B(M)\bigr)
+                      \le\sum_{M\in\F} b(M).
+\end{equation}
+We shall cover the debts $b(M)$ from the resources on the left
+without reuse, and prove that equality throughout is impossible.
+All allocations may be fractional.
+
+Call $E\prec M$ \emph{retaining} if $\Kc(M)\subseteq\Kc(E)$.
+Otherwise choose $u\in\Kc(M)\setminus\Kc(E)$ and a lower cover
+$H\prec E$ missing $u$. Then $C(H,\Kc(M))=E$. More generally, call
+any $H\subsetneq E$ satisfying this equality a \emph{recovery row}
+for $E$ at $M$. It gives
+\begin{equation}\label{eq:recover}
+ C(H,z)=M \qquad (z\in S\cap(M\setminus E)).
+\end{equation}
+Indeed adding $\Kc(M)$ gives $C(E,z)=M$, and \eqref{eq:redundant}
+allows its removal. These are noncover tickets. At a fixed destination
+$M$ their source $H$ determines the recovered $E$ uniquely.
+
+\subsection{Instructions for rows below rank six}\label{sec:instructions}
+A \emph{mark} at $z$ uses a whole noncover ticket ending in $z$ at
+the row being processed. A \emph{special claim} from $E$ is specified
+by an unselected $x\in E\setminus\Kc(E)$ with $L_x\nsubseteq E$.
+As $E\cap L_x=\{x\}$, all three points of $Z_x$ are outside $E$ and
+\[
+       C(E,z)=C(E,L_x)\qquad(z\in Z_x).
+\]
+The claim requests one unit at this common destination.
+A \emph{base claim} is also for one unit; we specify its division
+among destinations below. Construct exactly $b(E)$ marks and claims
+in total for each $E$ of rank at most five. A row with zero debt needs
+no instruction. Rank-six rows make neither marks nor claims.
+
+\paragraph{Ranks at most four.}
+A nonzero debt is one. There is a nonretaining lower cover of $E$.
+At rank three this follows from the empty cores at lower ranks. At
+rank four write $\Kc(E)=\{a\}$. If every cover retained $a$, choose
+an irredundant generating set $X$: it has size three by
+\eqref{eq:crank} and the pair cap. For each pair $Y\subset X$,
+$C(a,Y)$ has rank three by the three strict steps over $a$ and
+is a lower cover. It retains $a$ in its core, so \eqref{eq:redundant}
+at that cover gives $C(Y)=C(a,Y)$. This is the triangle excluded by
+Theorem~\ref{thm:triangle}.
+
+If some nonretaining cover misses a selected label of $E$, mark
+that label using \eqref{eq:recover} at $E$. Otherwise choose such
+a cover $D$ and any $x\in E\setminus D$. This $x$ is unselected and
+outside $\Kc(E)$. If $L_x\subseteq E$ then $D$ misses at least two
+selected points of that line, a contradiction. Send a special claim
+at $x$.
+
+\paragraph{Rank five.}
+For a singleton core use a mark as above if possible, and otherwise
+a base claim. For a line core $K$ we give a different rule.
+The row $E$ has an irredundant generating triple $X$ by
+\eqref{eq:crank} and the pair cap. Choose one maximizing $q=|X\cap S|$.
+The three rows
+\[
+                 H_x=C(K,X\setminus\{x\})\qquad(x\in X)
+\]
+are distinct rank-four lower covers, by the three strict increments
+over $K$. Each misses $x$ and contains the other two generators.
+They are nonretaining because a rank-four core cannot contain $K$.
+Mark $\min(b(E),q)$ distinct selected generators using their respective
+covers and \eqref{eq:recover}. For any unselected generator $x$,
+the line $L_x$ cannot lie in $E$: otherwise a point of $Z_x$ outside
+$H_x$ could replace $x$, since $H_x$ is a cover and the core $K$
+can then be removed. This contradicts maximality of $q$.
+Issue the remaining $b(E)-\min(b(E),q)$ special claims at distinct
+unselected generators, possible since $b(E)\le3$.
+
+Consequently a sender never has both kinds of claim. Different
+specials from one sender use different lines: two points of the sender
+on one line would put that line inside it. A row with several marks
+has a lower cover for each mark missing it and containing all other
+marks. No line contains three marks, by irredundancy of the generating
+triple.
+
+\subsection{The top and the division of base claims}
+A sender $E$ with $d>0$ specials going to $U$ has at least three
+tickets there even from one such line. These pay all $d\le3$ claims.
+A sender $E$ with a base claim and a ticket to $U$ uses one such ticket,
+and sends no charge elsewhere. The top tickets of distinct senders
+are distinct. In particular, for a rank-six row $M$ all $p(M)$
+tickets sent from $M$ go to $U$, by maximality, and remain available
+for the account at $M$.
+
+For a base sender $E$ without a top ticket, partition $S\setminus E$
+by the destination $M=C(E,z)$. Each destination has rank six and
+$E\prec M$. Its group is precisely $S\cap(M\setminus E)$, since
+every such addition reaches $M$. Write $a=p(E)$ and let $g$ be the
+size of the group, so $a=g+p(M)$. By Lemma~\ref{lem:exterior},
+$g\le a-3$ and $a\ge4$. Reserve the following share at each
+nonempty group:
+\begin{equation}\label{eq:share}
+  \beta(a)=
+  \begin{cases}
+      1/4,&a=4,\\
+      1/3,&a=5,\\
+      1/2,&a\ge6 .
+  \end{cases}
+\end{equation}
+There are respectively at least four, three or two groups, so the
+reservations cover a whole unit. Any excess is harmless: we shall
+show that even these larger charges fit.
+
+\subsection{Special claims at actual rows: simultaneous allocation}
+Fix the destination $M$. For $E\prec M$ write
+$G_E=S\cap(M\setminus E)$ and $g_E=|G_E|$. If $d>0$ specials from
+$E$ go to $M$, each of their triples $Z_x$ lies in $G_E$, and distinct
+lines meet at most once. Thus
+\begin{equation}\label{eq:gaps}
+      g_E\ \ge\ 3d-\binom d2\ \ge\ 2d,\qquad 1\le d\le3 .
+\end{equation}
+The same union bound holds for a noncover sender, which necessarily
+has rank at most four and can have just one special.
+
+Here is how we separate uses of a noncover ticket $(H,z)$ at $M$.
+It can give a direct half to the sender $H$ and a second half to
+one lower cover $E$ for which $H$ is a recovery row. We will also
+allow a source $H\subsetneq E$ contained in just one lower cover $E$
+of $M$ and containing $\Kc(M)$. Call it an \emph{exclusive row}.
+Then $C(H,z)=M$ for every $z\in G_E$: otherwise a lower cover
+containing $H,z$ would differ from $E$. Such an $H$ cannot be a
+recovery row, as $C(H,\Kc(M))=H$. It determines its cover uniquely.
+Hence the second halves for recovery and exclusive rows never conflict.
+We must still avoid marks, which consume whole units.
+
+\paragraph{Destinations of rank at most five.}
+All incoming claims are singles in the sense that each sender requests
+just one special unit. Treat the following two exceptions first.
+\begin{enumerate}[label=\textup{(\alph*)}]
+\item If a sending lower cover $E$ misses two marks of $M$, the
+two marked labels give shared incidences at $E$: the cover assigned
+to either mark contains the other, so differs from $E$. Use their
+two halves from $J(M)$, not any of the noncover tickets used for marks.
+\item If a noncover sender $H$ has two marks among the three points
+of its sending triple $Z_x$, take the entire direct ticket $(H,z)$
+at the remaining point. It is unmarked. If a cover $E$ needed a
+second half of it, then $H\subseteq E$ and $z\notin E$. Since $x\in H$,
+this forces $E$ to miss all of $Z_x$, including both marks. Any such
+sending cover was already paid in (a).
+\end{enumerate}
+All other noncover senders use direct halves at two unmarked points of
+their triple. All other nonretaining sending covers use recovery
+halves at two unmarked points of their triple. These exist by (a);
+the whole-ticket exception (b) cannot conflict. If a retaining
+cover $E$ sends at $x$, then $x\notin\Kc(E)$ implies
+$x\notin\Kc(M)$. Another lower cover of $M$ misses $x$ and so misses
+at least two points of $Z_x$. The two corresponding shared halves
+at $E$ pay its unit. This rule uses no marked noncover ticket.
+This covers all claims here in addition to the marks made at $M$.
+
+\paragraph{Rank-six destinations.}
+There are no marks. Noncover senders can use two direct halves.
+At a nonretaining cover $E$ each of its $g_E$ recovery tickets has
+at least half available. This pays $d$ specials by \eqref{eq:gaps},
+or a base share by \eqref{eq:share} since then $g_E\ge1$.
+A retaining cover with one special uses the two shared halves just
+proved available. A retaining cover with a base share uses a shared
+half if there is one, and otherwise defers its share.
+
+It remains to consider a retaining cover $E$ sending $d\ge2$ specials
+to this $M$. The sender has rank five and line core $K$, with the
+generating triple $X$ and rows $H_x$ of Section~\ref{sec:instructions}.
+If some $H_x$ for a sending generator lies in no other lower cover
+of $M$, it is exclusive since $\Kc(M)\subseteq K\subseteq H_x$.
+Use its $g_E$ second halves, enough by \eqref{eq:gaps}.
+
+Otherwise, for each sending $x$ choose $B_x\ne E$, a lower cover
+of $M$ containing $H_x$. It misses $x$, since adjoining $x$ recovers
+$E$, and contains all other sending generators. Choose two points
+$W_x\subseteq Z_x$ missing from $B_x$. They give shared incidences
+at $E$. If these pairs are disjoint we are done. If $W_x,W_y$ overlap,
+$B_x$ contains $y$ but misses a point of $Z_y$, so it misses all
+of $Z_y$. Similarly $B_y$ misses $Z_x$. Thus all of $Z_x\cup Z_y$,
+at least five points, give shared incidences at $E$. This suffices
+for two claims. For a third generator $w$, if $W_w$ has a point
+outside that union, we have six. Otherwise one of $B_x,B_y$
+misses a point of $W_w$ and contains $w$, so misses all of $Z_w$.
+The union of the three triples has at least six points. In every
+case $2d$ distinct shared halves at $E$ suffice.
+
+This last argument allocates halves to incidences of a \emph{fixed}
+cover, not to ambiguous choices of a sending line. For different
+covers their shared incidences are already distinct. The preceding
+split of noncover tickets also shows why even an exclusive or recovery
+row that itself sends a claim costs no more than its allowed capacity.
+Tickets at different destinations are disjoint by definition.
+
+\subsection{The rank-six balance}
+Let $M$ have rank six, $p=p(M)$, $b=b(M)$, $R=\Kc(M)$.
+It has the $p$ unused top tickets from its own row. We must cover
+$b$ and the deferred base shares at $M$, allowing for any unused
+surplus in the preceding allocation.
+
+\paragraph{Cores of rank at most two.}
+Every deferred share is from a retaining rank-five cover with singleton
+core, with nonempty $G_E$ consisting entirely of private labels.
+In particular $R$ must lie inside that singleton. If $k$ covers have
+deferred shares, choose one private label from each. They are independent
+over $R$: each cover contains $R$ and all the other chosen labels
+but misses its own. Hence $k\le6-r(R)$.
+
+If $R=\zset$, the charges are at most $6/2=3\le p$.
+For $R$ a singleton we have $b\le1$ and $k\le5$, so the only
+possible gap is $b=1$, $k=5$, $p=3$. Fix one of these five covers $E$.
+The row $D=C(R,G_E)$ lies in each of the four others by privacy.
+The four corresponding private labels can therefore be added strictly
+over $D$ in any order, all inside $M$. Thus $r(D)\le2$.
+The selected point of $R$ and a point of $G_E$ are distinct, so
+$D$ is a line and $g_E\le2$ by the selection rule. Since
+$p(E)=3+g_E\le5$, each share is at most $1/3$. Now $1+5/3<3$.
+If $R$ is a line, there are no deferred shares and $b\le3\le p$.
+
+\paragraph{Core of rank three.}
+Here $b\le5$ by Lemma~\ref{lem:six}. No cover can be retaining,
+by \eqref{eq:crank} at ranks at most five. Take a generating triple
+$X$ maximizing $q=|X\cap S|$ and put
+\[
+      E_i=C(R,X\setminus\{i\})\quad(i\in X).
+\]
+These are distinct rank-five covers, each missing its own generator.
+For an unselected $h\in X$, $L_h$ meets $M$ only in $h$: otherwise
+it lies inside $M$, and a selected point of $Z_h$ outside $E_h$
+could replace $h$ by \eqref{eq:redundant}. If $q\le1$ there are two
+such lines, necessarily distinct, giving $p\ge5$ and finishing the count.
+
+For $q\ge2$ and every selected $i\in X$, choose as recovery row
+for $E_i$ the specific row $D_i=C(X\setminus\{i\})$. This replaces,
+rather than supplements, the earlier choice. It has rank at most
+three, is strictly below $E_i$, and contains another selected generator
+$j$. That $j$ is not in $\Kc(D_i)$, for otherwise the remaining point
+of the pair would generate $D_i$ by \eqref{eq:redundant}, contrary to
+singleton closure. Thus $D_i$ cannot be a direct sender: at rank three
+any debt would be marked using a cover missing $j$, and at smaller
+rank there is no debt. Hence its $g_i=|G_{E_i}|\ge1$ recovery tickets
+are available in full, with no overlapping use.
+
+After paying the charges from $E_i$, these tickets leave at least
+one half. Indeed if $d>0$ specials arrive,
+$g_i-d\ge2$ by \eqref{eq:gaps}; a base share is at most $1/2$.
+For $p\ge4$ the $q$ half-units suffice with $p$.
+If $p=3$ and $g_i=1$, a base share costs at most $1/4$, since
+$p(E_i)=4$. For $g_i\ge2$ the net is at least one. Thus $q=3$
+gives a \emph{strict} surplus, as $3+3\cdot(3/4)>5$.
+If $p=3$ and $q=2$, let $h$ be the unselected generator.
+Then $S\setminus M=Z_h$, and both covers $E_i$ in question contain $h$.
+When $g_i=1$, adding any point of $Z_h$ to $E_i$ gives all three,
+leaving at most one selected point outside. Lemma~\ref{lem:exterior}
+forces this destination to be $U$. Thus any base claim of $E_i$
+is already paid at the top, and the net is at least one even here.
+The two distinct directions give $3+2=5$, as required.
+
+\subsection{Why equality cannot persist}
+We have covered every debt on the right of \eqref{eq:resources}
+using disjoint resources on the left. Hence equality is forced:
+even one unused positive amount is impossible.
+
+If any line contains three selected points, it has strictly positive
+cover surplus: at a selected point at least two singleton lower covers
+miss it. A line has no debt and receives no claims, since any sender
+has rank at least three. Thus every line contains at most two selected
+points. Maximality now gives $S=U$, so all special claims disappear.
+
+Suppose a row of rank at most four has nonempty core. Take an
+inclusion-minimal such $M$. Its debt is one and every lower cover is
+nonretaining. Take one cover $E$ missing $z\in M$, and extend the
+singleton $z$ inside $M$ to a lower cover $E'$ missing some $y$.
+Here $y\ne z$. By \eqref{eq:recover} these give two distinct noncover
+tickets, with last labels $z$ and $y$, against only one debt and no
+incoming claims. This contradicts equality.
+Therefore all cores through rank four are empty. At rank five any
+singleton-core debt can now be marked, since every cover is
+nonretaining and all points are selected. Hence base claims also
+disappear.
+
+If a rank-six row exists, its core of rank at most two gives
+$b\le2<p$ and no incoming claims, or its core has rank three with
+$q=3$. In the latter case the preceding direction count is strict
+for $p=3$ and also for $p\ge4$ since $p+3/2>5$. Both cases are
+impossible. Finally, with no rank-six row and no claims, a ticket
+to $U$ would be unused. From every actual row we can choose a
+selected exterior point by Lemma~\ref{lem:exterior}; adjoining it
+must therefore lead to a strictly larger actual row. Starting at
+$\zset$ and iterating six times gives a row of rank at least six,
+the final contradiction. This proves Theorem~\ref{thm:main}.
+\hfill$\square$

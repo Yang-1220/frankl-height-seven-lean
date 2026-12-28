@@ -1,0 +1,158 @@
+\section{Complementary rows and the forcing relation}\label{sec:reduction}
+Suppose Theorem~\ref{thm:main} is false. Points outside the union
+play no role. Identify two points if they belong to the same members
+of $\G$. Each member is a union of classes, so this replacement
+preserves and reflects inclusion and preserves unions, distinctness,
+nonemptiness and all realized frequencies. The new ground is finite:
+it has at most $2^{|\G|}$ points. Among all finite-ground
+counterexamples minimize the size $n$ of the union $U$.
+Put $m=|\G|$.
+
+No member $B$ has size one or two. Otherwise the map
+$G\mapsto G\cup B$ injects members disjoint from $B$ into members
+containing $B$, missing $B$ itself because $\zset\notin\G$.
+For $|B|=1$ this contradicts the assumed frequency bound; for
+$|B|=2$ it contradicts the sum of the two bounds (members meeting
+$B$ in one point cancel). In particular $n\ge3$. Deleting any one
+point preserves nonemptiness and union closure. It does not increase
+height: lift a chain in the projection by choosing preimages, then
+taking their successive cumulative unions from the bottom up.
+If no two members merged, the other frequencies and $m$ would be
+unchanged, contradicting minimality. Consequently for every $s$
+there exist $H,H\cup\{s\}\in\G$ with $s\notin H$.
+In particular no two points have the same incidence column.
+
+\paragraph{Conventions.}
+Write $\F=\{U\setminus G:G\in\G\}$. These \emph{rows} are closed under
+intersection. Since $U\in\G$, $\zset\in\F$, whereas $U\notin\F$.
+Every column has row frequency $f_x\ge m/2$.
+The rank $r(M)$ of a row is the largest number of strict steps
+from $\zset$ to $M$; thus $r(M)\le\min(6,|M|)$.
+An input is \emph{supported} if it is contained in a row. Its closure
+$C(X)$ is the intersection of all such rows. Put $C(X)=U$ if unsupported,
+and use
+\[
+  \rk(X)=r(C(X))\quad\text{for supported }X,\qquad
+  \rk(X)=+\infty\quad\text{otherwise}.
+\]
+The formal top $U$ is never counted in row frequencies.
+In closure arguments a point may stand for its singleton; commas
+or juxtaposition mean union. Nested closures can be flattened,
+since the upper bounds do not change.
+
+For rows $A\subseteq M$, let $\lambda_A(M)$ be the minimum number
+of additional labels needed to generate $M$ over $A$, i.e. the
+smallest $|X|$ with $C(A,X)=M$. In any irredundant such list each
+label strictly increases closure in \emph{any} order: a redundant
+step stays redundant when more labels are adjoined. In particular
+\begin{equation}\label{eq:cost}
+    \lambda_A(M)\le r(M)-r(A),\qquad
+    |\{M\supseteq A:\lambda_A(M)\le1\}|\le1+n-|A|.
+\end{equation}
+Here and below a row variable in a count ranges over $\F$.
+
+For distinct $s,t$ denote by $U_{st}$ and $L_{st}$ the numbers of
+rows containing both and avoiding both, respectively. We have
+\begin{equation}\label{eq:pair}
+ U_{st}-L_{st}=f_s+f_t-m\ge0.
+\end{equation}
+The empty row avoids both, so \emph{every pair is supported}.
+The $n$ distinct singleton closures and the empty row are called
+canonical. Write $x\to y$ if $x\ne y$ and $x\in C(y)$, equivalently
+every original member containing $x$ contains $y$. This is a strict
+partial order, since columns are separated and $x\to y$ is
+equivalent to $C(x)\subsetneq C(y)$. A maximal point is called a
+\emph{terminal}; it belongs to no other singleton closure. Each $x$
+has a terminal successor $t$ with $x\in C(t)$, possibly $x=t$.
+There are at least two terminals, since otherwise one singleton
+closure would equal $U$.
+
+\begin{lemma}\label{lem:precap}
+All pair closures have rank at most four and all singleton closures
+rank at most three. Every rank-four pair closure has a terminal
+generating pair.
+\end{lemma}
+\begin{proof}
+For terminals $s,t$, at least $n-1$ canonical rows avoid them.
+If $A=C(s,t)$ had rank at least five, \eqref{eq:cost} would give
+$U_{st}\le1+n-|A|\le n-4$, contrary to \eqref{eq:pair}.
+Adjoining a different terminal strictly increases a terminal
+singleton closure. Thus all singleton closures have rank at most
+three, by extension to terminals. Extend a given pair to terminal
+successors: its closure lies in the corresponding terminal pair
+closure, or in one singleton closure if the successors agree.
+At rank four the first containment must be equality.
+\end{proof}
+
+\subsection{A count over one terminal}
+\begin{lemma}\label{lem:stars}
+Every singleton closure has rank at most two. The relation $\to$
+consists of outward stars and isolated vertices. A nonterminal
+is called a \emph{center}. A terminal is either an \emph{isolate},
+with $C(P)=\{P\}$, or a \emph{leaf}, with $C(P)=\{P,p\}$ for its
+unique predecessor $p$. Each center is singleton-closed.
+\end{lemma}
+\begin{proof}
+It suffices first to rule out a terminal $P$ with $r(B)=3$ for
+$B=C(P)$. For $x\notin B$ and a terminal successor $t$ of $x$,
+\[
+ B\subsetneq C(P,x)\subseteq C(P,t).
+\]
+The last two rows are equal of rank four by Lemma~\ref{lem:precap}.
+Consequently in all rows above $B$ the labels $x$ and $t$ are
+interchangeable. Call the distinct rows $C(P,x)$, $x\notin B$,
+the atoms above $B$. This list is nonempty. For each atom $Q$ fix
+one terminal $q$ with $Q=C(P,q)$, and apply \eqref{eq:pair} to $P,q$.
+
+By \eqref{eq:cost} every row above $Q$ has cost at most two over it.
+Each cost-two target $M$ has rank six and can be written $C(Q,x,y)$
+with $x,y$ distinct terminals outside $Q$, by interchangeability.
+For every such representation $R=C(x,y)$ is noncanonical since it
+contains two terminals. It avoids $P$: otherwise $C(P,x)\subseteq R$
+forces equality by rank four, so $y\in C(P,x)$ and one label would
+suffice over $Q$. If possible, use a representation for which $q\notin R$
+and match $M$ to that row $R$ in $L_{Pq}$. At fixed $Q$ these matches
+are distinct, since $C(Q,R)=M$. If there is no such representation
+call $(Q,M)$ an event. For an event we have $q\in R$, whence
+\begin{equation}\label{eq:atom-recover}
+ C(B,R)=M.
+\end{equation}
+
+There is at most one event for each $M$. Indeed every rank-five row
+$D$ between $B$ and $M$ must contain $Q$. If not, take $u\in D\setminus B$
+and $v\in D\setminus C(B,u)$, possible by ranks. Replace them by terminal
+successors, still in $D$. Then $C(B,u,v)=D$ by rank, and $C(Q,D)=M$
+since $D$ has rank five and does not contain $Q$. Thus $u,v$ are a
+minimum pair over $Q$ and $C(u,v)$ misses $q$, contrary to the event.
+Conversely $C(Q,x)$ and $C(Q,y)$ are distinct rank-five rows below
+$M$: neither is $M$, and equality would put both labels in a proper
+row. Their intersection is $Q$. Hence the intersection of all such
+rank-five $D$ recovers $Q$ from $M$ and the fixed $B$.
+
+For each event choose $z\notin M$. The atom $Q'=C(P,z)$ has fixed
+representative $q'\notin M$, since otherwise $Q'\subseteq M$.
+Assign $R$ from \eqref{eq:atom-recover} as an additional row in
+$L_{Pq'}$. It avoids both labels. It cannot be an ordinary match
+there: no row contains $Q'$ and $R$, since it would contain the
+rank-six row $M$ and $z\notin M$. These additional rows are distinct
+even across events: $R$ determines $M$ by \eqref{eq:atom-recover},
+and $M$ determines the event.
+
+Writing $p_Q,e_Q,s_Q$ for the numbers of ordinary matches, events
+and additional rows assigned at $Q$, we obtain
+\[
+ n-1+p_Q+s_Q\le L_{Pq}\le U_{Pq}\le n-3+p_Q+e_Q .
+\]
+Summing is impossible since $\sum e_Q=\sum s_Q$.
+Thus every terminal singleton closure, and hence every singleton
+closure, has rank at most two.
+
+For a terminal $P$ take a deletion witness $H,H\cup\{P\}$ as above.
+All predecessors of $P$ lie outside $H$, so
+$C(P)\cap(U\setminus(H\cup\{P\}))=C(P)\setminus\{P\}$ is closed.
+Its rank is at most one. Such a row has at most one point, because
+the distinct nonempty singleton closures of any two of its points
+would both have to equal the row. Thus a terminal has at most one
+predecessor. A two-arrow path would yield two predecessors at its
+terminal extension, by transitivity. This proves the assertions.
+\end{proof}
